@@ -1,0 +1,1634 @@
+[
+  {
+    "file": "ace-bonus_ace-parsed-your.svg",
+    "totalUses": 24,
+    "usedIn": [
+      {
+        "page": "ace-bonus-modal",
+        "label": "Ace parsed your plain-English bonus description",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-bonus-modal",
+        "label": "Extracted triggers, award amounts, eligibility, and period",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-bonus-modal",
+        "label": "Validated against your team structure and payout rules",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-bonus-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": "Ace parsed your plain-English automation description",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": "Identified the trigger and chained the action steps in order",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": "Validated field values against your pipeline, tags, and team",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": "Added to your automation rules — zero developer involvement",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": "Ace parsed your plain-English campaign description",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": "Drafted a subject line and delivery timing",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": "Saved as a Draft — nothing was sent",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "Ace parsed your plain-English description",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "Matched it against your pipeline stages, tags and team",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "Decided whether it should stay live or be a snapshot",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "Saved to your Lists — zero manual filter-building",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Ace parsed your contest description",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Extracted metric, duration, prizes, and eligibility rules",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Live leaderboard created and linked to your data",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Reps notified — zero developer involvement",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": "Ace parsed your plain-English description",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": "Generated a structured JSON config for the commission engine",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": "Validated all tiers, rates, and payout rules",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "commissions_custom-ask.svg",
+    "totalUses": 18,
+    "usedIn": [
+      {
+        "page": "commissions",
+        "label": "Custom — Ask Ace",
+        "fn": "_aceCommOpen",
+        "count": 1
+      },
+      {
+        "page": "ace-bonus-modal",
+        "label": "Generate with Ace",
+        "fn": "_aceBonusGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-bonus-modal",
+        "label": "Create &amp; calculate",
+        "fn": "_aceBonusConfirm",
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": "Generate with Ace",
+        "fn": "_mktAceGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": "Create automation",
+        "fn": "_mktAceConfirm",
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": "Generate with Ace",
+        "fn": "_mktCampAceGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": "Save as Draft",
+        "fn": "_mktCampAceConfirm",
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "Generate with Ace",
+        "fn": "_mktListAceGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "Save List",
+        "fn": "_mktListAceConfirm",
+        "count": 1
+      },
+      {
+        "page": "ace-contract-modal",
+        "label": "Draft with Ace",
+        "fn": "_mktCtAceGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-contract-modal",
+        "label": "Create contract",
+        "fn": "_mktCtAceConfirm",
+        "count": 1
+      },
+      {
+        "page": "ace-invoice-modal",
+        "label": "Generate with Ace",
+        "fn": "_mktInvAceGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-planpay-modal",
+        "label": "Build schedule",
+        "fn": "_mktPlanAceGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-planpay-modal",
+        "label": "Schedule payments",
+        "fn": "_mktPlanAceConfirm",
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Generate with Ace",
+        "fn": "_aceContestGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Create &amp; launch contest",
+        "fn": "_aceContestConfirm",
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": "Generate with Ace",
+        "fn": "_aceCommGenerate",
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": "Create &amp; calculate",
+        "fn": "_aceCommConfirm",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "person_organization.svg",
+    "totalUses": 15,
+    "usedIn": [
+      {
+        "page": "lead-modal",
+        "label": null,
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "person-modal",
+        "label": "Organization",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "org-modal",
+        "label": "Address",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "activity-modal",
+        "label": "Activity Type",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "deal-modal",
+        "label": null,
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "note-modal",
+        "label": "Linked to",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "product-modal",
+        "label": "Code",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "project-modal",
+        "label": "Linked Deal",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": "Type",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "date-modal",
+        "label": "Jan 2026",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "comment-modal",
+        "label": null,
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "new-chat-modal",
+        "label": "Brock Wilson",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "import-modal",
+        "label": null,
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "rep-detail-modal",
+        "label": "YTD Sales",
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "highlight-modal",
+        "label": "Highlight Type",
+        "fn": "closeModal",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "crm-filter_riverside-financial.svg",
+    "totalUses": 12,
+    "usedIn": [
+      {
+        "page": "crm-filter-modal",
+        "label": "Riverside Financial Group",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Clearview Dental Associates",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Apex Holdings LLC",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Summit Credit Union",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Northgate Realty Group",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Harborview Medical Center",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Prestige Auto Group",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Lakewood Builders Inc.",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Meridian School District",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Cascade Logistics Partners",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "crm-filter-modal",
+        "label": "Pioneer Technology Inc.",
+        "fn": "openDealDetail",
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": "openDealDetail",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "ace-invoice_describe-the-invoice.svg",
+    "totalUses": 10,
+    "usedIn": [
+      {
+        "page": "drawer-overlay",
+        "label": null,
+        "fn": "closeDealDetail",
+        "count": 1
+      },
+      {
+        "page": "ace-bonus-modal",
+        "label": null,
+        "fn": "_aceBonusClose",
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": null,
+        "fn": "_mktAceClose",
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": null,
+        "fn": "_mktCampAceClose",
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": null,
+        "fn": "_mktListAceClose",
+        "count": 1
+      },
+      {
+        "page": "ace-contract-modal",
+        "label": null,
+        "fn": "_mktCtAceClose",
+        "count": 1
+      },
+      {
+        "page": "ace-invoice-modal",
+        "label": "Describe the invoice in plain English",
+        "fn": "_mktInvAceClose",
+        "count": 1
+      },
+      {
+        "page": "ace-planpay-modal",
+        "label": null,
+        "fn": "_mktPlanAceClose",
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": null,
+        "fn": "_aceContestClose",
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": null,
+        "fn": "_aceCommClose",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "ace-automation_ace-automation-builder.svg",
+    "totalUses": 8,
+    "usedIn": [
+      {
+        "page": "ace-automation-modal",
+        "label": "Ace Automation Builder",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": "Ace Campaign Builder",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "Ace List Builder",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contract-modal",
+        "label": "Ace Contract Builder",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-invoice-modal",
+        "label": "Ace Invoice Builder",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-planpay-modal",
+        "label": "Ace Payment Plan Builder",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Ace Contest Builder",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": "Ace Commission Builder",
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "ace-bonus_bonus-is-live.svg",
+    "totalUses": 8,
+    "usedIn": [
+      {
+        "page": "ace-bonus-modal",
+        "label": "Bonus is Live",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-automation-modal",
+        "label": "Automation is Live",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-campaign-modal",
+        "label": "Campaign Drafted",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "List Saved",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contract-modal",
+        "label": "Contract Drafted",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-planpay-modal",
+        "label": "Payment Plan Scheduled",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-contest-modal",
+        "label": "Contest is Live",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-comm-modal",
+        "label": "Commission Plan is Live",
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "forecasting_senior-financial.svg",
+    "totalUses": 8,
+    "usedIn": [
+      {
+        "page": "forecasting",
+        "label": "Senior Financial Advisor",
+        "fn": "_fcAnalyzeRep",
+        "count": 2
+      },
+      {
+        "page": "forecasting",
+        "label": "Associate Advisor",
+        "fn": "_fcAnalyzeRep",
+        "count": 2
+      },
+      {
+        "page": "forecasting",
+        "label": "Financial Advisor",
+        "fn": "_fcAnalyzeRep",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "file": "tools-settings_show-toast.svg",
+    "totalUses": 7,
+    "usedIn": [
+      {
+        "page": "tools-settings",
+        "label": null,
+        "fn": null,
+        "count": 3
+      },
+      {
+        "page": "tools-settings",
+        "label": null,
+        "fn": "showToast",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "file": "askace_2h-ago.svg",
+    "totalUses": 6,
+    "usedIn": [
+      {
+        "page": "askace",
+        "label": "2h ago",
+        "fn": null,
+        "count": 4
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": null,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "file": "askace_performance-comparison.svg",
+    "totalUses": 6,
+    "usedIn": [
+      {
+        "page": "askace",
+        "label": "Performance Comparison",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "askace",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": null,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "file": "marketing_build-with-ace.svg",
+    "totalUses": 6,
+    "usedIn": [
+      {
+        "page": "marketing",
+        "label": "Build with Ace",
+        "fn": "_mktCampAceOpen",
+        "count": 5
+      },
+      {
+        "page": "marketing",
+        "label": "Build Payment Plan with Ace",
+        "fn": "_mktPlanAceOpen",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "app_quick-add.svg",
+    "totalUses": 5,
+    "usedIn": [
+      {
+        "page": "app",
+        "label": "Quick Add",
+        "fn": "openShortcutMenu",
+        "count": 1
+      },
+      {
+        "page": "highlights",
+        "label": "New Highlight",
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "chat",
+        "label": null,
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "bonuses",
+        "label": "New Bonus",
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "contests",
+        "label": "New Contest",
+        "fn": "openModal",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "company-settings_back.svg",
+    "totalUses": 5,
+    "usedIn": [
+      {
+        "page": "company-settings",
+        "label": "Back",
+        "fn": "closeCompanySettings",
+        "count": 1
+      },
+      {
+        "page": "tools-settings",
+        "label": "Back",
+        "fn": "closeToolsSettings",
+        "count": 1
+      },
+      {
+        "page": "goal-setting-modal",
+        "label": "Back",
+        "fn": "closeGoalsPage",
+        "count": 1
+      },
+      {
+        "page": "person-detail-overlay",
+        "label": "Contacts",
+        "fn": "closePersonDetail",
+        "count": 1
+      },
+      {
+        "page": "org-detail-overlay",
+        "label": "Contacts",
+        "fn": "closeOrgDetail",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "opp-detail_meeting.svg",
+    "totalUses": 5,
+    "usedIn": [
+      {
+        "page": "opp-detail-overlay",
+        "label": "Meeting",
+        "fn": "_oppActionTab",
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": "',\n    note: '",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": "_tgtLogAction",
+        "count": 1
+      },
+      {
+        "page": "person-detail-overlay",
+        "label": "Task",
+        "fn": "showToast",
+        "count": 1
+      },
+      {
+        "page": "org-detail-overlay",
+        "label": "Task",
+        "fn": "showToast",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "rep-profile_back.svg",
+    "totalUses": 5,
+    "usedIn": [
+      {
+        "page": "rep-profile",
+        "label": "Back",
+        "fn": "closeRepFullPage",
+        "count": 1
+      },
+      {
+        "page": "mkt-report-overlay",
+        "label": "Marketing",
+        "fn": "_mktReportClose",
+        "count": 1
+      },
+      {
+        "page": "mkt-ctb-overlay",
+        "label": "Marketing",
+        "fn": "_mktCtbPageClose",
+        "count": 1
+      },
+      {
+        "page": "mkt-tb-overlay",
+        "label": "Marketing",
+        "fn": "_mktTbPageClose",
+        "count": 1
+      },
+      {
+        "page": "mkt-invb-overlay",
+        "label": "Back",
+        "fn": "_mktInvbPageClose",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "settings_base-commission-rates.svg",
+    "totalUses": 5,
+    "usedIn": [
+      {
+        "page": "settings",
+        "label": null,
+        "fn": "addNewPipeline",
+        "count": 1
+      },
+      {
+        "page": "settings",
+        "label": null,
+        "fn": "addProduct",
+        "count": 1
+      },
+      {
+        "page": "settings",
+        "label": "Base Commission Rates",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "settings",
+        "label": null,
+        "fn": "showToast",
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "settings_unlimited.svg",
+    "totalUses": 5,
+    "usedIn": [
+      {
+        "page": "settings",
+        "label": "Unlimited opportunities & contacts",
+        "fn": "showToast",
+        "count": 1
+      },
+      {
+        "page": "settings",
+        "label": "ACE AI coaching & insights",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "settings",
+        "label": "Company-wide pipeline management",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "settings",
+        "label": "Commission tracking & reporting",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "settings",
+        "label": "Integrations (Google, Outlook, Salesforce)",
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "ace-campaign_all-contacts.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "ace-campaign-modal",
+        "label": "All contacts",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "ace-list-modal",
+        "label": "All contacts",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "mkt-campaign-modal",
+        "label": "All contacts",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "mkt-list-modal",
+        "label": "All contacts",
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "ace-insights_notifications.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "ace-insights-overlay",
+        "label": "Notifications",
+        "fn": "toggleAce",
+        "count": 1
+      },
+      {
+        "page": "ace-insights-overlay",
+        "label": "New highlight from Brock Wilson",
+        "fn": "togglePanel",
+        "count": 1
+      },
+      {
+        "page": "ace-insights-overlay",
+        "label": "June 2026",
+        "fn": "togglePanel",
+        "count": 1
+      },
+      {
+        "page": "rep-overlay",
+        "label": null,
+        "fn": "closeDrawer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "highlights_3-comments.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "highlights",
+        "label": "3 Comments",
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "highlights",
+        "label": "7 Comments",
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "highlights",
+        "label": "5 Comments",
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": "Response",
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "lead_add-phone.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "lead-modal",
+        "label": "Add phone",
+        "fn": "addField",
+        "count": 1
+      },
+      {
+        "page": "person-modal",
+        "label": "Add phone",
+        "fn": "addField",
+        "count": 1
+      },
+      {
+        "page": "rep-detail-modal",
+        "label": "Call",
+        "fn": "showToast",
+        "count": 1
+      },
+      {
+        "page": "rep-overlay",
+        "label": "Call",
+        "fn": "showToast",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "marketing_add-to-do.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "marketing",
+        "label": "Add to Do Not Contact",
+        "fn": "_mktSuppAddManual",
+        "count": 1
+      },
+      {
+        "page": "marketing",
+        "label": "New Automation",
+        "fn": "_mktOpenBuilder",
+        "count": 1
+      },
+      {
+        "page": "marketing",
+        "label": "New Invoice",
+        "fn": "_mktInvOpen",
+        "count": 1
+      },
+      {
+        "page": "marketing",
+        "label": "Record Payment",
+        "fn": "_mktPayOpen",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "mkt-builder_var-eyeico.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "mkt-builder-modal",
+        "label": null,
+        "fn": "_mktListDuplicate",
+        "count": 1
+      },
+      {
+        "page": "mkt-builder-modal",
+        "label": null,
+        "fn": "_mktDuplicateCampaign",
+        "count": 1
+      },
+      {
+        "page": "mkt-builder-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "mkt-builder-modal",
+        "label": "';\n    var eyeIco = '",
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "opp-detail_note.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "opp-detail-overlay",
+        "label": "Note",
+        "fn": "_oppActionTab",
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "person-detail-overlay",
+        "label": "Note",
+        "fn": "showToast",
+        "count": 1
+      },
+      {
+        "page": "org-detail-overlay",
+        "label": "Note",
+        "fn": "showToast",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "quickadd_icon-25.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": null,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "file": "quickadd_meeting.svg",
+    "totalUses": 4,
+    "usedIn": [
+      {
+        "page": "quickadd-modal",
+        "label": "',\n    meeting: '",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": "_tgtLogSR",
+        "count": 1
+      },
+      {
+        "page": "person-detail-overlay",
+        "label": "Email",
+        "fn": "showToast",
+        "count": 1
+      },
+      {
+        "page": "org-detail-overlay",
+        "label": "Email",
+        "fn": "showToast",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "bonuses_build-with-ace.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "bonuses",
+        "label": "Build with Ace",
+        "fn": "_aceBonusOpen",
+        "count": 1
+      },
+      {
+        "page": "contests",
+        "label": "Build with Ace",
+        "fn": "_aceContestOpen",
+        "count": 1
+      },
+      {
+        "page": "commissions",
+        "label": "Build with Ace",
+        "fn": "_aceCommOpen",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "highlights_12-likes.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "highlights",
+        "label": "12 Likes",
+        "fn": "toggleLike",
+        "count": 1
+      },
+      {
+        "page": "highlights",
+        "label": "18 Likes",
+        "fn": "toggleLike",
+        "count": 1
+      },
+      {
+        "page": "highlights",
+        "label": "24 Likes",
+        "fn": "toggleLike",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "lead_add-email.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "lead-modal",
+        "label": "Add email",
+        "fn": "addField",
+        "count": 1
+      },
+      {
+        "page": "person-modal",
+        "label": "Add email",
+        "fn": "addField",
+        "count": 1
+      },
+      {
+        "page": "rep-overlay",
+        "label": "Email",
+        "fn": "openEmailComposer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "marketing_campaign.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "marketing",
+        "label": "Campaign",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "marketing",
+        "label": "List",
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "marketing",
+        "label": null,
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "mkt-builder_icon-3.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "mkt-builder-modal",
+        "label": null,
+        "fn": null,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "file": "mkt-builder_new-template.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "mkt-builder-modal",
+        "label": "New Template",
+        "fn": "_mktNewTemplate",
+        "count": 1
+      },
+      {
+        "page": "mkt-builder-modal",
+        "label": "Create Automation",
+        "fn": "_mktOpenBuilder",
+        "count": 1
+      },
+      {
+        "page": "mkt-builder-modal",
+        "label": "New Contract Template",
+        "fn": "_mktCtbOpen",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "morning-brief_close-modal.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "morning-brief-modal",
+        "label": null,
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "personal-goals-modal",
+        "label": null,
+        "fn": "closeModal",
+        "count": 1
+      },
+      {
+        "page": "dash-card-modal",
+        "label": null,
+        "fn": "closeModal",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "pipeline_add-opportunity.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "pipeline",
+        "label": "Add Opportunity",
+        "fn": "openDealForm",
+        "count": 1
+      },
+      {
+        "page": "contacts",
+        "label": "Add Contact",
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "person-detail-overlay",
+        "label": "Add Opportunity",
+        "fn": "openDealModal",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "rep-detail_activity.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "app",
+        "label": null,
+        "fn": "togglePanel",
+        "count": 1
+      },
+      {
+        "page": "rep-detail-modal",
+        "label": "Activity",
+        "fn": "openModal",
+        "count": 1
+      },
+      {
+        "page": "rep-overlay",
+        "label": "Activity",
+        "fn": "openModal",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "rep-profile_icon-4.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "rep-profile",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": null,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "file": "reports_build-custom-report.svg",
+    "totalUses": 3,
+    "usedIn": [
+      {
+        "page": "reports",
+        "label": "Build Custom Report",
+        "fn": "_rptOpenCustomBuilder",
+        "count": 1
+      },
+      {
+        "page": "rep-profile",
+        "label": "Add customer goal",
+        "fn": "_rfpToggleAddForm",
+        "count": 1
+      },
+      {
+        "page": "rep-profile",
+        "label": "Add product goal",
+        "fn": "_rfpToggleAddForm",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "add-stage_stage-name.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "add-stage-modal",
+        "label": "Stage Name",
+        "fn": "closeAddStageModal",
+        "count": 1
+      },
+      {
+        "page": "tgt-assign-modal",
+        "label": null,
+        "fn": "closeAssignTargets",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "askace_close-ask-ace.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "askace",
+        "label": null,
+        "fn": "closeAskAce",
+        "count": 1
+      },
+      {
+        "page": "ace-insights-overlay",
+        "label": null,
+        "fn": "closeAceInsights",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "askace_marketplace.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "askace",
+        "label": "Marketplace",
+        "fn": "sendAcePage",
+        "count": 1
+      },
+      {
+        "page": "ace-insights-overlay",
+        "label": null,
+        "fn": "_aceInsightsSend",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "askace_show-toast.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "askace",
+        "label": null,
+        "fn": "showToast",
+        "count": 1
+      },
+      {
+        "page": "ace-insights-overlay",
+        "label": null,
+        "fn": "showToast",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "calls_icon.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "calls",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "quickadd-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "chat_send.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "chat",
+        "label": "Send",
+        "fn": "sendChatMsg",
+        "count": 1
+      },
+      {
+        "page": "new-chat-modal",
+        "label": "Send",
+        "fn": "saveModal",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "contacts_columns.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "pipeline",
+        "label": null,
+        "fn": "_crmToggleColsPopover",
+        "count": 1
+      },
+      {
+        "page": "contacts",
+        "label": "Columns",
+        "fn": "openColumnCustomizer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "drawer_icon.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "drawer-overlay",
+        "label": null,
+        "fn": null,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "file": "goals_open-rep-profile-3.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "goals",
+        "label": null,
+        "fn": "openRepProfile",
+        "count": 1
+      },
+      {
+        "page": "goals",
+        "label": null,
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "goals_open-rep-profile-4.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "goals",
+        "label": null,
+        "fn": "openRepProfile",
+        "count": 1
+      },
+      {
+        "page": "goals",
+        "label": null,
+        "fn": null,
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "integ-request_iw-toggle-auto.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "integ-request-modal",
+        "label": null,
+        "fn": null,
+        "count": 1
+      },
+      {
+        "page": "integ-request-modal",
+        "label": null,
+        "fn": "_iwToggleAuto",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "mkt-builder_icon-2.svg",
+    "totalUses": 2,
+    "usedIn": [
+      {
+        "page": "mkt-builder-modal",
+        "label": null,
+        "fn": null,
+        "count": 2
+      }
+    ]
+  }
+]
