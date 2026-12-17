@@ -507,6 +507,104 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--gl-bg:rgba(255,255,255,.96);--gl-bg2:rgba(255,255,255,.92)}.card,.hero,.player,.nt{background:rgba(255,255,255,.95)}}
 @media(max-width:480px){.edge-b{bottom:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ===== Andrew round 2: coaching flow ===== */
+.hero.dk{background:linear-gradient(160deg,#1f4a3b,#193B30);border:0;color:#F6F5EF;box-shadow:0 18px 40px -22px rgba(25,59,48,.7)}
+.hero.dk h3{color:#F6F5EF}.hero.dk p{color:rgba(246,245,239,.78)}.hero.dk .lab{color:#B9D8C6}
+.hero.dk .btn{background:#E3EFE7;color:#193B30;box-shadow:none}.hero.dk .btn:before{display:none}.hero.dk .btn:hover{background:#E3EFE7}
+.dkorb{width:84px;height:84px;margin:26px auto 10px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#E5D8AB,#86B59A 62%,#2f6a52);box-shadow:0 0 0 14px rgba(134,181,154,.12),0 0 0 30px rgba(134,181,154,.07);animation:orbf 5s ease-in-out infinite}
+@keyframes orbf{50%{transform:scale(1.05)}}
+.curfocus{display:block;margin-top:12px;padding:16px 18px}
+.curfocus b{display:block;font:500 19px/1.25 var(--serif);margin:6px 0 4px;color:var(--ink)}
+.curfocus span{font-size:13px;color:var(--ink55)}
+#daysw{display:none;margin:0 0 14px;flex-direction:column;gap:6px}body.days #daysw{display:flex}#daysw .seg{grid-template-columns:repeat(7,1fr)!important;margin-top:0}#daysw button{padding:8px 0;font-size:11.5px}.seg.nosel .sth{opacity:0}
+.reco{margin-top:18px}
+.reco h3{font:500 25px/1.15 var(--serif);margin:10px 0 8px}
+.reco .dur{display:block;font-size:12.5px;color:rgba(246,245,239,.65);margin:0 0 16px}
+.areas .mini{margin-top:10px}
+.areas .mini .pl{width:38px;height:38px;border-radius:13px;background:var(--mint1);color:var(--greent)}
+.areas .mini b{font-size:14.5px}
+.areas .mini .ch{margin-left:auto;color:var(--ink55);flex:none}
+.sel2{width:100%;appearance:none;-webkit-appearance:none;padding:14px 40px 14px 16px;border-radius:999px;border:1px solid var(--bds);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2326332C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;font:500 15px var(--sans);color:var(--ink);margin-top:10px}
+.donecheck{width:64px;height:64px;border-radius:50%;background:var(--mint1);color:var(--greent);display:flex;align-items:center;justify-content:center;margin:14px auto 10px}
+.donecheck svg{width:28px;height:28px}
+.take{margin-top:10px;padding:14px 16px}
+.take p{font:500 15.5px/1.4 var(--sans);color:var(--ink);margin:6px 0 0}
+.mintbox{display:flex;gap:12px;align-items:flex-start;background:var(--mint1);border-radius:20px;padding:14px 16px;margin-top:12px}
+.mintbox svg{width:22px;height:22px;color:var(--greent);flex:none;margin-top:1px}
+.mintbox b{display:block;font-size:14.5px}.mintbox span{font-size:12.5px;color:var(--ink66);line-height:1.4}
+.nextrow{display:flex;gap:10px;align-items:center;margin:16px 2px 0;font-size:13.5px}.nextrow svg{width:16px;height:16px;color:var(--greent)}
+.nextrow b{display:block;font-size:13.5px}.nextrow span{color:var(--ink55);font-size:12.5px}
+.qr{display:flex;gap:8px;flex-wrap:wrap;align-self:flex-start;margin-top:2px;animation:pop .4s both}
+.qr button{padding:10px 15px;border-radius:999px;border:1px solid var(--bds);background:rgba(255,255,255,.85);font:500 13.5px var(--sans);color:var(--ink)}
+.qr button:hover{border-color:var(--green)}
+.ritcard{display:flex;gap:12px;align-items:center;background:var(--mint1);border-radius:20px;padding:15px 16px;margin-top:22px}
+.ritcard svg{width:22px;height:22px;color:var(--greent);flex:none}
+.ritcard b{display:block;font-size:16px}.ritcard span{font-size:13px;color:var(--ink66)}
+.lib .mini .chip{margin:0 0 4px}
+.notifs.five{gap:9px;margin-top:14px}.notifs.five .nt{padding:12px 14px}.notifs.five .nt span{font-size:12.5px;line-height:1.35}
+
+/* ===== Phase 2 ===== */
+.banner{position:absolute;left:10px;right:10px;top:54px;z-index:80;display:flex;gap:11px;padding:12px 14px;border-radius:22px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 40px -14px rgba(25,59,48,.55);text-align:left;transform:translateY(-140%);opacity:0;transition:transform .55s var(--spring),opacity .3s;pointer-events:none}
+body.fsmode .banner{top:12px}
+.banner.show{transform:none;opacity:1;pointer-events:auto}
+.ap svg{width:26px;height:auto}.banner .ap{width:34px;height:34px;border-radius:9px;background:var(--green);color:#fff;font:700 13px var(--serif);display:flex;align-items:center;justify-content:center;flex:none}
+.banner small{display:flex;justify-content:space-between;font-size:11px;color:rgba(38,51,44,.6);font-weight:600;letter-spacing:.04em}
+.banner b{display:block;font-size:14px;margin:1px 0}.banner span{font-size:12.5px;color:rgba(38,51,44,.78);line-height:1.35;display:block}
+.insight{display:block;margin-top:12px;padding:18px}
+.insight h4{font:500 21px/1.2 var(--serif);margin:8px 0 8px;color:var(--ink);text-transform:none;letter-spacing:-.01em}
+.insight p{font-size:13.5px;line-height:1.5;color:var(--ink66);margin:0 0 12px}
+.insight .qr{margin:0;animation:none}
+.insight .thx{font-size:13.5px;color:var(--greent);font-weight:500}
+.fbc{margin-top:14px;padding:16px 18px}
+.fbc .fbo{display:flex;gap:12px;align-items:center;width:100%;padding:12px 0;border-top:1px solid var(--bd);text-align:left;font-size:14.5px;color:var(--ink)}
+.fbc .fbo:first-of-type{border-top:0;margin-top:4px}
+.fbc .fbo i{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--ink55);flex:none;position:relative;transition:.25s}
+.fbc .fbo.sel i{border-color:var(--green);background:var(--green);box-shadow:inset 0 0 0 4px #fff}
+.mo-score{display:flex;justify-content:center;align-items:flex-end;gap:22px;text-align:center;margin-top:8px}
+.mo-score b{display:block;font:600 34px var(--sans);color:var(--greent)}.mo-score .o b{color:var(--ink55)}
+.mo-score span{font-size:12.5px;color:var(--ink55)}
+.mo-score .ar{font-size:18px;color:var(--ink55);padding-bottom:22px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.tiles .card{padding:14px 16px;border-radius:22px}.tiles b{display:block;font:600 24px var(--sans);color:var(--greent)}.tiles span{font-size:12.5px;color:var(--ink66)}
+.persp{background:var(--mint1);border-radius:22px;padding:16px 18px;margin-top:10px}
+.persp p{font-size:14px;line-height:1.55;color:var(--ink);margin:6px 0 0}
+.calrow{display:flex;gap:12px;align-items:center;margin-top:10px;padding:14px 16px}
+.calrow svg.ic{width:22px;height:22px;color:var(--greent);flex:none}.calrow b{display:block;font-size:14.5px}.calrow span{font-size:12.5px;color:var(--ink55)}
+.tl .now{cursor:pointer}
+
+/* ===== Andrew round 3: onboarding + Foundation Week ===== */
+.scale.ten{grid-template-columns:repeat(5,1fr);gap:9px}
+.scale.ten button{font-size:16px}
+.ends{display:flex;justify-content:space-between}
+.apr{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}
+.apr .voice{display:block;text-align:left;padding:13px 16px}
+.apr .voice b{display:block;font-size:15px}.apr .voice span{font-size:12.5px;color:var(--ink55)}
+.fwdots{display:flex;gap:6px;margin:8px 0 2px}.fwdots i{width:22px;height:4px;border-radius:2px;background:var(--bds)}.fwdots i.d{background:var(--green)}
+.noteC{display:block;margin-top:12px;padding:18px}
+.noteC b{display:block;font-size:15px}.noteC small{display:block;font-size:12px;color:var(--ink55);margin-bottom:8px}
+.noteC p{font-size:14px;line-height:1.55;color:var(--ink66);margin:0 0 14px}
+.nextc{display:block;margin-top:12px;padding:16px 18px}
+.nextc b{display:block;font:500 19px/1.25 var(--serif);margin:6px 0 2px}.nextc span{font-size:13px;color:var(--ink55);display:block}
+.nextc .lnk{margin-top:8px;font-weight:600;font-size:13px}
+.tiles2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.tiles2 .card{display:block;text-align:left;padding:15px 16px;border-radius:22px}
+.tiles2 b{display:block;font:600 24px var(--sans);color:var(--greent);margin:6px 0 2px}.tiles2 span{font-size:12.5px;color:var(--ink66)}
+.ta{width:100%;min-height:150px;border-radius:22px;border:1px solid var(--bds);background:#fff;padding:16px;font:16px/1.5 var(--sans);color:var(--ink);resize:none;outline:0;margin-top:16px}
+.ta:focus{border-color:var(--green)}
+.nl{display:grid;gap:12px;margin-top:18px}
+.nl div{display:flex;gap:14px;align-items:flex-start}
+.nl i{font:600 13px var(--lab);font-style:normal;color:var(--greent);background:var(--mint1);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.nl p{font-size:15px;line-height:1.45;padding-top:5px}
+.fuq{display:grid;gap:8px;margin-top:6px}
+.fuq button{padding:13px 16px;border-radius:18px;border:1px solid var(--bds);background:rgba(255,255,255,.85);font:500 14px var(--sans);color:var(--ink);text-align:left}
+.fuq button:hover{border-color:var(--green)}
+.vtxt{font:italic 500 20px/1.45 var(--serif);color:var(--ink);margin:16px 0 0;outline:0}
+.vtxt[contenteditable=true]{background:#fff;border-radius:16px;padding:12px;font-style:normal}
+.gc{margin-top:10px;padding:16px 18px}.gc .lab{margin-bottom:6px}.gc b{display:block;font:500 19px/1.25 var(--serif);margin-bottom:4px}.gc span{font-size:13.5px;color:var(--ink66);line-height:1.45}
+.pcard{display:flex;gap:12px;align-items:center;margin-top:10px;padding:14px 16px;width:100%;text-align:left}
+.pcard b{display:block;font-size:15px}.pcard span{font-size:12.5px;color:var(--ink55)}
+.pcard .ch{margin-left:auto;color:var(--ink55)}
 </style>
 </head>
 <body class="fsmode">
@@ -515,6 +613,7 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
 <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.8L3 21l1.9-5.1A8.4 8.4 0 1 1 21 11.5z"/></symbol>
 <symbol id="i-head" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></symbol>
+<symbol id="glogo" viewBox="0 0 41 29"><path d="M23.7469 5.1311C23.9948 3.4409 23.9888 2.05568 23.327 2.03134C21.2165 1.95701 17.8982 9.7314 19.9741 9.54901C22.2617 9.3474 23.7469 5.13152 23.7469 5.13152L23.7369 7.60039C23.7369 7.60039 21.9568 11.2836 18.7937 11.2268C14.3663 11.1474 16.9977 0.843034 22.6624 0.462879C25.2107 0.292023 25.186 2.45677 24.7264 4.2734C24.4589 5.33185 23.6844 5.55909 23.7469 5.1311Z"/><path d="M38.3001 13.952C33.9325 13.3967 28.7556 13.3796 24.1151 13.503C26.1517 7.30951 26.8834 1.50039 28.6507 1.03054C28.2239 0.351385 26.7953 -0.064222 25.604 0.676012C24.0626 1.63195 23.4588 7.54272 21.4998 13.609C10.4683 14.207 0.156585 17.0295 0.00185471 23.4644C-0.146942 29.7143 8.69047 30.2709 14.5474 27.1314C18.4389 25.0457 21.0534 21.3701 22.6691 17.3341C22.938 16.663 23.3227 15.6981 23.3227 15.6981L22.1424 15.3816C22.6048 15.3474 23.4706 15.3427 23.4711 15.3389C24.4597 15.3104 25.4654 15.2962 26.4881 15.2962H26.4908C30.5567 15.3017 36.7149 15.7442 40.0012 16.2718C40.0012 16.2748 40.5526 14.2377 38.3001 13.952ZM10.4911 26.7316C4.37036 28.1698 1.34331 25.9119 1.66783 23.1748C2.25206 18.2456 10.7855 16.0531 20.8608 15.4534C18.9369 20.6316 15.924 25.4561 10.4911 26.7316Z"/></symbol>
 <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
 <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></symbol>
 <symbol id="i-kb" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
@@ -547,7 +646,9 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
     <div class="list">
       <button data-go="splash">Launch</button>
       <button data-go="welcome">Welcome</button>
+      <button data-go="name">Your name</button>
       <button data-go="b1">Intro 1</button>
+      <button data-go="courage">Courage</button>
       <button data-go="b2">Intro 2</button>
       <button data-go="b3">Intro 3</button>
       <button data-go="before">One question</button>
@@ -556,7 +657,9 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <button data-go="score">Your score</button>
       <button data-go="signup">Create account</button>
       <button data-go="ready">First session intro</button>
-      <button data-go="firstimprint">First Imprint</button>
+      <button data-go="post">Session summary</button>
+      <button data-go="allow">Reminders</button>
+      <button data-go="jrny">Your journey</button>
       <button data-go="trial">Free trial</button>
     </div>
     <h4>Account</h4>
@@ -571,6 +674,16 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
     <div class="list">
       <button data-go="today">Today</button>
       <button data-go="ritual">Weekly time</button>
+      <button data-go="discovery">Discovery</button>
+      <button data-go="reflect">Reflection</button>
+      <button data-go="vision">Future Vision</button>
+      <button data-go="growth">Growth areas</button>
+      <button data-go="plan">Growth plan</button>
+      <button data-go="chapter">First chapter</button>
+      <button data-go="next">Next chapter</button>
+      <button data-go="paused">Paused</button>
+      <button data-go="done">Session complete</button>
+      <button data-go="month">30-day review</button>
       <button data-go="coach">Coach</button>
       <button data-go="imprints">Imprints</button>
       <button data-go="mylife">My Life</button>
@@ -598,10 +711,19 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
         <div><h2 class="t">Become the person <em>you want to be.</em></h2>
         <p class="sub">A coach who understands you. A journey that is uniquely yours. A future worth working toward.</p></div>
       </div>
-      <button class="btn" data-go="b1">Get started <svg class="ic"><use href="#i-arrow"/></svg></button>
-      <p class="note" style="text-align:center">Takes about two minutes to begin.</p>
+      <button class="btn" data-go="name">Get started <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <p class="note" style="text-align:center">Begin with a few minutes of self-reflection.</p>
       <p class="small" style="margin-top:6px">Already have an account? <button class="lnk" data-go="login">Sign in</button></p>
     </div></section>
+
+    <!-- NAME -->
+    <section class="scr fl" id="s-name">
+      <button class="back" data-go="welcome"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <h2 class="t" style="margin-top:56px">What should I <em>call you?</em></h2>
+      <p class="sub" style="font-style:italic">Our journey together is personal. Let's start by getting to know one another.</p>
+      <label class="fld" style="margin-top:26px"><span>First name</span><input type="text" id="nameIn" placeholder="Alex" autocomplete="given-name"></label>
+      <div class="ctabar"><button class="btn" id="nameGo" style="margin-top:16px">Continue <svg class="ic"><use href="#i-arrow"/></svg></button></div>
+    </section>
 
     <!-- ASSESSMENT -->
     <section class="scr" id="s-assess">
@@ -609,21 +731,20 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <div class="prog" id="prog"></div>
       <div class="lab g" id="qdim">Health &amp; Fitness</div>
       <h2 class="t" id="qtext" style="margin-top:10px;font-size:30px"></h2>
-      <div class="scale" id="scale"></div>
-      <div class="ends"><span>Not at all</span><span>Completely</span></div>
-      <p class="note" style="margin-top:34px">Three questions to start. I'll explore the other five areas with you in our sessions. 1 is not at all, 5 is completely.</p>
+      <div class="scale ten" id="scale"></div>
+      <div class="ends" style="margin-top:12px"><span>Not at all satisfied</span><span>Completely satisfied</span></div>
+      <p class="note" style="margin-top:30px">There is no right or wrong answer. This is simply a reflection of where you are today.</p>
     </section>
 
     <!-- SCORE -->
     <section class="scr fl" id="s-score">
       <div class="lab g" style="margin-top:6px;text-align:center">Your Goals Life Score</div>
       <div class="ring"><svg viewBox="0 0 176 176" width="176" height="176"><circle cx="88" cy="88" r="76" fill="none" stroke="#E6EFE9" stroke-width="12"/><circle id="arc" cx="88" cy="88" r="76" fill="none" stroke="#86B59A" stroke-width="12" stroke-linecap="round" stroke-dasharray="477.5" stroke-dashoffset="477.5" style="transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)"/></svg><div class="n"><b id="num">0</b><span>out of 100</span></div></div>
-      <p style="text-align:center;font-size:13px;color:var(--ink55);margin-bottom:14px">An early read, based on 3 of 8 areas</p>
+      <p style="text-align:center;font-size:13px;color:var(--ink55);margin-bottom:14px">Based on all 8 areas of your life</p>
       <div class="card" style="padding:8px 18px" id="dims"></div>
-      <div class="quote" style="margin-top:14px"><b>Your coach's perspective</b>From these first answers, there may be a gap between how you feel in some areas and the life you want. Let's explore what a more fulfilling future could look like for you.</div>
-      
-      <p class="note">Illustrative result. Scores reflect self-reported perceptions, not an objective or clinical assessment.</p>
-      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="signup">Save my score <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <div class="quote" style="margin-top:14px" id="refl"></div>
+      <p class="note">Scores reflect your own satisfaction, not an objective or clinical assessment.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="signup">Continue my journey <svg class="ic"><use href="#i-arrow"/></svg></button>
     </div>
     </section>
 
@@ -639,13 +760,19 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
         <button class="voice" data-v="alexander"><b>Alexander</b><span>Confident and direct</span><span class="vq"><i></i><i></i><i></i></span></button>
         <button class="voice" data-v="emma"><b>Emma</b><span>Calm and encouraging</span><span class="vq"><i></i><i></i><i></i></span></button>
       </div>
+      <div class="lab" style="margin-top:22px">Choose a coaching approach</div>
+      <div class="apr" id="appr">
+        <button class="voice" data-a="Supportive"><b>Gentle and supportive</b><span>Encouraging, with a soft touch</span></button>
+        <button class="voice sel" data-a="Balanced"><b>Balanced and thoughtful</b><span>Supportive, and willing to push back</span></button>
+        <button class="voice" data-a="Direct"><b>Direct and challenging</b><span>Candid, and focused on action</span></button>
+        <button class="voice" data-a="Adaptive"><b>Adaptive to my needs</b><span>I'll adjust to how you're feeling</span></button>
+      </div>
       <details class="fine"><summary>Fine-tune your coach <span>Optional</span></summary>
-      <div class="lab" style="margin-top:22px">Coaching personality</div>
-      <div class="seg" id="pers"><button>Supportive</button><button class="sel">Balanced</button><button>Direct</button><button>Reflective</button></div>
       <div class="lab" style="margin-top:22px">How much would you like to be challenged?</div>
       <div class="range"><input type="range" min="1" max="5" value="3" id="chal"><div class="ends" style="margin-top:2px"><span>Gentle</span><span>Very direct</span></div></div>
       <div class="hint" id="chalhint">Compassionate, and willing to push back.</div>
       </details>
+      <p class="note" style="margin-top:12px">Voice and approach are chosen separately, and you can change both at any time.</p>
       <div class="card row" style="margin-top:18px;padding:14px;height:72px;overflow:hidden"><div class="orb sm"></div><div style="font-size:13.5px;line-height:1.4"><b id="pickSum">James &middot; Balanced</b><br><span id="pickSub" style="color:var(--ink55)">Balanced challenge</span></div></div>
       <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="assess">Continue <svg class="ic"><use href="#i-arrow"/></svg></button></div>
     </section>
@@ -653,36 +780,39 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
     <!-- RITUAL -->
     <section class="scr fl" id="s-ritual">
       <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
-      <div class="bhint" style="margin-bottom:12px"><div class="bi"><svg viewBox="0 0 64 64"><use href="#bird"/></svg></div></div>
-      <h2 class="t">Set aside <em>20 minutes</em> a week.</h2>
-      <p class="sub">Life moves quickly, and it's easy to spend all your time responding to everyone else. I'd like you to set aside time that is only for you, your growth and the life you're working toward. No distractions. No obligations.</p>
-      <p class="sub" style="color:var(--ink);font-weight:500">When would be the best time for us to meet?</p>
-      <div class="lab" style="margin-top:22px">Day</div>
-      <div class="seg seven" id="day" style="grid-template-columns:repeat(7,1fr)"><button>M</button><button>T</button><button>W</button><button>T</button><button>F</button><button>S</button><button class="sel">S</button></div>
-      <div class="lab" style="margin-top:20px">Time</div>
-      <div class="seg three" id="tm"><button>Morning</button><button>Afternoon</button><button class="sel">Evening</button></div>
-      <div class="card row" style="margin-top:20px;padding:14px"><svg class="ic" style="color:var(--green)"><use href="#i-cal"/></svg><div style="font-size:14px"><b id="ritSum">Sundays, evening</b><br><span style="color:var(--ink55);font-size:12.5px">A gentle reminder, never a streak</span></div></div>
-      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="lock" data-toast="Weekly time saved. Here is how reminders will look.">Continue <svg class="ic"><use href="#i-arrow"/></svg></button></div>
+      <div class="lab g" style="margin-top:6px">Your weekly coaching ritual</div>
+      <h2 class="t" style="margin-top:8px">Make a little time <em>for yourself.</em></h2>
+      <p class="sub">One moment each week dedicated entirely to you, your growth and your future.</p>
+      <div class="lab" style="margin-top:22px">Choose your day</div>
+      <div class="seg seven" id="day" style="grid-template-columns:repeat(7,1fr)"><button>Mon</button><button>Tue</button><button>Wed</button><button>Thu</button><button>Fri</button><button>Sat</button><button class="sel">Sun</button></div>
+      <div class="lab" style="margin-top:18px">Choose your time</div>
+      <select class="sel2" id="rtime" aria-label="Time"><option>6:00 AM</option><option>7:00 AM</option><option>8:00 AM</option><option>12:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option selected>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option></select>
+      <div class="lab" style="margin-top:18px">Remind me</div>
+      <select class="sel2" id="rrem" aria-label="Reminder"><option>At the time</option><option>15 minutes before</option><option selected>30 minutes before</option><option>1 hour before</option></select>
+      <div class="ritcard"><svg class="ic"><use href="#i-cal"/></svg><div><b id="ritSum">Every Sunday</b><span id="ritSub">7:00 PM &middot; 20 minutes</span></div></div>
+      <div class="card calrow"><svg class="ic"><use href="#i-cal"/></svg><div><b>Add to my calendar</b><span>Apple Calendar or Google Calendar</span></div><button class="sw" id="calSw" role="switch" aria-label="Add to my calendar"></button></div>
+      <p class="note" style="margin-top:10px">Recurring, not restrictive. Complete a session earlier, later or on another day without losing your progress.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" id="ritGo" data-go="lock" data-toast="Weekly session established. Here is how reminders will look.">Establish my weekly session</button>
+      <p class="note" style="text-align:center;margin-top:10px">You can always reschedule or change your preferences.</p></div>
     </section>
 
     <!-- TRIAL -->
     <section class="scr fl" id="s-trial">
-      <h2 class="t" style="margin-top:36px">Keep your coach, <em>7 days</em> free.</h2>
-      <p class="sub">You've had your first session and your first Imprint. Continue the journey with weekly sessions and Imprints made for you.</p>
+      <h2 class="t" style="margin-top:36px">Continue your journey, <em>7 days</em> free.</h2>
+      <p class="sub">You've begun something meaningful. Choose a plan to start your free week. Nothing is charged until it ends.</p>
       <div class="plans" id="plans">
-        <button class="plan sel"><span class="save">Save about 50%</span><i class="rd"></i><div><b>Annual</b><span>7 days free, then $119.99 a year</span></div><div class="pr">$10<small style="font-size:12px;font-weight:500">/mo</small></div></button>
-        <button class="plan"><i class="rd"></i><div><b>Monthly</b><span>7 days free, then billed monthly</span></div><div class="pr">$19.99<small style="font-size:12px;font-weight:500">/mo</small></div></button>
+        <button class="plan sel"><span class="save">Save about 50%</span><i class="rd"></i><div><b>Annual</b><span>7 days free, then $120 a year ($10 a month)</span></div><div class="pr">$120<small style="font-size:12px;font-weight:500">/yr</small></div></button>
+        <button class="plan"><i class="rd"></i><div><b>Monthly</b><span>7 days free, then $20 a month</span></div><div class="pr">$20<small style="font-size:12px;font-weight:500">/mo</small></div></button>
       </div>
       <div class="incl">
-        <div><svg><use href="#i-chk"/></svg>Voice and text coaching sessions, weekly or on demand</div>
+        <div><svg><use href="#i-chk"/></svg>A guided 7-day Foundation Week built around you</div>
+        <div><svg><use href="#i-chk"/></svg>Weekly sessions, Discovery sessions and Talk now</div>
         <div><svg><use href="#i-chk"/></svg>Personal Imprints made from your own conversations</div>
-        <div><svg><use href="#i-chk"/></svg>A coach that remembers and challenges you</div>
         <div><svg><use href="#i-chk"/></svg>You control what your coach remembers</div>
       </div>
-      
-      <p class="note" style="text-align:center">We'll remind you before your trial ends. Cancel anytime in Settings. Pricing shown is a test hypothesis.</p>
-      <div class="ctabar"><button class="btn" style="margin-top:20px" data-go="today">Start my free trial</button>
-      <div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="today">Not now</button></div>
+      <p class="note" style="text-align:center">Free until December 24, then your plan renews unless you cancel in Settings. We'll remind you two days before. Pricing is a test hypothesis.</p>
+      <div class="ctabar"><button class="btn" id="startTrial" style="margin-top:20px" data-go="today">Start my free trial</button>
+      <div style="text-align:center"><button class="lnk" id="notNow" style="margin-top:12px;font-weight:500" data-go="today">Not now</button></div>
     </div>
     </section>
 
@@ -692,12 +822,9 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
         <path d="M23.7469 5.1311C23.9948 3.4409 23.9888 2.05568 23.327 2.03134C21.2165 1.95701 17.8982 9.7314 19.9741 9.54901C22.2617 9.3474 23.7469 5.13152 23.7469 5.13152L23.7369 7.60039C23.7369 7.60039 21.9568 11.2836 18.7937 11.2268C14.3663 11.1474 16.9977 0.843034 22.6624 0.462879C25.2107 0.292023 25.186 2.45677 24.7264 4.2734C24.4589 5.33185 23.6844 5.55909 23.7469 5.1311Z" fill="#193B30"/>
         <path d="M38.3001 13.952C33.9325 13.3967 28.7556 13.3796 24.1151 13.503C26.1517 7.30951 26.8834 1.50039 28.6507 1.03054C28.2239 0.351385 26.7953 -0.064222 25.604 0.676012C24.0626 1.63195 23.4588 7.54272 21.4998 13.609C10.4683 14.207 0.156585 17.0295 0.00185471 23.4644C-0.146942 29.7143 8.69047 30.2709 14.5474 27.1314C18.4389 25.0457 21.0534 21.3701 22.6691 17.3341C22.938 16.663 23.3227 15.6981 23.3227 15.6981L22.1424 15.3816C22.6048 15.3474 23.4706 15.3427 23.4711 15.3389C24.4597 15.3104 25.4654 15.2962 26.4881 15.2962H26.4908C30.5567 15.3017 36.7149 15.7442 40.0012 16.2718C40.0012 16.2748 40.5526 14.2377 38.3001 13.952ZM10.4911 26.7316C4.37036 28.1698 1.34331 25.9119 1.66783 23.1748C2.25206 18.2456 10.7855 16.0531 20.8608 15.4534C18.9369 20.6316 15.924 25.4561 10.4911 26.7316Z" fill="#193B30"/>
       </svg><div class="sp"></div><button class="av" data-go="settings" aria-label="Settings">A</button></div>
-      <div class="greet"><div class="lab">Monday, March 15</div><h2 class="t" style="margin-top:8px">Good morning, <em><span class="nm">Alex</span>.</em></h2><p class="sub" style="margin-top:8px">Every day is a chance to become a little more of who you want to be.</p></div>
-      <div class="hero"><div class="lab g">A moment for yourself</div><h3>Let's reconnect.</h3><p>Your weekly coaching session is ready. Let's explore how things have been going and where you'd like to go next.</p><button class="btn" data-go="coach" data-start="1">Begin my session <small style="opacity:.8;font-weight:500">20 min</small></button></div>
-      <button class="card bhint" data-go="ritual" style="margin-top:16px;width:100%"><div class="bi"><svg viewBox="0 0 24 24" class="ic" style="stroke:#193B30"><use href="#i-cal"/></svg></div><div><b>Set your weekly time</b><span>Choose when we meet and how I remind you</span></div></button>
-      <div class="lab" style="margin:22px 0 2px">Created for you</div>
-      <button class="card mini" data-go="imprints"><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-play"/></svg></div><div><span class="chip" style="margin-bottom:5px">New Imprint</span><b>Becoming Unafraid</b><span>Confidence and courage &middot; 8 min</span></div></button>
-      <button class="card mini" data-go="mylife" style="display:block"><div class="lab">Your Life Score</div><div class="stat"><div class="big">+6</div><div style="font-size:13px;color:var(--ink66);line-height:1.4">since your first assessment<br><b style="color:var(--greent)">View your evolution</b></div></div></button>
+      <div id="daysw"><div class="seg" id="dsA"><button class="sel" data-day="d1">D1</button><button data-day="d2">D2</button><button data-day="d3">D3</button><button data-day="d4">D4</button><button data-day="d5">D5</button><button data-day="d6">D6</button><button data-day="d7">D7</button></div><div class="seg nosel" id="dsB"><button data-day="sun">Sun</button><button data-day="mon">Mon</button><button data-day="thu">Thu</button><button data-day="fri">Fri</button><button data-day="sat">Sat</button><button data-day="mo">30d</button><button data-day="pp">Paused</button></div></div>
+      <div class="greet"><div class="lab" id="tdLab">Sunday evening</div><h2 class="t" style="margin-top:8px" id="tdHi">Good evening, <em><span class="nm">Alex</span>.</em></h2></div>
+      <div id="todayBody"></div>
     </section>
 
     <!-- COACH -->
@@ -708,7 +835,7 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
         <div class="orbwrap" style="padding:30px 0 6px"><div class="orb"></div></div>
         <div class="modes">
           <button class="card mode" data-session="weekly"><div class="mi"><svg class="ic"><use href="#i-cal"/></svg></div><div><b>Weekly session</b><span>20 minutes &middot; Sunday evening</span></div></button>
-          <button class="card mode" data-session="discovery"><div class="mi"><svg class="ic"><use href="#i-compass"/></svg></div><div><b>Discovery session</b><span>Go deeper on one area of your life</span></div></button>
+          <button class="card mode" data-go="discovery"><div class="mi"><svg class="ic"><use href="#i-compass"/></svg></div><div><b>Discovery session</b><span>Go deeper on one area of your life</span></div></button>
           <button class="card mode" data-session="ondemand"><div class="mi"><svg class="ic"><use href="#i-chat"/></svg></div><div><b>Talk now</b><span>One tap. Your coach already knows the context.</span></div></button>
         </div>
       </div>
@@ -727,24 +854,27 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <div class="lab g" style="margin-top:6px">Imprints</div>
       <h2 class="t" style="margin-top:8px">Created <em>exclusively</em> for you.</h2>
       <div class="player">
-        <div class="lab g">New &middot; from your last session</div>
-        <h3>Becoming Unafraid</h3><div class="tag">Confidence &middot; Courage &middot; Personal freedom</div>
+        <div class="lab g">Your active Imprint</div>
+        <h3>Becoming Unafraid</h3><div class="tag">Created following your Sunday session &middot; Confidence &amp; courage</div>
         <div class="wave" id="wave"></div>
         <div class="time"><span id="tcur">0:00</span><span>8:42</span></div>
         <div class="ctrl"><button class="sk" id="skb" aria-label="Back 15"><svg class="ic" style="width:26px;height:26px"><use href="#i-skipb"/></svg></button><button class="pb" id="pb" aria-label="Play"><svg viewBox="0 0 24 24"><use href="#i-play" id="pbi"/></svg></button><button class="sk" id="skf" aria-label="Forward 15"><svg class="ic" style="width:26px;height:26px"><use href="#i-skipf"/></svg></button></div>
         <div class="snd" id="snd"><button class="sel">Ambient piano</button><button>Ocean</button><button>Nature</button><button>Voice only</button></div>
       </div>
-      <div class="coachnote"><b>A message from your coach</b>During our last session, we explored your fear of uncertainty and how it has shaped some of your biggest decisions. I made this to help you reconnect with your courage and the freedom you've described wanting.</div>
-      <div class="lab" style="margin:22px 0 0">Your library</div>
-      <button class="card mini" data-demo="Illustrative: this Imprint would play here."><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-head"/></svg></div><div><b>Present at Home</b><span>Relationships &middot; 6 min</span></div></button>
-      <button class="card mini" data-demo="Illustrative: this Imprint would play here."><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-head"/></svg></div><div><b>Room to Breathe</b><span>Boundaries &middot; 10 min</span></div></button>
+      <div class="coachnote"><b>A recommendation from your coach</b>I'd encourage you to revisit this Imprint throughout the week as you explore the relationship between uncertainty and opportunity.</div>
+      <div class="card fbc" id="fbc"><div class="lab g">How has this Imprint resonated with you?</div>
+        <button class="fbo"><i></i>It's been deeply meaningful.</button><button class="fbo"><i></i>Some parts have resonated with me.</button><button class="fbo"><i></i>It hasn't really connected with me.</button>
+        <p class="note" id="fbThx" style="display:none;margin-top:8px;color:var(--greent)">Thank you. This helps me shape what I create for you next.</p></div>
+      <div class="lab" style="margin:22px 0 0">Earlier Imprints</div>
+      <button class="card mini" data-demo="Illustrative: this Imprint would play here."><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-head"/></svg></div><div><span class="chip">Supporting</span><b>Present at Home</b><span>Relationships &middot; 6 min</span></div></button>
+      <button class="card mini" data-demo="Illustrative: this Imprint would play here."><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-head"/></svg></div><div><span class="chip">Archived</span><b>Room to Breathe</b><span>Boundaries &middot; 10 min</span></div></button>
     </section>
 
     <!-- MY LIFE -->
     <section class="scr pad-tab ml" id="s-mylife">
       <div class="lab g" style="margin-top:6px">My Life</div>
       <h2 class="t" style="margin-top:8px">The person you're <em>becoming.</em></h2>
-      <div class="card row" style="margin-top:16px"><div><div class="lab">Life Score</div><div class="serif" style="font-size:44px;line-height:1.05;color:var(--greent)">74</div></div><div class="sp"></div><div style="text-align:right;font-size:13px;color:var(--ink66);line-height:1.45">Up from 68<br>Next check-in in 12 days</div></div>
+      <div class="card row" style="margin-top:16px"><div><div class="lab">Life Score</div><div class="serif" id="mlScore" style="font-size:44px;line-height:1.05;color:var(--greent)">61</div></div><div class="sp"></div><div style="text-align:right;font-size:13px;color:var(--ink66);line-height:1.45">Your starting point<br>Next check-in in 30 days</div></div>
       <div class="card" style="margin-top:12px"><div class="bhint"><div class="bi" style="width:56px;height:56px"><svg viewBox="0 0 64 64" style="width:40px;height:40px"><use href="#bird"/></svg></div><div><div class="lab">Your bird</div><b style="font-size:17px">Learning to fly</b><span>It grows as your Life Score and consistency do.</span></div></div>
         <div class="bstage"><div><svg viewBox="0 0 64 64"><use href="#bird-egg"/></svg>Egg</div><div><svg viewBox="0 0 64 64"><use href="#bird-chick"/></svg>Fledgling</div><div class="on"><svg viewBox="0 0 64 64"><use href="#bird"/></svg>Flying</div><div><svg viewBox="0 0 64 64"><use href="#bird-soar"/></svg>Soaring</div></div></div>
       <div class="card" style="margin-top:12px"><div class="lab">Where you began</div><div class="serif" id="beganTxt" style="font-size:18px;line-height:1.35;margin-top:8px">&ldquo;I want more freedom in how I spend my time.&rdquo;</div><p class="sub" style="font-size:13px;margin-top:8px">Your coach will revisit this with you in six months.</p></div>
@@ -757,11 +887,14 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <div class="quote" style="margin-top:12px"><b>This week's commitment</b>Say "let me think about it" before agreeing to a request. Your coach will ask how it went.</div>
       <h4>An insight from your coach</h4>
       <div class="card"><div class="fs">You may be waiting for <em>certainty.</em></div><p class="sub" style="font-size:14px;margin-top:10px">You've described several opportunities you wanted to pursue but didn't. I wonder whether waiting to feel completely certain is protecting you from risk, or keeping you from the life you want. Does this resonate?</p><div class="resp" id="resp"><button>It does</button><button>Somewhat</button><button>Not quite</button></div></div>
-      <h4>My Future Self</h4>
-      <div class="card"><div class="fs">I approach life with <em>confidence rather than fear.</em> I trust my ability to make hard decisions, and I'm present with the people I love.</div><button class="btn ghost" data-demo="Illustrative: your Future Self vision would be read aloud here." style="margin-top:14px;padding:13px"><svg class="ic" style="color:var(--green)"><use href="#i-play"/></svg>Listen to your vision</button></div>
+      <div id="confIns"></div>
+      <h4>My Discoveries</h4>
+      <div id="discList"><p class="note" id="discNone">Discoveries you confirm with your coach will appear here.</p></div>
+      <h4>My Future Vision</h4>
+      <div class="card"><div class="fs">A life with <em>greater freedom.</em> Professional ambition and personal happiness, side by side, with meaningful time for the people I love.</div><button class="lnk" data-go="vision" style="margin-top:10px;font-weight:600">Open my vision</button><button class="btn ghost" data-demo="Illustrative: your Future Self vision would be read aloud here." style="margin-top:14px;padding:13px"><svg class="ic" style="color:var(--green)"><use href="#i-play"/></svg>Listen to your vision</button></div>
       <h4>My Evolution</h4>
       <div class="tl card" style="padding:18px 18px 4px 36px">
-        <div class="now"><small>April 1</small><b>Your monthly reflection</b><span>Your Life Score moved from 68 to 74.</span></div>
+        <div class="now" data-go="month"><small>April 1</small><b>Your monthly reflection</b><span>Your Life Score moved from 68 to 74.</span></div>
         <div><small>March 18</small><b>A step forward</b><span>You explored a business idea you'd been hesitant to pursue.</span></div>
         <div><small>March 4</small><b>Your first Imprint</b><span>Becoming Unafraid</span></div>
         <div><small>March 3</small><b>A meaningful realization</b><span>Fear of uncertainty has shaped your career decisions.</span></div>
@@ -774,25 +907,31 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
 
     <!-- THE BEGINNING 1 -->
     <section class="scr bgn" id="s-b1">
-      <div class="top"><button class="bback" data-go="welcome" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
+      <div class="top"><button class="bback" data-go="name" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
       <div class="ill fi" style="--d:.05s"><svg viewBox="0 0 168 168"><defs><radialGradient id="gOrbB" cx="36%" cy="30%" r="75%"><stop offset="0" stop-color="#f3faf5"/><stop offset=".45" stop-color="#9fcdb4"/><stop offset="1" stop-color="#4f8f74"/></radialGradient></defs><circle class="rg" cx="84" cy="84" r="80" fill="none" stroke="#c3cdc2"/><circle class="rg d1" cx="84" cy="84" r="68" fill="none" stroke="#c3cdc2"/><circle cx="84" cy="84" r="54" fill="url(#gOrbB)"/></svg></div>
       <h2 class="fi say" style="--d:.4s;font-size:30px">Hi, <span class="nm">Alex</span>.</h2>
-      <h3 class="fi say" style="--d:.9s">We're about to embark on an incredible journey together.</h3>
+      <h3 class="fi say" style="--d:.9s">We're about to embark on a journey together.</h3>
       <p class=" fi say" style="--d:1.5s">A journey of self-discovery, personal growth and becoming the person you truly want to be.</p>
-      <h3 class="fi say" style="--d:2.2s">Meaningful change takes courage.</h3>
-      <p class=" fi say" style="--d:2.5s">I'll challenge your thinking and help you explore what may be holding you back. If you're willing to embrace the process, this could become a turning point.</p>
+      <p class=" fi say" style="--d:2.2s">I'm your personal AI life coach. My role is to help you gain clarity, discover what's possible, work through what's holding you back and make meaningful progress toward the life you want.</p>
       <button class="listen fi" id="listenBtn" style="--d:2.8s"><span class="eq"><i></i><i></i><i></i></span><span id="listenTxt">Listen to your coach</span></button>
-      <div class="bot"><button class="bnext" data-go="b2">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i class="on"></i><i></i><i></i></div><p class="ainote">I'm your AI life coach.</p></div></div>
+      <div class="bot"><button class="bnext" data-go="courage">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i class="on"></i><i></i><i></i><i></i></div><p class="ainote">I'm your AI life coach.</p></div></div>
+    </section>
+    <!-- THE BEGINNING 1B: COURAGE -->
+    <section class="scr bgn" id="s-courage">
+      <div class="top"><button class="bback" data-go="b1" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
+      <div class="ill fi" style="--d:.05s"><svg viewBox="0 0 168 168"><g fill="none" stroke="#c3cdc2"><circle class="rg" cx="84" cy="84" r="70"/><circle class="rg d1" cx="84" cy="84" r="58"/></g><path d="M44 120 Q64 112 74 98 T104 76 T126 46" fill="none" stroke="#2a6a52" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 7"/><circle cx="44" cy="120" r="6" fill="#d3e3d8" stroke="#2a6a52" stroke-width="2"/><circle cx="126" cy="46" r="9" fill="#86B59A" stroke="#2a6a52" stroke-width="2"/></svg></div>
+      <h2 class="fi say" style="--d:.4s">Meaningful change takes courage.</h2>
+      <p class=" fi say" style="--d:1.0s">Our journey together won't always be easy. I'll challenge your thinking, encourage you to look within and help you explore what may be holding you back.</p>
+      <p class=" fi say" style="--d:1.8s">If you're willing to embrace the process, our time together could become a defining turning point in your life.</p>
+      <div class="bot"><button class="bnext" data-go="b2">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i class="on"></i><i></i><i></i></div></div></div>
     </section>
     <!-- THE BEGINNING 2 -->
     <section class="scr bgn" id="s-b2">
-      <div class="top"><button class="bback" data-go="b1" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
+      <div class="top"><button class="bback" data-go="courage" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
       <div class="ill fi" style="--d:.05s"><svg viewBox="0 0 168 168"><g fill="none" stroke="#c3cdc2"><circle class="rg" cx="84" cy="84" r="68"/><circle class="rg d1" cx="84" cy="84" r="56"/><circle class="rg d2" cx="84" cy="84" r="44"/></g><path d="M84 122 C54 98 48 78 61 65 C72 55 82 61 84 70 C86 61 96 55 107 65 C120 78 114 98 84 122 Z" fill="#d3e3d8" stroke="#2a6a52" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
       <h2 class="fi say" style="--d:.4s">Come as you are.</h2>
-      <p class=" fi say" style="--d:1.0s">You don't need to have everything figured out, and you certainly don't need to pretend to be someone you're not. The more open and honest you are, the more meaningful our work becomes.</p>
-      <h3 class="fi say" style="--d:1.9s">Make time for yourself.</h3>
-      <p class=" fi say" style="--d:2.5s">Find a quiet, comfortable place where you can speak freely and reflect without interruption. This is your time.</p>
-      <div class="bot"><button class="bnext" data-go="b3">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i class="on"></i><i></i></div></div></div>
+      <p class=" fi say" style="--d:1.0s">You don't need to have everything figured out, and you don't need to pretend to be someone you're not. The more open you are, the more meaningful our work becomes.</p>
+      <div class="bot"><button class="bnext" data-go="b3">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i class="on"></i><i></i></div></div></div>
     </section>
     <!-- THE BEGINNING 3 -->
     <section class="scr bgn dark" id="s-b3">
@@ -802,7 +941,7 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <p class=" fi say" style="--d:1.0s">Imagine looking back on this moment a year from now and realizing how much you've grown and how differently you're experiencing life.</p>
       <p class=" fi say" style="--d:1.8s">Every meaningful journey begins somewhere.</p>
       <p class="champ fi say" style="--d:2.5s">Yours begins today.</p>
-      <div class="bot"><button class="bnext" data-go="before">Begin My Journey <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i class="on"></i></div></div></div>
+      <div class="bot"><button class="bnext" data-go="before">Begin My Journey <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i></i><i class="on"></i></div></div></div>
     </section>
 
     <!-- BEFORE WE BEGIN -->
@@ -810,26 +949,11 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <div class="top"><button class="bback" data-go="b3" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button></div>
       <div class="eyebrow fi" style="--d:.1s">Before we begin</div>
       <h2 class="fi say" style="--d:.4s;font-size:30px;margin-top:16px">If you could change one thing about your life, what would it be?</h2>
-      <p class="fi say" style="--d:.9s">Don't overthink it. There is no right or wrong answer.</p>
+      <p class="fi say" style="--d:.9s">It could be something you've wanted for years, something you're struggling with today, or something you haven't quite figured out how to put into words.</p>
       <div class="bq fi" style="--d:1.2s"><textarea id="bAns" placeholder="Share what's on your mind..."></textarea></div>
       <button class="bmic fi" id="bMic" style="--d:1.4s" aria-label="Speak your answer"><svg class="ic" style="width:24px;height:24px"><use href="#i-mic"/></svg></button>
       <p class="fi" style="--d:1.4s;font-size:13px;margin-top:0;text-align:center">Speak or type your response</p>
       <div class="bot" style="padding-top:18px"><button class="bnext" id="bGo">Continue</button><div class="bfoot"><div style="text-align:center"><button class="later" data-go="pick">I'll come back to this later</button></div></div></div>
-    </section>
-
-    <!-- FIRST IMPRINT -->
-    <section class="scr fl" id="s-firstimprint">
-      <div class="bhint" style="margin-top:6px"><div class="bi"><svg viewBox="0 0 64 64"><use href="#bird"/></svg></div><div><div class="lab g">Your first Imprint</div></div></div>
-      <h2 class="t" style="margin-top:8px">Made from your <em>first conversation.</em></h2>
-      <div class="player" style="margin-top:18px"><div class="lab g">Created exclusively for you</div><h3>Becoming Unafraid</h3><div class="tag">Confidence &middot; Courage &middot; Personal freedom</div>
-        <div class="wave" style="margin-top:18px"><i style="--h:14px;--i:0"></i><i style="--h:39px;--i:1"></i><i style="--h:34px;--i:2"></i><i style="--h:28px;--i:3"></i><i style="--h:40px;--i:4"></i><i style="--h:33px;--i:5"></i><i style="--h:26px;--i:6"></i><i style="--h:38px;--i:7"></i><i style="--h:28px;--i:8"></i><i style="--h:34px;--i:9"></i><i style="--h:43px;--i:10"></i><i style="--h:21px;--i:11"></i><i style="--h:34px;--i:12"></i><i style="--h:32px;--i:13"></i><i style="--h:28px;--i:14"></i><i style="--h:42px;--i:15"></i><i style="--h:39px;--i:16"></i><i style="--h:19px;--i:17"></i><i style="--h:34px;--i:18"></i><i style="--h:26px;--i:19"></i><i style="--h:33px;--i:20"></i><i style="--h:47px;--i:21"></i><i style="--h:29px;--i:22"></i><i style="--h:27px;--i:23"></i><i style="--h:29px;--i:24"></i><i style="--h:26px;--i:25"></i><i style="--h:42px;--i:26"></i><i style="--h:44px;--i:27"></i><i style="--h:16px;--i:28"></i><i style="--h:30px;--i:29"></i><i style="--h:24px;--i:30"></i><i style="--h:31px;--i:31"></i><i style="--h:48px;--i:32"></i><i style="--h:35px;--i:33"></i><i style="--h:21px;--i:34"></i><i style="--h:26px;--i:35"></i><i style="--h:23px;--i:36"></i><i style="--h:40px;--i:37"></i><i style="--h:48px;--i:38"></i><i style="--h:23px;--i:39"></i></div>
-        <div class="time"><span>0:00</span><span>8:42</span></div>
-        <div class="ctrl"><button class="pb" data-demo="Illustrative: your first Imprint would play here, narrated by your coach." aria-label="Play"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></button></div></div>
-      <div class="card" style="margin-top:14px"><div class="lab">A message from your coach</div><p class="sub" style="margin-top:8px">I created this from what you shared today, to help you hold on to your courage and the freedom you described wanting. Listen when you have a quiet moment.</p></div>
-      
-      <p class="note">Illustrative: in the real app this is narrated with a premium voice and music. Keep listening with your free trial.</p>
-      <div class="ctabar"><button class="btn" style="margin-top:18px" data-go="trial">Continue <svg class="ic"><use href="#i-arrow"/></svg></button>
-    </div>
     </section>
 
     <!-- READY FOR FIRST SESSION -->
@@ -837,12 +961,13 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <button class="back" data-go="signup"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
       <div class="orb" style="margin:22px auto 40px"></div>
       <div class="lab g" style="text-align:center">Your first session</div>
-      <h2 class="t" style="text-align:center;margin-top:8px">Let's take a <em>moment first.</em></h2>
-      <p class="sub" style="text-align:center">Thank you for sharing what's on your mind, <span class="nm">Alex</span>. Here is what helps this go well.</p>
+      <h2 class="t" style="text-align:center;margin-top:8px">Getting to <em>know you.</em></h2>
+      <p class="sub" style="text-align:center">Thank you for sharing what's on your mind, <span class="nm">Alex</span>. This first conversation isn't about solving anything. It's about helping you feel heard.</p>
       <div class="incl" style="margin-top:18px">
         <div><svg><use href="#i-chk"/></svg> Find somewhere quiet where you can speak freely</div>
         <div><svg><use href="#i-chk"/></svg> Headphones help, but you don't need them</div>
         <div><svg><use href="#i-chk"/></svg> It takes about 10 minutes, and you can pause any time</div>
+        <div><svg><use href="#i-chk"/></svg> This first session is complimentary</div>
       </div>
       <p class="note" style="margin-top:14px;text-align:center">I'm your AI life coach. I'm not a therapist or a crisis service.</p>
       <div class="ctabar"><button class="btn" data-onboard="1">I'm ready</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="today">Start later</button></div></div>
@@ -866,16 +991,17 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
     <!-- SIGN UP -->
     <section class="scr" id="s-signup">
       <button class="back" data-go="score"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
-      <h2 class="t">Save your <em>score.</em></h2>
-      <p class="sub">Create an account so your coach remembers you. Your first session is next.</p>
+      <div class="lab g" style="margin-top:2px">Your personal journey</div>
+      <h2 class="t" style="margin-top:8px">Your journey starts here, <em><span class="nm">Alex</span>.</em></h2>
+      <p class="sub">We've taken the first step toward understanding where you are and where you want to go.</p>
+      <p class="sub" style="margin-top:8px">Create your account so I can remember what you've shared, build your personal coaching experience and continue our work together.</p>
       <button class="soc apple" style="margin-top:20px" data-go="ready"><svg viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Sign up with Apple</button>
       <button class="soc google" data-go="ready"><svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Sign up with Google</button>
-      <div class="or">or use email</div>
-      <label class="fld" style="margin-top:0"><span>First name</span><input type="text" id="suName" placeholder="Alex" autocomplete="given-name"></label>
-      <label class="fld"><span>Email</span><input type="email" placeholder="you@email.com" autocomplete="email"></label>
+      <div class="or">or continue with email</div>
+      <label class="fld" style="margin-top:0"><span>Email address</span><input type="email" placeholder="you@email.com" autocomplete="email"></label>
       <label class="fld"><span>Password</span><div class="pw"><input type="password" id="pw2" placeholder="At least 8 characters" autocomplete="new-password"><button type="button" data-showpw="pw2">Show</button></div></label>
-      <div class="ctabar" style="margin-top:14px"><button class="btn" id="mkAcct" style="margin-top:18px" data-go="ready">Create account</button></div>
-      <p class="legal">By continuing you agree to the Terms and Privacy Policy. Your coaching conversations are private and are never used for advertising.</p>
+      <div class="ctabar" style="margin-top:14px"><button class="btn" id="mkAcct" style="margin-top:18px" data-go="ready">Create my account <svg class="ic"><use href="#i-arrow"/></svg></button></div>
+      <p class="legal">You're in control of what you share and what your coach remembers. By continuing you agree to the Terms and Privacy Policy.</p>
       <p class="small">Already have an account? <button class="lnk" data-go="login">Sign in</button></p>
     </section>
 
@@ -896,9 +1022,10 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <div class="grp" style="margin-top:18px"><div class="row2" style="padding:16px"><div class="av lg">A</div><div><b style="font-size:17px">Alex Morgan</b><small>alex@email.com</small></div></div>
         <button class="row2" data-go="subscription"><span>Goals.com membership<small>7-day free trial &middot; 5 days left</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
       <div class="hd">Your coach</div>
-      <div class="grp"><button class="row2" data-demo="Illustrative: choose a different coach voice here."><span>Voice</span><span class="v">James</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: change your coaching style here."><span>Personality</span><span class="v">Balanced</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: change how much your coach pushes back."><span>Challenge level</span><span class="v">Balanced</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: change your weekly time here."><span>Weekly session</span><span class="v">Sundays, evening</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
+      <div class="grp"><button class="row2" data-demo="Illustrative: choose a different coach voice here."><span>Voice</span><span class="v">James</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: change your coaching style here."><span>Personality</span><span class="v">Balanced</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: change how much your coach pushes back."><span>Challenge level</span><span class="v">Balanced</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-go="ritual"><span>Weekly session</span><span class="v">Sundays, evening</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
       <div class="hd">Notifications</div>
       <div class="grp"><div class="row2"><span>Weekly session reminder<small>A gentle nudge, never a streak</small></span><button class="sw on" role="switch" aria-label="Weekly session reminder"></button></div><div class="row2"><span>New Imprint ready</span><button class="sw on" role="switch" aria-label="New Imprint ready"></button></div><div class="row2"><span>Monthly Life Score check-in</span><button class="sw on" role="switch" aria-label="Monthly Life Score check-in"></button></div><div class="row2"><span>Quiet hours<small>10 pm to 8 am</small></span><button class="sw" role="switch" aria-label="Quiet hours"></button></div></div>
+      <div class="grp" style="margin-top:12px"><div class="row2" style="display:block"><span>Communication style<small>How often your coach reaches out</small></span><div class="seg three" id="cstyle" style="margin-top:10px"><button>Minimal</button><button class="sel">Balanced</button><button>Frequent</button></div></div><button class="row2" data-go="lock"><span>See how notifications look<small>Preview on the lock screen</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
       <div class="hd">Privacy and security</div>
       <div class="grp"><button class="row2" data-go="memory"><span>What your coach remembers<small>Review, correct or remove</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><div class="row2"><span>Hide details on lock screen</span><button class="sw on" role="switch" aria-label="Hide details on lock screen"></button></div><div class="row2"><span>Unlock with Face ID</span><button class="sw on" role="switch" aria-label="Unlock with Face ID"></button></div></div>
       <div class="hd">Account</div>
@@ -923,24 +1050,206 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
     <section class="scr" id="s-subscription">
       <button class="back" data-go="settings"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
       <h2 class="t">Your <em>membership.</em></h2>
-      <div class="hero" style="margin-top:18px"><div class="lab g">Free trial</div><h3 style="font-size:26px">5 days left</h3><p>Your trial ends on March 22. After that, Annual is $119.99 a year unless you cancel first.</p></div>
+      <div class="hero" style="margin-top:18px"><div class="lab g">Free trial</div><h3 style="font-size:26px">7 days free</h3><p>Your trial ends on December 24. After that, Annual is $120 a year unless you cancel first.</p></div>
       <div class="hd">Plan</div>
       <div class="seg three" style="grid-template-columns:repeat(2,1fr)" id="planSeg"><button class="sel">Annual</button><button>Monthly</button></div>
       <div class="grp" style="margin-top:14px"><button class="row2" data-demo="Illustrative: opens your Apple subscriptions."><span>Manage in iPhone Settings</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: purchases would be restored here."><span>Restore purchases</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Terms."><span>Terms of Service</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Privacy Policy."><span>Privacy Policy</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
+      <div class="grp" style="margin-top:14px"><button class="row2" data-go="paused"><span>Pause my membership<small>Keep your journey, read-only</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
       <p class="safe">Pricing shown is a test hypothesis. You can cancel any time before the trial ends.</p>
     </section>
 
     <!-- LOCK -->
+    <!-- DISCOVERY -->
+    <section class="scr fl" id="s-discovery">
+      <button class="back" data-go="coach"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:2px">Discovery</div>
+      <h2 class="t" style="margin-top:8px">Let's explore <em>something deeper.</em></h2>
+      <p class="sub">Based on our conversations, there are a few things I'd love to explore with you.</p>
+      <div class="hero dk reco">
+        <div class="lab">Recommended by your coach</div>
+        <div class="dkorb"></div>
+        <h3>Your relationship with uncertainty</h3>
+        <p>We've talked several times about your desire for change, but also your hesitation to take the next step. I'd like to explore that with you.</p>
+        <span class="dur">Approximately 20 minutes</span>
+        <button class="btn" data-session="discovery" data-topic="uncertainty">Begin Discovery Session</button>
+      </div>
+      <div class="lab" style="margin:22px 0 0">Other areas to explore</div>
+      <div class="areas">
+        <button class="card mini" data-session="discovery" data-topic="future"><div class="pl"><svg class="ic"><use href="#i-compass"/></svg></div><div><b>Defining your ideal future</b></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
+        <button class="card mini" data-session="discovery" data-topic="confidence"><div class="pl"><svg class="ic"><use href="#i-user"/></svg></div><div><b>Building greater self-confidence</b></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
+        <button class="card mini" data-session="discovery" data-topic="career"><div class="pl"><svg class="ic"><use href="#i-cal"/></svg></div><div><b>Exploring your professional potential</b></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
+      </div>
+      <div style="text-align:center;padding:14px 0 6px"><button class="lnk" style="font-weight:500" data-session="discovery" data-topic="open">I'd like to explore something else</button></div>
+    </section>
+
+    <!-- SESSION COMPLETE -->
+    <section class="scr fl" id="s-done">
+      <div class="donecheck"><svg class="ic"><use href="#i-chk"/></svg></div>
+      <div class="lab g" style="text-align:center">Session complete</div>
+      <h2 class="t" style="margin-top:8px;text-align:center">Some meaningful work today, <em><span class="nm">Alex</span>.</em></h2>
+      <p class="sub" style="text-align:center">Take a moment to reflect on what we've explored together.</p>
+      <div class="card take"><div class="lab g">Today's key takeaway</div><p>You don't need to have complete certainty before taking a meaningful step forward.</p></div>
+      <div class="card take"><div class="lab g">Your intention this week</div><p>Make time to explore one opportunity you've been putting off, without feeling obligated to make a final decision.</p></div>
+      <div class="mintbox"><svg class="ic"><use href="#i-head"/></svg><div><b>A new Imprint is being created.</b><span>I'll let you know when your personalized audio experience is ready.</span></div></div>
+      <div class="nextrow"><svg class="ic"><use href="#i-cal"/></svg><div><b>Our next weekly session</b><span id="nextSess">Sunday &middot; 7:00 PM</span></div></div>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="today">Continue to Today</button></div>
+    </section>
+
+    <!-- MONTHLY REVIEW -->
+    <section class="scr fl" id="s-month">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:2px">Your first 30 days</div>
+      <h2 class="t" style="margin-top:8px">Look how far <em>you've come.</em></h2>
+      <p class="sub">A moment to reflect on the work we've done together.</p>
+      <div class="card" style="margin-top:6px;padding:16px 18px"><div class="lab">Your Life Score</div>
+        <div class="mo-score"><div class="o"><b>68</b><span>Starting point</span></div><div class="ar">&rarr;</div><div><b>74</b><span>Today</span></div></div>
+        <svg viewBox="0 0 280 70" style="width:100%;height:64px;margin-top:6px"><path d="M6 56 C60 54 90 48 140 40 S230 16 274 10 L274 70 L6 70Z" fill="rgba(134,181,154,.22)"/><path d="M6 56 C60 54 90 48 140 40 S230 16 274 10" fill="none" stroke="#4f8f74" stroke-width="2.2" stroke-linecap="round"/><circle cx="6" cy="56" r="4" fill="#4f8f74"/><circle cx="274" cy="10" r="4.5" fill="#193B30"/></svg>
+        <p class="note" style="text-align:center;margin:2px 0 0">Illustrative self-reported scores</p></div>
+      <div class="tiles"><div class="card"><b>4</b><span>Weekly sessions</span></div><div class="card"><b>3</b><span>Personal Imprints</span></div><div class="card"><b>2</b><span>Discovery sessions</span></div><div class="card"><b>3</b><span>Meaningful insights</span></div></div>
+      <div class="persp"><div class="lab g">Your coach's perspective</div><p>When we first began, uncertainty was a recurring obstacle in our conversations. Recently, you've described taking steps you previously would have avoided. That's something worth recognizing.</p></div>
+      <p class="note" style="margin-top:10px">Growth isn't always a straight line. Becoming more aware of what's missing can lower a score for a while, and that is progress too.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="mylife">Reflect on my journey</button></div>
+    </section>
+
+    <!-- SESSION SUMMARY (first session) -->
+    <section class="scr fl" id="s-post">
+      <div class="lab g" style="margin-top:8px">Your first session</div>
+      <h2 class="t" style="margin-top:8px">You've taken an <em>important first step.</em></h2>
+      <p class="sub">Here's what we began to uncover together today.</p>
+      <div class="card take"><div class="lab g">What matters to you</div><p style="font-family:var(--serif);font-size:20px;font-weight:500">A life with greater freedom.</p><p class="sub" style="font-size:13.5px;margin-top:6px">More time for the people and experiences that matter most to you.</p></div>
+      <div class="card take" id="discCard"><div class="lab g">Something we discovered</div><p id="discTxt">You may be waiting for professional success before giving yourself permission to enjoy life more fully.</p>
+        <div id="discAsk"><p class="sub" style="font-size:13.5px;margin:10px 0 10px">Does this feel accurate?</p><div class="qr" style="animation:none"><button id="discYes">Confirm</button><button id="discRef">Refine</button></div></div>
+        <div id="discEdit" style="display:none"><textarea class="ta" id="discTa" style="min-height:96px;margin-top:10px"></textarea><div class="qr" style="animation:none;margin-top:10px"><button id="discSave">Save</button></div></div>
+        <p class="thx" id="discThx" style="display:none;font-size:13.5px;color:var(--greent);font-weight:500;margin-top:10px">Saved to My Discoveries.</p></div>
+      <div class="card take"><div class="lab g">Your first reflection</div><p>What would you make more time for if you stopped waiting for the perfect moment?</p></div>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="allow">See where we go from here <svg class="ic"><use href="#i-arrow"/></svg></button></div>
+    </section>
+
+    <!-- ALLOW REMINDERS -->
+    <section class="scr fl" id="s-allow">
+      <div class="orb" style="margin:70px auto 36px"></div>
+      <h2 class="t" style="text-align:center">Let's make time <em>for you.</em></h2>
+      <p class="sub" style="text-align:center">Would you like me to remind you when it's time for our next conversation, or when there's something meaningful for you to reflect on?</p>
+      <p class="note" style="text-align:center;margin-top:12px">Reminders are discreet. Your private details never appear on the lock screen.</p>
+      <div class="ctabar"><button class="btn" data-go="jrny" data-toast="Reminders on. You can change this in Settings.">Allow reminders</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="jrny">Not now</button></div></div>
+    </section>
+
+    <!-- YOUR JOURNEY -->
+    <section class="scr fl" id="s-jrny">
+      <div class="lab g" style="margin-top:8px">Your personal coaching journey</div>
+      <h2 class="t" style="margin-top:8px">Let's explore what's possible for you, <em><span class="nm">Alex</span>.</em></h2>
+      <p class="sub">Over the next seven days, we'll begin building a clearer understanding of the life you want and how to move toward it.</p>
+      <div class="nl"><div><i>01</i><p>Understand what freedom means to you.</p></div><div><i>02</i><p>Explore what may be keeping you from experiencing it.</p></div><div><i>03</i><p>Create a clearer vision for your future.</p></div><div><i>04</i><p>Identify changes you can begin making today.</p></div></div>
+      <p class="note" style="margin-top:18px;font-style:italic">You don't have to figure it all out today. We'll work through it together.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="trial">Begin my 7-day free trial <svg class="ic"><use href="#i-arrow"/></svg></button><p class="note" style="text-align:center;margin-top:10px">Choose your membership plan on the next screen.</p></div>
+    </section>
+
+    <!-- REFLECTION -->
+    <section class="scr fl" id="s-reflect">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" id="rfLab" style="margin-top:6px">Your first reflection</div>
+      <h2 class="t" id="rfQ" style="margin-top:8px;font-size:28px"></h2>
+      <p class="sub" id="rfSub"></p>
+      <textarea class="ta" id="rfTa" placeholder="Share whatever comes to mind..."></textarea>
+      <button class="btn ghost" id="rfMic" style="margin-top:12px;padding:13px"><svg class="ic" style="color:var(--green)"><use href="#i-mic"/></svg>Speak instead</button>
+      <div class="ctabar"><button class="btn" id="rfShare" style="margin-top:16px">Share with my coach</button><div style="text-align:center"><button class="lnk" id="rfLater" style="margin-top:12px;font-weight:500">I'll reflect on this later</button></div></div>
+    </section>
+
+    <!-- MY FUTURE VISION -->
+    <section class="scr fl" id="s-vision">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:6px">My Future Vision</div>
+      <h2 class="t" style="margin-top:8px">A life with <em>greater freedom.</em></h2>
+      <p class="vtxt" id="visTxt">I want to build a life where my professional ambitions and personal happiness can coexist. I want to feel financially secure without allowing work to consume my identity. I want more meaningful time with my family, new experiences, and the freedom to enjoy what I've worked hard to create.</p>
+      <button class="btn ghost" data-demo="Illustrative: your coach would read your vision aloud here." style="margin-top:18px;padding:13px"><svg class="ic" style="color:var(--green)"><use href="#i-play"/></svg>Listen to my vision</button>
+      <button class="lnk" id="visEdit" style="margin:14px auto 0;display:block;font-weight:600">Refine my vision</button>
+      <p class="note" style="text-align:center;margin-top:10px">Created with your coach. Refined by you.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="today">Continue</button></div>
+    </section>
+
+    <!-- MY GROWTH OPPORTUNITIES -->
+    <section class="scr fl" id="s-growth">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:6px">My Growth Opportunities</div>
+      <h2 class="t" style="margin-top:8px">What we're <em>exploring.</em></h2>
+      <p class="sub">Thank you for sharing that. Here are the areas that seem worth exploring together.</p>
+      <div class="card gc"><div class="lab g">Discovery 01</div><b>Redefining success</b><span>Exploring whether your definition of success includes the life you actually want to experience.</span></div>
+      <div class="card gc"><div class="lab g">Discovery 02</div><b>Making space for what matters</b><span>Understanding the competing priorities that influence how you spend your time.</span></div>
+      <div class="card gc"><div class="lab g">Discovery 03</div><b>Exploring financial security</b><span>Clarifying what financial security would mean for you and the practical circumstances involved.</span></div>
+      <p class="note" style="margin-top:12px">These are opportunities to grow, not labels. You can change them any time.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="today">Continue</button></div>
+    </section>
+
+    <!-- MY PERSONAL GROWTH PLAN -->
+    <section class="scr fl" id="s-plan">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:6px">Your personal growth plan</div>
+      <h2 class="t" style="margin-top:8px">The next <em>chapter.</em></h2>
+      <p class="sub">Your initial focus for the next 90 days.</p>
+      <div class="hero" style="margin-top:6px"><div class="lab g">Your primary focus</div><h3 style="font-size:24px">Creating greater freedom and balance.</h3><p style="margin-bottom:0">Build a life that supports your ambitions without sacrificing the experiences and relationships that matter to you.</p></div>
+      <div class="nl" style="margin-top:14px"><div><i>01</i><p><b>Create financial clarity</b><br><span style="font-size:13px;color:var(--ink55)">Understand what financial security actually looks like for you.</span></p></div><div><i>02</i><p><b>Reclaim meaningful time</b><br><span style="font-size:13px;color:var(--ink55)">Make intentional space for family and experiences.</span></p></div><div><i>03</i><p><b>Redefine personal success</b><br><span style="font-size:13px;color:var(--ink55)">Develop a definition that reflects your broader life priorities.</span></p></div></div>
+      <div class="card take"><div class="lab g">Your first commitment</div><p>Set aside one uninterrupted hour this week for something personally meaningful.</p></div>
+      <p class="note" style="margin-top:12px">Here are three areas I think could make a difference. I'd like to hear what you think before we decide. This plan will evolve through your sessions.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="today" data-toast="Plan saved. Next, choose a regular weekly time.">This feels right</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-demo="Illustrative: you would adjust the plan with your coach here.">I'd like to adjust it</button></div></div>
+    </section>
+
+    <!-- YOUR FIRST CHAPTER -->
+    <section class="scr fl" id="s-chapter">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:6px">Your first chapter</div>
+      <h2 class="t" style="margin-top:8px">Look how far you've <em>begun to come.</em></h2>
+      <p class="sub">Seven days ago, you made time to explore what you wanted from life.</p>
+      <div class="card take"><div class="lab g">Where you began</div><p style="font-family:var(--serif);font-size:19px;font-style:italic" id="chBegan">&ldquo;I want more freedom in how I spend my time.&rdquo;</p><p class="sub" style="font-size:12.5px;margin-top:6px">Your first reflection &middot; Day 1</p></div>
+      <div class="card take"><div class="lab g">What you've discovered</div><p>Freedom means more to you than financial success. It's about having greater control over your time and being present for the people and experiences you value.</p></div>
+      <div class="tiles" style="grid-template-columns:repeat(3,1fr)"><div class="card"><b>3</b><span>Coaching sessions</span></div><div class="card"><b>4</b><span>Personal discoveries</span></div><div class="card"><b>1</b><span>Commitment completed</span></div></div>
+      <div class="card take"><div class="lab g">One last question</div><p>Looking back on our time together this week, what feels different for you, if anything?</p><textarea class="ta" style="min-height:90px" placeholder="Share whatever comes to mind..."></textarea></div>
+      <div class="persp"><div class="lab g">Where we go from here</div><p>Over the coming weeks, we'll work toward creating more freedom, developing sustainable boundaries and bringing your personal vision to life.</p></div>
+      <p class="note" style="margin-top:10px">Illustrative numbers. In the real app, every figure reflects your own activity.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="next">Explore my next chapter <svg class="ic"><use href="#i-arrow"/></svg></button></div>
+    </section>
+
+    <!-- YOUR NEXT CHAPTER -->
+    <section class="scr fl" id="s-next">
+      <button class="back" data-go="chapter"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:6px">Your next chapter</div>
+      <h2 class="t" style="margin-top:8px">This is only <em>the beginning.</em></h2>
+      <p class="sub">You've begun to gain clarity about the life you want. Now we have an opportunity to turn that clarity into meaningful change.</p>
+      <div class="lab" style="margin-top:20px">Continue your journey with</div>
+      <div class="incl" style="margin-top:10px">
+        <div><svg><use href="#i-chk"/></svg>Personalized weekly coaching sessions</div>
+        <div><svg><use href="#i-chk"/></svg>Ongoing discovery and self-reflection</div>
+        <div><svg><use href="#i-chk"/></svg>Your evolving personal growth plan</div>
+        <div><svg><use href="#i-chk"/></svg>Coaching whenever you need it</div>
+        <div><svg><use href="#i-chk"/></svg>A record of your progress and discoveries</div>
+      </div>
+      <p class="note" style="margin-top:14px">Your membership continues automatically on December 24 at $120 a year unless you cancel in Settings.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" id="nextGo" data-go="today">Continue my journey</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="subscription">View membership details</button></div></div>
+    </section>
+
+    <!-- PAUSED JOURNEY -->
+    <section class="scr fl" id="s-paused">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <div class="lab g" style="margin-top:6px">Your journey</div>
+      <h2 class="t" style="margin-top:8px">Your next chapter is here <em>when you're ready.</em></h2>
+      <p class="sub">You can still revisit what you've discovered and the vision you've created for your future.</p>
+      <button class="card pcard" data-go="vision"><div><b>My Future Vision</b><span>Revisit your vision for the life you want.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
+      <button class="card pcard" data-go="mylife"><div><b>My Discoveries</b><span>Reflect on what you've learned about yourself.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
+      <button class="card pcard" data-go="mylife"><div><b>My Life Score</b><span>View your personal starting point.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
+      <button class="card pcard" data-go="plan"><div><b>My Growth Plan</b><span>Review the direction you established.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
+      <div class="persp" style="margin-top:16px"><div class="lab g">Ready to continue?</div><p>Resume your personalized coaching experience from where you left off. A membership is needed to start new sessions.</p></div>
+      <p class="note" style="margin-top:10px">You can export or delete your personal information at any time in Settings.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="trial">Resume my journey</button></div>
+    </section>
+
     <section class="scr lock" id="s-lock">
       <div class="clock"><small>Sunday, March 21</small><b>6:30</b></div>
-      <div class="notifs">
-        <div class="nt" style="animation-delay:.05s"><div class="ap">G.</div><div><small><span>GOALS.COM</span><span>now</span></small><b>A little time for yourself.</b><span>Your weekly coaching session is coming up. Find somewhere quiet and give yourself 20 uninterrupted minutes.</span></div></div>
-        <div class="nt" style="animation-delay:.2s"><div class="ap">G.</div><div><small><span>GOALS.COM</span><span>now</span></small><b>Something created just for you.</b><span>Your coach has made a new personal Imprint following your recent session.</span></div></div>
-        <div class="nt" style="animation-delay:.35s"><div class="ap">G.</div><div><small><span>GOALS.COM</span><span>now</span></small><b>How has your week been?</b><span>Take a moment to reflect. Your coach is available whenever you'd like to talk.</span></div></div>
-        <div class="nt" style="animation-delay:.5s"><div class="ap">G.</div><div><small><span>GOALS.COM</span><span>now</span></small><b>It's been 30 days since you began.</b><span>Revisit your Life Score and see how your perspective has changed.</span></div></div>
+      <div class="notifs five">
+        <div class="nt" style="animation-delay:.05s"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS.COM</span><span>now</span></small><b>Your weekly session is coming up.</b><span>Set aside a little time for yourself. Your coach is ready whenever you are.</span></div></div>
+        <div class="nt" style="animation-delay:.15s"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS.COM</span><span>now</span></small><b>Something created just for you.</b><span>Your new personal Imprint is ready. Find a quiet moment to listen whenever it suits you.</span></div></div>
+        <div class="nt" style="animation-delay:.25s"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS.COM</span><span>now</span></small><b>How did it go?</b><span>You asked me to reconnect with you today. Let&rsquo;s talk about how things went.</span></div></div>
       </div>
       <button class="btn ghost" data-go="today">Back to Today</button>
-      <p class="lockcap">Notifications read like a coach, not a campaign. No private details on the lock screen, no streaks, no guilt.</p>
+      <p class="lockcap">Two to three meaningful notifications a week, at most. No private details on the lock screen, no streaks, no guilt.</p>
     </section>
 
     <div class="tabbar" id="tabbar"><i class="tbind"></i>
@@ -950,6 +1259,7 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
       <button class="tb" data-go="mylife"><svg class="ic"><use href="#i-user"/></svg>My Life</button>
     </div>
     <div class="edge-b"></div>
+    <button class="banner" id="banner" aria-live="polite"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS.COM</span><span>now</span></small><b id="bnT"></b><span id="bnX"></span></div></button>
     <div class="toast" id="toast"></div>
     <div class="hind"></div>
   </div>
@@ -971,6 +1281,9 @@ function go(id,opts){
   if(id==='welcome'){var wb=$('#wbird');wb.style.animation='none';void wb.offsetWidth;wb.style.animation=''}
   if(id!=='pick'&&typeof stopVoice==='function')stopVoice();
   if(id==='score')animScore();
+  if(id==='today'&&typeof renderToday==='function')renderToday();
+  if(id==='imprints'&&typeof setImprint==='function')setImprint(/^d\d$/.test(TD)?'freedom':'unafraid');
+  if(id==='chapter'){$('#chBegan').textContent=$('#beganTxt').textContent}
   if(id==='assess')resetAssess();
   if(id==='coach'&&!(opts&&opts.keep)){closeSession(true)}
   if(id!=='imprints')stopPlay();
@@ -978,33 +1291,41 @@ function go(id,opts){
 document.addEventListener('click',function(e){
   var g=e.target.closest('[data-go]');
   if(g){go(g.dataset.go);if(g.dataset.start)setTimeout(function(){startSession('weekly')},350)}
-  var s=e.target.closest('[data-session]');if(s)startSession(s.dataset.session);
+  var s=e.target.closest('[data-session]');if(s){after=s.dataset.after||null;startSession(s.dataset.session,s.dataset.topic)}
 });
 
-/* assessment */
-var DIMS=[['Health & Fitness',82],['Financial Wellbeing',55],['Career & Ambition',75],['Relationships',85],['Personal Growth',70],['Experiences & Adventure',48],['Mindset & Confidence',60],['Purpose & Fulfillment',69]];
-var QS=['How energized and strong do you feel in your body most days?','How much control do you feel you have over your financial future?','Do you feel you are living up to your professional potential?','Are you giving the people you love the best version of yourself?','When did you last learn something that changed how you think?','When was the last time you did something that made you feel truly alive?','How often do fear or self-doubt influence your decisions?','Are you genuinely excited about the direction your life is heading?'];
-var qi=0,ans=[];
+/* assessment: all eight dimensions, 1 to 10 */
+var DIMS=[['Health & Fitness',7],['Financial Wellbeing',5],['Career & Ambition',6],['Relationships',9],['Personal Growth',7],['Experiences & Adventure',4],['Mindset & Confidence',6],['Purpose & Fulfillment',6]];
+var DLOW=['health and fitness','financial wellbeing','career and ambition','relationships','personal growth','experiences and adventure','mindset and confidence','purpose and fulfillment'];
+var QS=['How satisfied are you with your physical health, energy and overall wellbeing?','How satisfied are you with your current financial situation and the direction you\'re heading?','How satisfied are you with your professional life and the progress you\'re making toward your ambitions?','How satisfied are you with the quality and depth of the important relationships in your life?','How satisfied are you with the ways you\'re learning, growing and developing as a person?','How satisfied are you with the experiences you\'re having and the way you\'re living your life?','How satisfied are you with your confidence, outlook and belief in yourself?','How satisfied are you with the sense of meaning, purpose and fulfillment in your life?'];
+var qi=0,ans=[],lifeScore=61;
 function resetAssess(){qi=0;ans=[];drawQ()}
 function drawQ(){
-  $('#prog').innerHTML=[0,1,2].map(function(i){return'<i class="'+(i<qi?'d':'')+'"></i>'}).join('');
-  $('#qdim').textContent=DIMS[qi][0]+' \u00b7 '+(qi+1)+' of 3';
+  $('#prog').innerHTML=DIMS.map(function(d,i){return'<i class="'+(i<qi?'d':'')+'"></i>'}).join('');
+  $('#qdim').textContent=DIMS[qi][0]+' \u00b7 '+(qi+1)+' of 8';
   $('#qtext').textContent=QS[qi].replace(/\s+(\S+)$/,'\u00a0$1');
-  $('#scale').innerHTML=[1,2,3,4,5].map(function(n){return'<button data-n="'+n+'">'+n+'</button>'}).join('');
+  $('#scale').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(function(n){return'<button data-n="'+n+'">'+n+'</button>'}).join('');
 }
 $('#scale').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
   $$('#scale button').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');
   ans[qi]=+b.dataset.n;
-  setTimeout(function(){qi++;if(qi>=3){go('score')}else{drawQ()}},380);
+  setTimeout(function(){qi++;if(qi>=8){go('score')}else{drawQ()}},380);
 });
 
-/* score */
-var SC=[82,55,75];
+/* score: equal-weight average of eight dimensions, times ten */
+var SCR=[];
 function renderDims(){
-  SC=[0,1,2].map(function(i){return ans[i]?ans[i]*20:DIMS[i][1]});
-  $('#dims').innerHTML=DIMS.map(function(d,i){return i<3?'<div class="dim"><span>'+d[0]+'</span><b>'+SC[i]+'</b><div class="bar"><i data-w="'+SC[i]+'"></i></div></div>':'<div class="dim" style="opacity:.55"><span>'+d[0]+'</span><b style="font-weight:500;font-size:12px">Week 1</b><div class="bar"><i data-w="0"></i></div></div>'}).join('');
-  return Math.round((SC[0]+SC[1]+SC[2])/3);
+  SCR=DIMS.map(function(d,i){return ans[i]?ans[i]:d[1]});
+  $('#dims').innerHTML=DIMS.map(function(d,i){return'<div class="dim"><span>'+d[0]+'</span><b>'+SCR[i]*10+'</b><div class="bar"><i data-w="'+SCR[i]*10+'"></i></div></div>'}).join('');
+  lifeScore=Math.round(SCR.reduce(function(a,b){return a+b},0)/8*10);
+  var hi=0,lo=0;SCR.forEach(function(v,i){if(v>SCR[hi])hi=i;if(v<SCR[lo])lo=i});
+  var began=($('#beganTxt').textContent||'').replace(/[\u201c\u201d]/g,'').trim();
+  var p2=began?'You also told me: \u201c'+began+'\u201d That may be worth exploring alongside '+DLOW[lo]+'.':'There may also be something in '+DLOW[lo]+' that is worth exploring together.';
+  $('#refl').innerHTML='<b>A reflection from your coach</b><span class="serif" style="display:block;font-size:21px;line-height:1.25;color:var(--ink);margin:4px 0 8px">There\u2019s a lot to build upon, '+NAME+'.</span>Your highest score is in '+DLOW[hi]+', which seems to be a meaningful source of satisfaction in your life. '+p2+' I\u2019d love to understand what that would look like for you.';
+  noOrphan($('#refl'));
+  var ml=$('#mlScore');if(ml)ml.textContent=lifeScore;
+  return lifeScore;
 }
 function animScore(){
   var T=renderDims();var arc=$('#arc'),num=$('#num');
@@ -1023,17 +1344,20 @@ var CH=['Gentle and encouraging.','Mostly supportive, with a nudge.','Compassion
 var CN=['Gentle','Light','Balanced','Strong','Very direct'];
 function pickSum(){$('#pickSum').textContent=pick.v+' \u00b7 '+pick.p;$('#pickSub').textContent=CN[pick.c-1]+' challenge'}
 sel('#voices','.voice',function(b){pick.v=$('b',b).textContent;pickSum()});
-sel('#pers','button',function(b){pick.p=b.textContent;pickSum()});
+sel('#appr','.voice',function(b){pick.p=b.dataset.a;pickSum()});
 $('#chal').addEventListener('input',function(){pick.c=+this.value;$('#chalhint').textContent=CH[pick.c-1];pickSum()});
 
 /* ritual */
-var DN=['Mondays','Tuesdays','Wednesdays','Thursdays','Fridays','Saturdays','Sundays'],ri={d:6,t:'evening'};
-function ritSum(){$('#ritSum').textContent=DN[ri.d]+', '+ri.t}
+var DN=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],ri={d:6,t:'7:00 PM',r:'30 minutes before'},ritualSet=false;
+function ritSum(){$('#ritSum').textContent='Every '+DN[ri.d];$('#ritSub').innerHTML=ri.t+' &middot; 20 minutes';var n=$('#nextSess');if(n)n.innerHTML=DN[ri.d]+' &middot; '+ri.t}
 $('#day').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var bs=$$('button',$('#day'));bs.forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');ri.d=bs.indexOf(b);ritSum()});
-sel('#tm','button',function(b){ri.t=b.textContent.toLowerCase();ritSum()});
+$('#rtime').addEventListener('change',function(){ri.t=this.value;ritSum()});
+$('#rrem').addEventListener('change',function(){ri.r=this.value});
+$('#ritGo').addEventListener('click',function(){ritualSet=true});
 
 /* plans */
 sel('#plans','.plan');
+sel('#cstyle','button',function(b){toast('Communication style set to '+b.textContent.toLowerCase()+'.')});
 
 /* session */
 var SCRIPT=[
@@ -1042,34 +1366,44 @@ var SCRIPT=[
  {u:'Maybe I\'m afraid of what happens if I say no.',c:'That felt honest. What do you imagine would actually happen? And what has saying yes cost you this month?'}
 ];
 var step=0,busy=false,typing=false;
-var LAB={weekly:'Weekly session',discovery:'Discovery \u00b7 Career & Ambition',ondemand:'Talk now'};
-var OPEN={weekly:'Last week, we talked about putting everyone else\'s priorities ahead of your own. You wanted to reclaim some time for yourself. Before we explore anything new, how did that go?',discovery:'When you think about where you are professionally, what disappoints you most?',ondemand:'I\'m here. You don\'t need to organize your thoughts first. What\'s on your mind?'};
-function startSession(kind){
+var LAB={followup:'Follow-up',weekly:'Weekly session',discovery:'Discovery',ondemand:'Talk now'};
+var TOP={vision:['Envisioning your future','If your life looked significantly different one year from now, what would have changed?'],plan:['Creating meaningful direction','Looking back over the last few days, which part of what we have discovered feels most important to you right now?'],uncertainty:['Your relationship with uncertainty','We\'ve talked several times about wanting change, and also about hesitating before the next step. Before I share what I\'m noticing, what does uncertainty feel like for you?'],future:['Your ideal future','If your life unfolded exactly as you hoped, what would an ordinary Tuesday look like five years from now?'],confidence:['Self-confidence','When do you feel most sure of yourself, and when does that confidence disappear?'],career:['Your professional potential','When you think about where you are professionally, what disappoints you most?'],open:['Something new','What would you like to explore? There is no wrong answer.']};
+var SCF=[{u:'Better than I expected. I said what I needed to say.',c:'That sounds like a real step. What do you think made it possible to say it?'},{u:'I think I stopped waiting until I felt ready.',c:'That is worth noticing, because it connects to what we explored on Sunday. How would you like to carry that into next week?'}];
+var SCO=[{u:'I\'d have more time with my family, travel a little, and not feel consumed by work.',c:'It sounds like this may be about more than simply having more time. What do you feel you\'re missing out on most right now?'},{u:'Being present. I feel like I\'m always working toward something instead of living it.',c:'Something you\'ve said stands out to me. You want greater freedom, but you also seem to feel it\'s something you need to earn through professional success. I wonder whether that belief is shaping how you experience life today. Does that feel accurate?'},{u:'Yes. I think I believe I\'ll earn the right to relax later.',c:'Thank you for trusting me with that. I think we\'ve uncovered something worth exploring. Over the next few days, I\'d like us to look at what freedom really means to you and what might be standing in the way. For now, notice one thing: when you say you don\'t have time for something that matters, ask yourself whether it is truly a limitation or a choice.'}];
+var SCV=[{u:'I\'d have more time with my family, and I wouldn\'t feel consumed by work.',c:'What would an ordinary day look like for you in that life? What would you be doing more of, and less of?'},{u:'More mornings with my kids, fewer late nights at my desk.',c:'And if that life were real, how would you feel about yourself?'},{u:'Calmer. Like I\'d earned my place without having to prove it.',c:'That is worth holding on to. I\'ll write this up as your Future Vision, and you can refine it.'}];
+var SCP=[{u:'The belief that I have to earn my freedom feels most important.',c:'That makes sense. Based on what we\'ve discussed, I see three areas that could make a meaningful difference: financial clarity, reclaiming meaningful time, and redefining success. What do you think?'},{u:'Those feel right, especially making time.',c:'Then let\'s start there. I\'d like to suggest a first commitment: set aside one uninterrupted hour this week for something personally meaningful. Does that feel doable?'},{u:'Yes, I can do that.',c:'Wonderful. I\'ll turn this into your Personal Growth Plan so you can review it.'}];
+var after=null;
+var SCT=[{u:'It is. I\'m a little nervous about how it\'s going to go.',c:'Would it be helpful if I checked in with you on Friday? We could reflect on how the conversation went and what it means for your next steps.',qr:1}],SC=SCRIPT;
+var OPEN={followup:'You asked me to check in today. How did the conversation with your business partner go?',weekly:'Last week, we talked about putting everyone else\'s priorities ahead of your own. You wanted to reclaim some time for yourself. Before we explore anything new, how did that go?',discovery:'When you think about where you are professionally, what disappoints you most?',ondemand:'I\'m here. You mentioned that you\'re meeting with your business partner on Thursday to discuss the direction of the company. It sounds like an important conversation for you.'};
+function startSession(kind,topic){
+  SC=onboard?SCO:(topic==='vision'?SCV:(topic==='plan'?SCP:(kind==='ondemand'?SCT:(kind==='followup'?SCF:SCRIPT))));
   go('coach',{keep:true});
   $('#coachHome').style.display='none';$('#sess').classList.add('on');
-  $('#sessLab').textContent=(typeof onboard!=='undefined'&&onboard)?'Your first session':LAB[kind];$('#chat').innerHTML='';step=0;busy=false;typing=false;$('#micRow').style.display='flex';$('#typeRow').style.display='none';$('#typeIn').placeholder='Type your response';
+  $('#sessLab').textContent=(typeof onboard!=='undefined'&&onboard)?'Getting to Know You':(kind==='discovery'&&topic&&TOP[topic]?'Discovery \u00b7 '+TOP[topic][0]:LAB[kind]);$('#chat').innerHTML='';step=0;busy=false;typing=false;$('#micRow').style.display='flex';$('#typeRow').style.display='none';$('#typeIn').placeholder='Type your response';
   $('#tabbar').classList.remove('show');
   $('#talkBtn').classList.remove('off');$('#talkTxt').textContent='Tap to speak';
-  say('c',(typeof onboard!=='undefined'&&onboard)?ONB():OPEN[kind]);
+  say('c',(typeof onboard!=='undefined'&&onboard)?ONB():(kind==='discovery'&&topic&&TOP[topic]?TOP[topic][1]:OPEN[kind]));
 }
-function ONB(){var a=($('#beganTxt').textContent||'').replace(/[\u201c\u201d]/g,'').trim();return 'Thank you for trusting me with that. You told me: '+a+' Tell me a little more. When did you first notice you wanted that?'}
+function ONB(){var a=($('#beganTxt').textContent||'').replace(/[\u201c\u201d]/g,'').trim();return a?NAME+', earlier you mentioned: '+a+' I\'d love to understand that a little better. When you imagine that, what does your life actually look like?':NAME+', I\'m glad you\'re here. What is one thing you\'d change about your life if you could? Take your time.'}
 function closeSession(silent){
   $('#coachHome').style.display='';$('#sess').classList.remove('on');
-  if(!silent&&onboard){onboard=false;go('firstimprint');return}
-  if(!silent)toast('Your coach is creating an Imprint from this session. We will let you know when it is ready.');
+  if(!silent&&onboard){onboard=false;go('post');return}
+  if(!silent&&after){var af=after;after=null;go(af);return}
+  if(!silent){ritSum();go('done');return}
   $('#tabbar').classList.add('show');
 }
+function addQR(){var q=document.createElement('div');q.className='qr';q.innerHTML='<button data-r="y">Yes, that would be great</button><button data-r="n">Not necessary</button>';q.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var y=b.dataset.r==='y';q.remove();say('u',b.textContent);setTimeout(function(){say('c',y?'Done. I\'ll check in with you on Friday, so we can talk through how it went.':'Of course. I\'m here whenever you want to talk it through.');if(y)toast('Follow-up set for Friday. You can change this anytime.');$('#talkTxt').textContent='Session complete'},700)});$('#chat').appendChild(q);$('#chat').scrollTop=1e5}
 function say(who,t){var d=document.createElement('div');d.className='msg '+who;d.textContent=t;$('#chat').appendChild(d);$('#chat').scrollTop=1e5;return d}
 $('#talkBtn').addEventListener('click',function(){
   if(busy)return;
-  if(step>=SCRIPT.length){return}
-  busy=true;var s=SCRIPT[step];
+  if(step>=SC.length){return}
+  busy=true;var s=SC[step];
   $('#talkTxt').textContent='Listening\u2026';$('#sorb').classList.add('talk');
   setTimeout(function(){
     say('u',s.u);$('#talkTxt').textContent='Tap to speak';
     var ty=document.createElement('div');ty.className='msg c typing';ty.innerHTML='<i></i><i></i><i></i>';$('#chat').appendChild(ty);$('#chat').scrollTop=1e5;
-    setTimeout(function(){ty.remove();say('c',s.c);step++;busy=false;
-      if(step>=SCRIPT.length){$('#sorb').classList.remove('talk');$('#talkBtn').classList.add('off');$('#talkTxt').textContent='Session complete'}
+    setTimeout(function(){ty.remove();say('c',s.c);step++;busy=false;if(s.qr)addQR();
+      if(step>=SC.length){$('#sorb').classList.remove('talk');$('#talkBtn').classList.add('off');$('#talkTxt').textContent=s.qr?'Choose a reply':'Session complete'}
     },1500);
   },1300);
 });
@@ -1090,10 +1424,13 @@ $('#pb').addEventListener('click',function(){
 });
 sel('#snd','button');
 var onboard=false,listenOn=false,NAME='Alex';
+function setName(v){v=(v||'').trim();if(!v)return;NAME=v.charAt(0).toUpperCase()+v.slice(1);$$('.nm').forEach(function(n){n.textContent=NAME})}
+$('#nameGo').addEventListener('click',function(){setName($('#nameIn').value);go('b1')});
+$('#nameIn').addEventListener('keydown',function(e){if(e.key==='Enter'){setName(this.value);go('b1')}});
 function pickEn(){var vs=[];try{vs=speechSynthesis.getVoices()||[]}catch(e){}var en=vs.filter(function(v){return /^en/i.test(v.lang)});var pr=['Daniel','Samantha','Alex','Karen'];for(var i=0;i<pr.length;i++){var m=en.filter(function(v){return v.name.indexOf(pr[i])>-1})[0];if(m)return m}return en[0]||null}
 function narrate(id){
   try{speechSynthesis.cancel()}catch(e){}
-  if(!listenOn||!(/^b[1-3]$/.test(id)||id==='before'))return;
+  if(!listenOn||!(/^b[1-3]$/.test(id)||id==='courage'||id==='before'))return;
   var el=$('#s-'+id);if(!el)return;
   var t=$$('.say',el).map(function(n){return n.textContent}).join(' ');
   try{var u=new SpeechSynthesisUtterance(t);var v=pickEn();if(v)u.voice=v;u.rate=.9;u.pitch=.95;speechSynthesis.speak(u)}catch(e){}
@@ -1105,7 +1442,7 @@ $('#listenBtn').addEventListener('click',function(){
 document.addEventListener('click',function(e){
   var tt=e.target.closest('[data-toast]');if(tt)toast(tt.dataset.toast);
   if(e.target.closest('[data-onboard]')){onboard=true;go('coach');startSession('discovery')}
-  if(e.target.closest('#mkAcct')){var v=($('#suName').value||'').trim();if(v){NAME=v.charAt(0).toUpperCase()+v.slice(1);$$('.nm').forEach(function(n){n.textContent=NAME})}}
+  
 });
 $('#wbird').addEventListener('click',function(){var b=this;b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop')});
 $('#bGo').addEventListener('click',function(){
@@ -1158,12 +1495,14 @@ $('#fsX').addEventListener('click',toggleFS);
 document.addEventListener('keydown',function(e){
   var tag=(e.target.tagName||'').toLowerCase();if(tag==='input'||tag==='textarea')return;
   if(e.key==='d'||e.key==='D'){document.body.classList.toggle('fsmode');fit()}
+  if(e.key==='t'||e.key==='T'){document.body.classList.toggle('days')}
 });
 if(/[?&]details/.test(location.search)){document.body.classList.remove('fsmode')}
+if(/[?&]days/.test(location.search)){document.body.classList.add('days')}
 window.addEventListener('resize',fit);fit();
 
 /* sliding segmented thumb */
-function segSync(c){var bs=[].slice.call(c.querySelectorAll('button'));var i=bs.findIndex(function(b){return b.classList.contains('sel')});if(i<0)i=0;c.style.setProperty('--n',bs.length);c.style.setProperty('--i',i)}
+function segSync(c){var bs=[].slice.call(c.querySelectorAll('button'));var i=bs.findIndex(function(b){return b.classList.contains('sel')});if(i<0)i=0;c.style.setProperty('--n',bs.length);c.style.setProperty('--i',i);c.classList.toggle('nosel',!bs.some(function(b){return b.classList.contains('sel')}))}
 [].forEach.call(document.querySelectorAll('.seg'),function(c){var t=document.createElement('i');t.className='sth';c.insertBefore(t,c.firstChild);segSync(c);c.addEventListener('click',function(){setTimeout(function(){segSync(c)},0)})});
 
 /* demo + typing + skip */
@@ -1172,9 +1511,9 @@ $('#skb').addEventListener('click',function(){pos=Math.max(0,pos-15);paint()});
 $('#skf').addEventListener('click',function(){pos=Math.min(TOTAL-1,pos+15);paint()});
 $('#kbBtn').addEventListener('click',function(){typing=!typing;$('#micRow').style.display=typing?'none':'flex';$('#typeRow').style.display=typing?'flex':'none';if(typing)$('#typeIn').focus()});
 function typedTurn(){
-  var v=$('#typeIn').value.trim();if(!v||busy||step>=SCRIPT.length)return;busy=true;var s2=SCRIPT[step];$('#typeIn').value='';
+  var v=$('#typeIn').value.trim();if(!v||busy||step>=SC.length)return;busy=true;var s2=SC[step];$('#typeIn').value='';
   say('u',v);var ty=document.createElement('div');ty.className='msg c typing';ty.innerHTML='<i></i><i></i><i></i>';$('#chat').appendChild(ty);$('#chat').scrollTop=1e5;
-  setTimeout(function(){ty.remove();say('c',s2.c);step++;busy=false;if(step>=SCRIPT.length){$('#typeIn').placeholder='Session complete'}},1400);
+  setTimeout(function(){ty.remove();say('c',s2.c);step++;busy=false;if(s2.qr)addQR();if(step>=SC.length){$('#typeIn').placeholder='Session complete'}},1400);
 }
 $('#typeSend').addEventListener('click',typedTurn);
 $('#typeIn').addEventListener('keydown',function(e){if(e.key==='Enter')typedTurn()});
@@ -1196,13 +1535,108 @@ function playVoice(btn){
 }
 $('#voices').addEventListener('click',function(e){var b=e.target.closest('.voice');if(b)playVoice(b)});
 
+
+
+/* notification banner */
+var NOTES={d1:['A reflection, whenever you\'re ready.','There\u2019s something from our conversation I\u2019d love for you to reflect on whenever you have a quiet moment.',function(){openReflect('d1');go('reflect')}],d2:['Your Discovery Session is today.','Let\u2019s put into words the life you truly want. About 10 to 15 minutes.',function(){go('today')}],d3:['A question worth exploring.','Something from our last conversation is worth a few quiet minutes.',function(){openReflect('d3');go('reflect')}],d4:['What did you notice today?','If you have a moment this evening, I\u2019d love to hear what you noticed.',function(){openReflect('d4');go('reflect')}],d5:['Your planning session is ready.','Let\u2019s turn what we\u2019ve discovered into a plan that feels right for you.',function(){go('today')}],d6:['How did it go?','You asked me to check in on your commitment. Let\u2019s talk about how it went.',function(){go('today')}],d7:['Your first chapter is ready.','Take a few minutes to look back on this week.',function(){go('chapter')}],sun:['Your weekly session is coming up.','Set aside a little time for yourself. Your coach is ready whenever you are.',function(){go('coach');setTimeout(function(){startSession('weekly')},350)}],mon:['Something created just for you.','Your new personal Imprint is ready. Find a quiet moment to listen whenever it suits you.',function(){go('imprints')}],fri:['How did it go?','You asked me to reconnect with you today. Let\u2019s talk about how things went.',function(){go('coach');setTimeout(function(){startSession('followup')},350)}],mo:['A moment to reflect.','It\u2019s been a month since your last Life Score assessment. Take a few minutes to reflect on how things have evolved.',function(){go('month')}]};
+var bnT=null,bnA=null;
+function notify(k){var n=NOTES[k];if(!n)return;$('#bnT').textContent=n[0];$('#bnX').textContent=n[1];bnA=n[2];var b=$('#banner');b.classList.remove('show');void b.offsetWidth;b.classList.add('show');clearTimeout(bnT);bnT=setTimeout(function(){b.classList.remove('show')},5200)}
+$('#banner').addEventListener('click',function(){this.classList.remove('show');clearTimeout(bnT);if(bnA)bnA()});
+
+function setImprint(k){
+  var f=k==='freedom',pl=$('#s-imprints .player');
+  $('h3',pl).textContent=f?'Imagine your life with greater freedom':'Becoming Unafraid';
+  $('.tag',pl).innerHTML=f?'Created from your Future Vision &middot; Guided visualization':'Created following your Sunday session &middot; Confidence &amp; courage';
+  var sp=$$('.time span',pl);sp[1].textContent=f?'6:12':'8:42';TOTAL=f?372:522;
+  var cn=$('#s-imprints .coachnote');cn.innerHTML=f?'<b>A guided reflection, created for you</b>This is built around the future you described in our conversations. Listen when you have a quiet moment. It is a guided reflection, not a treatment.':'<b>A recommendation from your coach</b>I\'d encourage you to revisit this Imprint throughout the week as you explore the relationship between uncertainty and opportunity.';
+}
+
+/* personal insight */
+var insAns=null;
+function insightHTML(){
+  if(insAns){return '<div class="card insight"><div class="lab g">An insight from your coach</div><h4>Perhaps freedom is what you\u2019re really pursuing.</h4><p class="thx">'+(insAns==='Not really'?'Thank you for telling me. I\u2019ll keep that in mind.':'Thank you. I\u2019ve added this to My Life.')+'</p></div>'}
+  return '<div class="card insight"><div class="lab g">An insight from your coach</div><h4>Perhaps freedom is what you\u2019re really pursuing.</h4><p>In our conversations about your career, finances and personal ambitions, you keep returning to having more control over your time. I\u2019m beginning to wonder whether financial success is the goal, or the freedom you believe it would provide. Does this resonate?</p><div class="qr" id="insQ"><button>Absolutely</button><button>Somewhat</button><button>Not really</button></div></div>';
+}
+document.addEventListener('click',function(e){
+  var q=e.target.closest('#insQ button');
+  if(q){insAns=q.textContent;if(insAns!=='Not really'){var c=document.createElement('div');c.className='card';c.style.marginTop='12px';c.innerHTML='<div class="lab g">Confirmed insight</div><div class="serif" style="font-size:18px;line-height:1.35;margin-top:8px">Perhaps freedom is what you\u2019re really pursuing.</div><p class="sub" style="font-size:13px;margin-top:8px">You said this '+(insAns==='Absolutely'?'resonates strongly.':'resonates somewhat.')+'</p>';$('#confIns').appendChild(c)}renderToday();return}
+  var f=e.target.closest('#fbc .fbo');
+  if(f){$$('#fbc .fbo').forEach(function(x){x.classList.remove('sel')});f.classList.add('sel');$('#fbThx').style.display='block'}
+});
+$('#calSw').addEventListener('click',function(){var el=this;setTimeout(function(){if(el.classList.contains('on'))toast('Added to your calendar. Illustrative: no real event is created.')},0)});
+
+
+/* Foundation Week states */
+var DISC=[];
+function fwDots(n){var h='<div class="fwdots">';for(var i=1;i<=7;i++)h+='<i class="'+(i<=n?'d':'')+'"></i>';return h+'</div>'}
+function impCard(){var f=/^d\d$/.test(TD);return '<button class="card mini" data-go="imprints"><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-play"/></svg></div><div><b>'+(f?'Imagine your life with greater freedom':'Becoming Unafraid')+'</b><span>'+(f?'Created for you \u00b7 6 min':'Your active Imprint \u00b7 8 min')+'</span></div></button>'}
+function nextCard(t,w){return '<div class="card nextc"><div class="lab">Your next session</div><b>'+t+'</b><span>'+w+'</span><button class="lnk" data-go="ritual">Reschedule</button></div>'}
+function fwHero(n,t,sub,btn){return '<div class="hero"><div class="lab g">Your first week \u00b7 Day '+n+' of 7</div>'+fwDots(n)+'<h3>'+t+'</h3><p>'+sub+'</p>'+(btn||'')+'</div>'}
+function foundHTML(d){
+  var n=+d.slice(1),C=pick.v;
+  var dates=['Thursday, December 17','Friday, December 18','Saturday, December 19','Sunday, December 20','Monday, December 21','Tuesday, December 22','Wednesday, December 23'];
+  var r={lab:dates[n-1],hi:'Good morning, '};
+  if(n===1)r.body=fwHero(1,'Building a deeper understanding of you.','We\'re beginning to explore the life you want to create.')+'<div class="card noteC"><b>A note from '+C+'</b><small>Your AI life coach</small><p>Something you shared in our first conversation has stayed with me. I\'d like you to spend a little time thinking about what freedom really means to you.</p><button class="btn" data-reflect="d1">Explore today\'s reflection</button></div>'+nextCard('Exploring your future','Tomorrow \u00b7 7:30 AM \u00b7 10\u201315 min')+'<div class="tiles2"><button class="card" data-go="mylife"><div class="lab">Life Score</div><b>'+lifeScore+' / 100</b><span>Your starting point</span></button><button class="card" data-go="mylife"><div class="lab">My Discoveries</div><b>'+DISC.length+'</b><span>Personal insight'+(DISC.length===1?'':'s')+'</span></button></div>';
+  if(n===2)r.body=fwHero(2,'Envisioning your future.','A Discovery Session to put into words the life you truly want.','<button class="btn" data-session="discovery" data-topic="vision" data-after="vision">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+'<button class="card pcard" data-go="vision"><div><b>My Future Vision</b><span>Created with your coach. Refined by you.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>'+nextCard('Discovering what\'s in the way','Tomorrow \u00b7 7:30 AM \u00b7 3\u20135 min');
+  if(n===3)r.body=fwHero(3,'Discovering what\'s in the way.','A short guided reflection about what stands between you and the life you want.','<button class="btn" data-reflect="d3">Begin guided reflection <small style="opacity:.8;font-weight:500">3\u20135 min</small></button>')+'<button class="card pcard" data-go="growth"><div><b>My Growth Opportunities</b><span>What we\'re exploring together</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>';
+  if(n===4)r.body=fwHero(4,'Developing self-awareness.','Today, notice the moments when you put something important to you aside because of another obligation. There\'s nothing you need to change yet. Simply notice what\'s happening and how you feel about it.')+impCard()+'<div class="card noteC" style="margin-top:12px"><div class="lab g">Your evening reflection</div><b style="font:500 19px/1.25 var(--serif);margin:8px 0 12px">What did you notice today?</b><button class="btn" data-reflect="d4">Share with my coach</button></div>';
+  if(n===5)r.body=fwHero(5,'Creating meaningful direction.','A second Discovery Session to turn what you\'ve discovered into a realistic plan.','<button class="btn" data-session="discovery" data-topic="plan" data-after="plan">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+'<button class="card pcard" data-go="subscription"><div><b>Your free trial ends in two days</b><span>Renews December 24 \u00b7 $120 a year. Review or change anytime.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>'+(ritualSet?'':RITC);
+  if(n===6)r.body=fwHero(6,'Putting change into motion.','Your commitment: set aside one uninterrupted hour this week for something personally meaningful.')+'<div class="card noteC" style="margin-top:12px" id="fuCard"><div class="lab g">A gentle check-in</div><b style="font:500 19px/1.25 var(--serif);margin:8px 0 10px">Were you able to follow through on the commitment we discussed?</b><div class="fuq" id="fuQ"><button>Yes, I followed through.</button><button>I made some progress.</button><button>Not yet, but I still intend to.</button><button>Something got in the way.</button></div></div>';
+  if(n===7)r.body=fwHero(7,'Your First Chapter.','Look how far you\'ve begun to come. Let\'s reflect on what this week has meant.','<button class="btn" data-go="chapter">Review my first week</button>');
+  return r;
+}
+document.addEventListener('click',function(e){
+  var q=e.target.closest('#fuQ button');
+  if(q){var i=$$('#fuQ button').indexOf(q);$('#fuCard').innerHTML='<div class="lab g">A gentle check-in</div><p style="font-size:15px;line-height:1.55;margin:10px 0 0">'+(i<2?'That matters. Taking a real step, even a small one, is a different way of approaching your life. I\'d like to hear what it felt like when we next talk.':'Thank you for telling me. There is no judgment here. Let\'s explore together what got in the way, and find a smaller step that fits your week.')+'</p>';return}
+  var r=e.target.closest('[data-reflect]');
+  if(r){openReflect(r.dataset.reflect);go('reflect')}
+});
+var RF={d1:{lab:'Your first reflection',q:'What would you make more time for if you stopped waiting for the perfect moment?',sub:'Answer by voice or text, or simply think about it and come back later.',after:'today',thx:'Thank you. I\'ll keep this in mind for our next conversation.'},d3:{lab:'Guided reflection',q:'When you think about making more time for the things that matter to you, what is the first reason that comes to mind for why you can\'t?',sub:'There is no wrong answer. Whatever comes to mind is useful.',after:'growth',thx:'Thank you. Here is what we may explore together.'},d4:{lab:'Your evening reflection',q:'What did you notice today?',sub:'Were there any moments when you wanted to make a different choice about how you spent your time?',after:'today',thx:'Thank you. I\'ll reflect on this with you.'}},rfK='d1';
+function openReflect(k){rfK=k;var c=RF[k];$('#rfLab').textContent=c.lab;$('#rfQ').textContent=c.q;$('#rfSub').textContent=c.sub;$('#rfTa').value=''}
+$('#rfShare').addEventListener('click',function(){var c=RF[rfK];toast(c.thx);go(c.after)});
+$('#rfLater').addEventListener('click',function(){go('today')});
+$('#rfMic').addEventListener('click',function(){toast('Voice input would start here. You can type for now.')});
+$('#visEdit').addEventListener('click',function(){var t=$('#visTxt'),on=t.getAttribute('contenteditable')==='true';t.setAttribute('contenteditable',on?'false':'true');this.textContent=on?'Refine my vision':'Save my vision';if(on)toast('Vision saved.');else t.focus()});
+function addDisc(txt){
+  DISC.push(txt);var n=$('#discNone');if(n)n.remove();
+  var c=document.createElement('div');c.className='card';c.style.marginTop='12px';c.innerHTML='<div class="lab g">Confirmed discovery</div><div class="serif" style="font-size:18px;line-height:1.35;margin-top:8px"></div>';
+  c.lastChild.textContent=txt;$('#discList').appendChild(c);
+}
+$('#discYes').addEventListener('click',function(){addDisc($('#discTxt').textContent);$('#discAsk').style.display='none';$('#discThx').style.display='block'});
+$('#discRef').addEventListener('click',function(){$('#discTa').value=$('#discTxt').textContent;$('#discAsk').style.display='none';$('#discEdit').style.display='block'});
+$('#discSave').addEventListener('click',function(){var v=$('#discTa').value.trim();if(!v)return;$('#discTxt').textContent=v;$('#discEdit').style.display='none';addDisc(v);$('#discThx').style.display='block'});
+$('#startTrial').addEventListener('click',function(){TD='d1';selDay('d1')});
+$('#notNow').addEventListener('click',function(){TD='d1';selDay('d1')});
+$('#nextGo').addEventListener('click',function(){TD='sun';selDay('sun')});
+function selDay(d){$$('#daysw button').forEach(function(b){b.classList.toggle('sel',b.dataset.day===d)});$$('#daysw .seg').forEach(segSync)}
+
+/* dynamic Today: one primary item, at most two or three secondary */
+var TD='d1';
+var IMP='<button class="card mini" data-go="imprints"><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-play"/></svg></div><div><b>Becoming Unafraid</b><span>Your active Imprint &middot; 8 min</span></div></button>';
+var FOC='<div class="card curfocus"><div class="lab g">Your current focus</div><b>Moving forward with greater confidence.</b><span>An intention from our recent work together.</span></div>';
+var RITC='<button class="card bhint" data-go="ritual" style="margin-top:12px;width:100%"><div class="bi"><svg viewBox="0 0 24 24" class="ic" style="stroke:#193B30"><use href="#i-cal"/></svg></div><div><b>Set your weekly time</b><span>Choose when we meet and how I remind you</span></div></button>';
+function todayHTML(d){
+  if(/^d\d$/.test(d))return foundHTML(d);
+  if(d==='fri')return {lab:'Friday morning',hi:'Good morning, ',body:'<div class="hero"><div class="lab g">A follow-up you asked for</div><h3>How did it go?</h3><p>You asked me to reconnect with you today. Let\'s talk about how things went.</p><button class="btn" data-session="followup">Talk now</button></div>'+IMP+FOC};
+  if(d==='mo')return {lab:'One month in',hi:'Good morning, ',body:'<div class="hero"><div class="lab g">A moment to reflect</div><h3>It\'s been a month.</h3><p>Take a few minutes to look back on how things have evolved since you began.</p><button class="btn" data-go="month">See my first 30 days</button></div>'+FOC};
+  if(d==='mon')return {lab:'Monday morning',hi:'Good morning, ',body:'<div class="hero"><div class="lab g">Created for you</div><h3>Something new is ready.</h3><p>Your personal Imprint, Becoming Unafraid, is ready whenever you have a quiet moment.</p><button class="btn" data-go="imprints">Listen now <small style="opacity:.8;font-weight:500">8 min</small></button></div>'+FOC};
+  if(d==='thu')return {lab:'Thursday afternoon',hi:'Good afternoon, ',body:'<div class="hero"><div class="lab g">Something worth exploring</div><h3>A theme has emerged.</h3><p>A theme has emerged in our recent conversations that I\'d like to explore with you when you have some time.</p><button class="btn" data-go="discovery">See what I noticed</button></div>'+IMP+insightHTML()};
+  if(d==='sat')return {lab:'Saturday morning',hi:'Good morning, ',body:'<div class="hero dk"><div class="lab">A moment for yourself</div><div class="dkorb"></div><h3>Enjoy the day ahead.</h3><p>There\'s nothing you need to complete today. If something is on your mind, I\'m available whenever you\'d like to talk.</p><button class="btn" data-session="ondemand">Talk now</button></div>'+IMP+FOC};
+  return {lab:'Sunday evening',hi:'Good evening, ',body:'<div class="hero"><div class="lab g">Your weekly session</div><h3>Let\'s reconnect.</h3><p>Your coach has prepared this week\'s session. Set aside about 20 minutes whenever you\'re ready.</p><button class="btn" data-go="coach" data-start="1">Begin my session <small style="opacity:.8;font-weight:500">20 min</small></button></div>'+(ritualSet?'':RITC)+IMP};
+}
+function renderToday(){
+  var t=todayHTML(TD);$('#tdLab').textContent=t.lab;$('#tdHi').innerHTML=t.hi+'<em><span class="nm">'+NAME+'</span>.</em>';
+  $('#todayBody').innerHTML=t.body;noOrphan($('#todayBody'));
+}
+$('#daysw').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.day==='pp'){selDay('pp');go('paused');return}TD=b.dataset.day;selDay(TD);renderToday();notify(TD)});
+
 /* iPhone-style navigation: swipe back / forward, clickable dots, arrow keys */
-var BACK={b1:'welcome',b2:'b1',b3:'b2',before:'b3',pick:'before',assess:'pick',score:'assess',signup:'score',firstimprint:'signup',ready:'signup',trial:'firstimprint',login:'welcome',forgot:'login',ritual:'today',settings:'today',memory:'settings',subscription:'settings',lock:'ritual'};
-var FWD={welcome:'b1',b1:'b2',b2:'b3',b3:'before'};
+var BACK={name:'welcome',b1:'name',courage:'b1',b2:'courage',b3:'b2',before:'b3',pick:'before',assess:'pick',score:'assess',signup:'score',ready:'signup',trial:'jrny',login:'welcome',forgot:'login',ritual:'today',settings:'today',memory:'settings',subscription:'settings',lock:'ritual',month:'today',discovery:'coach',reflect:'today',vision:'today',growth:'today',plan:'today',chapter:'today',next:'chapter',paused:'today'};
+var FWD={b1:'courage',courage:'b2',b2:'b3',b3:'before'};
 function curId(){var e=document.querySelector('.scr.on');return e?e.id.slice(2):''}
 function navBack(){var c=curId();if(c==='coach'&&$('#sess').classList.contains('on')){return}if(BACK[c])go(BACK[c])}
-function navFwd(){var c=curId();if(/^b[1-3]$/.test(c))go(FWD[c])}
-$$('.dots').forEach(function(d){[].forEach.call(d.children,function(i,k){i.setAttribute('data-go','b'+(k+1));i.setAttribute('role','button');i.setAttribute('aria-label','Go to step '+(k+1))})});
+function navFwd(){var c=curId();if(FWD[c])go(FWD[c])}
+$$('.dots').forEach(function(d){[].forEach.call(d.children,function(i,k){i.setAttribute('data-go',['b1','courage','b2','b3'][k]);i.setAttribute('role','button');i.setAttribute('aria-label','Go to step '+(k+1))})});
 var sx=0,sy=0,st=0,sOK=false;
 phone.addEventListener('pointerdown',function(e){
   if(e.target.closest('input,textarea,select,.range,.wave,.seg,button,[data-go]'))return;
@@ -1212,7 +1646,7 @@ phone.addEventListener('pointerup',function(e){
   if(!sOK)return;sOK=false;
   var dx=e.clientX-sx,dy=e.clientY-sy,c=curId();
   if(Math.abs(dy)>60||Math.abs(dx)<60||Date.now()-st>700)return;
-  var intro=/^b[1-3]$|^before$/.test(c);
+  var intro=/^b[1-3]$|^before$|^courage$/.test(c);
   if(dx>0&&(phone._ex<44||intro))navBack();
   else if(dx<0&&intro)navFwd();
 });
