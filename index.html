@@ -137,6 +137,35 @@ h2.t em{font-style:normal;color:#4f8f74}
 .mode span{font-size:13px;color:var(--ink66)}
 .sess{display:none;flex-direction:column;height:100%}
 .sess.on{display:flex}
+.fsmode .protoNote{display:none}
+#backAll{position:fixed;top:14px;left:14px;z-index:99;display:flex;align-items:center;gap:6px;padding:9px 15px 9px 11px;border-radius:999px;background:#fff;border:1px solid rgba(25,59,48,.14);box-shadow:0 8px 20px -10px rgba(38,51,44,.35);font:600 13px var(--sans);color:var(--greent);text-decoration:none}
+#backAll:hover{background:var(--mint1)}
+@media(max-width:480px){#backAll{top:6px;left:50%;transform:translateX(-50%);padding:6px 12px 6px 8px;font-size:12px;opacity:.92}}
+
+/* ===== side-by-side view ===== */
+#dual{display:none}
+html.dual body{overflow:auto;background:radial-gradient(70% 50% at 50% 0%,#f1f7f3,var(--paper))}
+html.dual body>*:not(#dual):not(script){display:none!important}
+html.dual #dual{display:block;padding:34px 24px 40px}
+#dual .dh{text-align:center;max-width:760px;margin:0 auto 26px}
+#dual .dh .lab{font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--greent)}
+#dual .dh h1{font:500 34px/1.15 var(--serif);color:var(--forest);margin:8px 0 6px}
+#dual .dh p{font-size:14.5px;color:var(--ink66)}
+#dual .cols{display:flex;justify-content:center;align-items:flex-start;gap:28px;flex-wrap:wrap}
+#dual .col{width:min(540px,100%)}
+#dual .ch{display:flex;align-items:center;gap:12px;padding:0 24px 4px;max-width:470px;margin:0 auto}
+#dual .ch .k{flex:none;width:34px;height:34px;border-radius:50%;background:var(--forest);color:#fff;font:600 15px var(--sans);display:flex;align-items:center;justify-content:center}
+#dual .ch b{display:block;font:600 16px var(--sans);color:var(--forest)}
+#dual .ch span{display:block;font-size:13px;color:var(--ink66);line-height:1.4;margin-top:1px}
+#dual .ct{display:flex;gap:8px;justify-content:center;margin-top:10px}
+#dual .ct button,#dual .ct a{font:600 12.5px var(--sans);color:var(--greent);padding:8px 14px;border-radius:999px;background:#fff;border:1px solid rgba(25,59,48,.14);text-decoration:none;cursor:pointer}
+#dual iframe{display:block;width:100%;height:clamp(640px,calc(100vh - 250px),900px);border:0;background:transparent}
+
+.pcall{display:flex;align-items:flex-start;gap:12px;text-align:left;margin:6px 0 4px;padding:16px 16px;border-radius:20px;background:rgba(134,181,154,.2);color:var(--forest)}.pcall svg{flex:none;margin-top:2px;color:#2f7a5a}.pcall b{font:600 15px/1.4 var(--sans)}
+.priv{display:flex;align-items:center;justify-content:center;gap:7px;margin:0 auto 14px;font-size:12.5px;line-height:1.35;color:var(--ink66);max-width:290px;text-align:left}.priv svg{flex:none;color:#4f8f74}.bgn.dark .priv{color:rgba(246,245,239,.72)}.bgn.dark .priv svg{color:#b9d9c7}
+
+.sess .orbwrap{zoom:.62;padding:10px 0 2px}
+.sess .chat{-webkit-mask-image:linear-gradient(transparent 0,#000 22px);mask-image:linear-gradient(transparent 0,#000 22px);padding-top:6px}
 .sess .top{display:flex;align-items:center;justify-content:space-between}
 .sess .end{font-size:13px;font-weight:600;color:var(--ink55);padding:8px 12px;border:1px solid var(--bds);border-radius:999px;background:#fff}
 .orbwrap{padding:34px 0 22px}
@@ -493,6 +522,7 @@ p,.sub,.note,.quote,.incl div,.lockcap,.nt span,.card span,.mem span{text-wrap:p
 .scr.fl>.back{align-self:flex-start}
 .ctabar{margin:auto -22px -28px;position:sticky;bottom:-28px;padding:18px 22px 28px;background:linear-gradient(rgba(246,245,239,0),#F6F5EF 30%);z-index:6}
 .ctabar .btn{margin-top:0!important}
+#s-score .ctabar{padding-top:40px;background:linear-gradient(rgba(246,245,239,0),#F6F5EF 62%)}
 .logo.glogo{width:52px;height:auto;display:block;margin-bottom:8px}
 .gmark{width:40px;height:40px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#2c5a48,#193B30);color:#F6F5EF;font:500 26px/1 var(--serif);box-shadow:0 8px 18px -10px rgba(25,59,48,.8),inset 0 1px 0 rgba(255,255,255,.2);padding-bottom:2px}
 .gmark i{width:5px;height:5px;border-radius:50%;background:#E5D8AB;margin:14px 0 0 2px}
@@ -639,8 +669,31 @@ body.fsmode .banner{top:12px}
 .rtrack.unset .rthumb{box-shadow:0 6px 16px -4px rgba(25,59,48,.35),0 0 0 6px rgba(25,59,48,.08)}
 .rtrack.drag .rthumb{box-shadow:0 8px 20px -4px rgba(25,59,48,.55),0 0 0 11px rgba(134,181,154,.35)}
 </style>
+<script>if(self===top&&!/[?&](frame|solo)=/.test(location.search))document.documentElement.className="dual"</script>
 </head>
 <body class="fsmode">
+<div id="dual">
+  <div class="dh"><div class="lab">Interactive concept</div><h1>Goals.com for iPhone</h1><p>Two ways to experience the app. Both are fully interactive.</p></div>
+  <div class="cols">
+    <div class="col"><div class="ch"><div class="k">A</div><div><b>New user: the full first-time flow</b><span>From download to the first day: welcome, intro, life assessment, sign-up, first coach session, free trial.</span></div></div>
+      <iframe id="fA" title="New user flow"></iframe>
+      <div class="ct"><button id="rsA">Restart the flow</button><a id="opA">Open on its own</a></div></div>
+    <div class="col"><div class="ch"><div class="k">B</div><div><b>Returning user: starts on Today</b><span>Day 1 of the 7-day journey, as someone who has already signed up. Explore the Today, Coach, Imprints and My Life tabs.</span></div></div>
+      <iframe id="fB" title="Returning user, Today screen"></iframe>
+      <div class="ct"><button id="rsB">Reset this screen</button><a id="opB">Open on its own</a></div></div>
+  </div>
+</div>
+<script>
+(function(){var ex=(/[?&]days/.test(location.search)?'&days':'')+(/[?&]details/.test(location.search)?'&details':'');
+function u(m){return location.pathname.split('/').pop()+'?frame='+m+ex}
+var a=document.getElementById('fA'),b=document.getElementById('fB');
+function load(f,m){f.src=u(m)}
+load(a,'flow');load(b,'today');
+document.getElementById('opA').href=u('flow');document.getElementById('opB').href=u('today');
+document.getElementById('rsA').onclick=function(){load(a,'flow')};
+document.getElementById('rsB').onclick=function(){load(b,'today')};})();
+</script>
+
 <svg width="0" height="0" style="position:absolute"><defs>
 <symbol id="gl" viewBox="0 0 115.245 72.029"> <defs> <clipPath id="clip-path"> <rect id="Rectangle_308" data-name="Rectangle 308" width="115.245" height="72.029" fill="none"/> </clipPath> </defs> <g id="Group_431" data-name="Group 431" clip-path="url(#clip-path)"> <path id="Path_965" data-name="Path 965" d="M923.533,288.136a.569.569,0,0,0-.445.326c-1.032,2.243-8.727,15.094-3.092,16.044,3.366.568,6.608-3.472,9.867-8.338.561-.57,0-.616-.488-.254-3.2,4.5-5.528,6.782-7.217,6.654-2.154-.163,4.979-11.671,4.678-13.3-.256-1.393-2.442-1.24-3.3-1.129" transform="translate(-847.476 -265.951)" fill="currentColor"/> <path id="Path_966" data-name="Path 966" d="M817.8,292.888c1.577-2.97,1.2-4.435.3-4.606-2.864-.545-8.309,10.353-5.45,10.592,2.051.171,5.152-5.986,5.152-5.986l.632,2.48s-3.457,7.654-8.371,6.905c-6.019-.917-1.339-16.714,7.231-16.512,3.514.083,3.727,2.622,3.137,5.571-.313,1.567-2.925,2.112-2.629,1.556" transform="translate(-745.359 -263.82)" fill="currentColor"/> <path id="Path_967" data-name="Path 967" d="M374.992,278.237c.416-3.038.407-5.53-.706-5.572-3.551-.133-9.132,13.84-5.64,13.512,3.847-.362,6.346-7.94,6.346-7.94l-.017,4.438s-2.993,6.62-8.315,6.518c-7.448-.143-3.021-18.665,6.508-19.351,4.286-.309,4.245,3.583,3.472,6.849-.45,1.9-1.753,2.315-1.648,1.546" transform="translate(-335.05 -249.109)" fill="currentColor"/> <path id="Path_968" data-name="Path 968" d="M766.4,319.932s.045,2.046,1.094,2.783c.892.627,3.059.352,4.816-1.2.18.538-.4,1.146-.4,1.146-1.668,1.235-3.887,1.694-5.259,1.086Z" transform="translate(-707.556 -295.369)" fill="currentColor"/> <path id="Path_969" data-name="Path 969" d="M1141.115,283.344c-2.015-.438-9.943-.206-16.766.93a4.114,4.114,0,0,1-1.066-3.458c.691-1.895,3.456-2.132,5.806-1.726,0,0,.857-2.182-.4-3.094-2.334-1.7-7.691-.342-8.586,3.094a6.916,6.916,0,0,0,1.382,5.7c-3.719.888-6.883,2.015-7.573,3.775-2.536,6.467,11.169,6.068,12.549,1.488a2.811,2.811,0,0,0,.119-.469c.286-2.434-2.274-3.272-2.286-3.273s.349-.057,1.252-.118h.019c.212-.012.426-.022.642-.031.544-.024.944-.041,1.5-.052h.052a79.214,79.214,0,0,1,8.583.306l.018,0a25.62,25.62,0,0,1,6.409,1.2s2.074-3.458-1.658-4.271m-17.863,4.676c-.138,1.759-6.665,2.985-6.585.682.039-1.139,2.763-1.868,6.053-2.258a3.05,3.05,0,0,1,.532,1.576" transform="translate(-1028.104 -254.132)" fill="currentColor"/> <path id="Path_970" data-name="Path 970" d="M1165.923,576.208a1.1,1.1,0,0,0-.836-.384,1.225,1.225,0,1,0,.874,2.094l.874,1.066a2.593,2.593,0,0,1-1.768.615,2.549,2.549,0,1,1-.01-5.091,2.634,2.634,0,0,1,1.777.644Z" transform="translate(-1073.145 -530.4)" fill="currentColor"/> <path id="Path_971" data-name="Path 971" d="M1232.978,579.6a2.531,2.531,0,0,1-2.651-2.565,2.659,2.659,0,0,1,5.312,0,2.534,2.534,0,0,1-2.661,2.565m0-3.785a1.135,1.135,0,0,0-1.124,1.22,1.137,1.137,0,1,0,1.124-1.22" transform="translate(-1135.868 -530.399)" fill="currentColor"/> <path id="Path_972" data-name="Path 972" d="M1321.142,579.676v-2.613c0-.548-.125-1.009-.682-1.009-.538,0-.8.5-.8,1.037v2.584h-1.575v-2.728c0-.548-.211-.893-.682-.893-.5,0-.788.451-.788,1.028v2.594h-1.585v-4.784h1.527v.663h.019a1.6,1.6,0,0,1,1.431-.8,1.507,1.507,0,0,1,1.441.817,1.711,1.711,0,0,1,1.527-.817,1.75,1.75,0,0,1,1.739,1.96v2.959Z" transform="translate(-1214.07 -530.63)" fill="currentColor"/> <path id="Path_973" data-name="Path 973" d="M1086.832,589.725a1.732,1.732,0,1,1-1.732-1.732,1.732,1.732,0,0,1,1.732,1.732" transform="translate(-1000.192 -542.849)" fill="currentColor"/> <path id="Path_974" data-name="Path 974" d="M1409.885,416.474h0l-.018,0,.019,0" transform="translate(-1301.624 -384.497)" fill="currentColor"/> <path id="Path_975" data-name="Path 975" d="M993.839,0c-7.377.292-16.969,20.887-21.887,36.3a21.435,21.435,0,0,0,2.618-2.427,21.092,21.092,0,0,1-3.23,4.041,58.708,58.708,0,0,0-2.6,12.695c-.089,4.423,2.9,4.9,2.9,4.9a98.882,98.882,0,0,1,5.773-23.883C987.223,22.251,1002.943-.356,993.839,0m.187,2.134c3.628.39-7.663,19.3-15.848,27.338,5.976-15.388,14.007-27.536,15.848-27.338" transform="translate(-894.36 0)" fill="currentColor"/> <path id="Path_976" data-name="Path 976" d="M613.139,285.37a6.333,6.333,0,0,0,2.065.164c.729-3.589.057-6.834-2.307-6.953a3.088,3.088,0,0,0-1.262.178,3.4,3.4,0,0,0-2.349-.478c-8.482.322-12.937,16.656-4.307,17.373,5.181.431,8.787-4.714,10.059-9.38a7.113,7.113,0,0,1-1.9-.905m-6.979,7.213c-4.025.229-.389-10.041,3.8-11.395a3.869,3.869,0,0,0,1.522,3.737s-1.713,7.452-5.323,7.658" transform="translate(-554.223 -256.91)" fill="currentColor"/> <path id="Path_977" data-name="Path 977" d="M64.422,290.467a154.386,154.386,0,0,0-23.86-.807c3.425-11.131,4.656-21.578,7.629-22.422-.718-1.217-3.121-1.965-5.125-.636-2.592,1.719-3.606,12.342-6.9,23.246C17.607,290.923.261,296,0,307.563c-.25,11.234,14.615,12.234,24.467,6.591,6.545-3.749,10.943-10.356,13.661-17.61.452-1.207,1.1-2.941,1.1-2.941l-1.985-.568c.778-.061,2.234-.07,2.235-.073q2.493-.077,5.074-.073h0a167.017,167.017,0,0,1,22.723,1.753s.927-3.661-2.861-4.174M17.645,313.439c-10.3,2.585-15.388-1.473-14.842-6.393.983-8.86,15.337-12.8,32.284-13.879-3.236,9.3-8.3,17.977-17.443,20.272" transform="translate(0 -245.484)" fill="currentColor"/> </g> </symbol>
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
@@ -681,6 +734,7 @@ body.fsmode .banner{top:12px}
       <button data-go="welcome">Welcome</button>
       <button data-go="name">Your name</button>
       <button data-go="b1">Intro 1</button>
+      <button data-go="privacy">Privacy</button>
       <button data-go="courage">Courage</button>
       <button data-go="b2">Intro 2</button>
       <button data-go="b3">Intro 3</button>
@@ -838,8 +892,8 @@ body.fsmode .banner{top:12px}
       <h2 class="t" style="margin-top:6px">Continue your journey, <em>7 days</em> free.</h2>
       <p class="sub">You've begun something meaningful. Choose a plan to start your free week. Nothing is charged until it ends.</p>
       <div class="plans" id="plans">
-        <button class="plan sel"><span class="save">Save about 50%</span><i class="rd"></i><div><b>Annual</b><span>7 days free, then $120 a year ($10 a month)</span></div><div class="pr">$120<small style="font-size:12px;font-weight:500">/yr</small></div></button>
-        <button class="plan"><i class="rd"></i><div><b>Monthly</b><span>7 days free, then $20 a month</span></div><div class="pr">$20<small style="font-size:12px;font-weight:500">/mo</small></div></button>
+        <button class="plan sel"><span class="save">Save 38%</span><i class="rd"></i><div><b>Annual</b><span>7 days free, then $149 a year (about $12.42 a month)</span></div><div class="pr">$149<small style="font-size:12px;font-weight:500">/yr</small></div></button>
+        <button class="plan"><i class="rd"></i><div><b>Monthly</b><span>7 days free, then $19.99 a month</span></div><div class="pr">$19.99<small style="font-size:12px;font-weight:500">/mo</small></div></button>
       </div>
       <div class="incl">
         <div><svg><use href="#i-chk"/></svg>A guided 7-day Foundation Week built around you</div>
@@ -879,7 +933,7 @@ body.fsmode .banner{top:12px}
       <div class="sess" id="sess">
         <div class="top"><div class="lab g" id="sessLab">Weekly session</div><button class="end" id="endSess">End session</button></div>
         <div class="orbwrap"><div class="orb" id="sorb"></div></div>
-        <div class="chat" id="chat"></div>
+        <div class="chat" id="chat"></div><p class="protoNote" style="text-align:center;font-size:11.5px;color:var(--ink55);margin:4px 0 0">Prototype: coach replies are scripted.</p>
         <div class="mic" id="micRow"><button class="talk" id="talkBtn"><svg class="ic"><use href="#i-mic"/></svg><span id="talkTxt">Tap to speak</span></button><button class="kb" id="kbBtn" aria-label="Type instead"><svg class="ic"><use href="#i-kb"/></svg></button></div>
         <div class="mic" id="typeRow" style="display:none"><input id="typeIn" placeholder="Type your response" autocomplete="off" style="flex:1;padding:15px 16px;border-radius:18px;border:1px solid var(--bds);background:#fff;font:15px var(--sans);color:var(--ink);outline:0"><button class="kb" id="typeSend" aria-label="Send" style="background:var(--green);color:#fff;border:0"><svg class="ic"><use href="#i-arrow"/></svg></button></div>
         <div class="mic" id="doneRow" style="display:none"><button class="btn" id="doneBtn">Continue</button></div>
@@ -927,7 +981,7 @@ body.fsmode .banner{top:12px}
       <div class="card"><div class="fs">You may be waiting for <em>certainty.</em></div><p class="sub" style="font-size:14px;margin-top:10px">You've described several opportunities you wanted to pursue but didn't. I wonder whether waiting to feel completely certain is protecting you from risk, or keeping you from the life you want. Does this resonate?</p><div class="resp" id="resp"><button>It does</button><button>Somewhat</button><button>Not quite</button></div></div>
       <div id="confIns"></div>
       <h4>My Discoveries</h4>
-      <div id="discList"><p class="note" id="discNone">Discoveries you confirm with your coach will appear here.</p></div>
+      <div id="discList"><p class="note" id="discNone">Confirm what we uncovered in your first session and it will appear here.</p></div>
       <h4>My Future Vision</h4>
       <div class="card"><div class="fs">A life with <em>greater freedom.</em> Professional ambition and personal happiness, side by side, with meaningful time for the people I love.</div><button class="lnk" data-go="vision" style="margin-top:10px;font-weight:600">Open my vision</button><button class="btn ghost" data-demo="Illustrative: your Future Self vision would be read aloud here." style="margin-top:14px;padding:13px"><svg class="ic" style="color:var(--green)"><use href="#i-play"/></svg>Listen to your vision</button></div>
       <h4>My Evolution</h4>
@@ -952,16 +1006,26 @@ body.fsmode .banner{top:12px}
       <p class=" fi say" style="--d:1.5s">A journey of self-discovery, personal growth and becoming the person you truly want to be.</p>
       <p class=" fi say" style="--d:2.2s">I'm your personal AI life coach. My role is to help you gain clarity, discover what's possible, work through what's holding you back and make meaningful progress toward the life you want.</p>
       <button class="listen fi" id="listenBtn" style="--d:2.8s"><span class="eq"><i></i><i></i><i></i></span><span id="listenTxt">Listen to your coach</span></button>
-      <div class="bot"><button class="bnext" data-go="courage">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i class="on"></i><i></i><i></i><i></i></div><p class="ainote">I'm your AI life coach.</p></div></div>
+      <div class="bot"><button class="bnext" data-go="privacy">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div><p class="ainote">I'm your AI life coach.</p></div></div>
+    </section>
+    <!-- THE BEGINNING: PRIVACY -->
+    <section class="scr bgn" id="s-privacy">
+      <div class="top"><button class="bback" data-go="b1" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
+      <div class="ill fi" style="--d:.05s"><svg viewBox="0 0 168 168"><g fill="none" stroke="#c3cdc2"><circle class="rg" cx="84" cy="84" r="70"/><circle class="rg d1" cx="84" cy="84" r="58"/></g><path d="M84 44 L116 56 V84 C116 104 102 118 84 126 C66 118 52 104 52 84 V56 Z" fill="#fff" stroke="#2a6a52" stroke-width="3" stroke-linejoin="round"/><rect x="72" y="80" width="24" height="19" rx="4" fill="#4f8f74"/><path d="M77 80 V74 a7 7 0 0 1 14 0 V80" fill="none" stroke="#4f8f74" stroke-width="3.4" stroke-linecap="round"/><circle cx="84" cy="89" r="2.4" fill="#fff"/></svg></div>
+      <h2 class="fi say" style="--d:.4s">Your privacy comes first.</h2>
+      <p class="fi say" style="--d:1.0s">Everything you share with your life coach is private and confidential.</p>
+      <div class="pcall fi say" style="--d:1.6s"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Your conversations are encrypted in transit and at rest. We never sell your data, and our team does not read your chats.</b></div>
+      <p class="fi say" style="--d:2.2s">This is your personal space to be open, honest and entirely yourself.</p>
+      <div class="bot"><button class="bnext" data-go="courage">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i></div></div></div>
     </section>
     <!-- THE BEGINNING 1B: COURAGE -->
     <section class="scr bgn" id="s-courage">
-      <div class="top"><button class="bback" data-go="b1" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
+      <div class="top"><button class="bback" data-go="privacy" aria-label="Back"><svg class="ic" style="width:18px;height:18px"><use href="#i-back"/></svg></button><button class="skip" data-go="before">Skip</button></div>
       <div class="ill fi" style="--d:.05s"><svg viewBox="0 0 168 168"><g fill="none" stroke="#c3cdc2"><circle class="rg" cx="84" cy="84" r="70"/><circle class="rg d1" cx="84" cy="84" r="58"/></g><path d="M44 120 Q64 112 74 98 T104 76 T126 46" fill="none" stroke="#2a6a52" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 7"/><circle cx="44" cy="120" r="6" fill="#d3e3d8" stroke="#2a6a52" stroke-width="2"/><circle cx="126" cy="46" r="9" fill="#86B59A" stroke="#2a6a52" stroke-width="2"/></svg></div>
       <h2 class="fi say" style="--d:.4s">Meaningful change takes courage.</h2>
       <p class=" fi say" style="--d:1.0s">Our journey together won't always be easy. I'll challenge your thinking, encourage you to look within and help you explore what may be holding you back.</p>
       <p class=" fi say" style="--d:1.8s">If you're willing to embrace the process, our time together could become a defining turning point in your life.</p>
-      <div class="bot"><button class="bnext" data-go="b2">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i class="on"></i><i></i><i></i></div></div></div>
+      <div class="bot"><button class="bnext" data-go="b2">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i></div></div></div>
     </section>
     <!-- THE BEGINNING 2 -->
     <section class="scr bgn" id="s-b2">
@@ -969,7 +1033,7 @@ body.fsmode .banner{top:12px}
       <div class="ill fi" style="--d:.05s"><svg viewBox="0 0 168 168"><g fill="none" stroke="#c3cdc2"><circle class="rg" cx="84" cy="84" r="68"/><circle class="rg d1" cx="84" cy="84" r="56"/><circle class="rg d2" cx="84" cy="84" r="44"/></g><path d="M84 122 C54 98 48 78 61 65 C72 55 82 61 84 70 C86 61 96 55 107 65 C120 78 114 98 84 122 Z" fill="#d3e3d8" stroke="#2a6a52" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
       <h2 class="fi say" style="--d:.4s">Come as you are.</h2>
       <p class=" fi say" style="--d:1.0s">You don't need to have everything figured out, and you don't need to pretend to be someone you're not. The more open you are, the more meaningful our work becomes.</p>
-      <div class="bot"><button class="bnext" data-go="b3">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i class="on"></i><i></i></div></div></div>
+      <div class="bot"><button class="bnext" data-go="b3">Next <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i></div></div></div>
     </section>
     <!-- THE BEGINNING 3 -->
     <section class="scr bgn dark" id="s-b3">
@@ -979,7 +1043,7 @@ body.fsmode .banner{top:12px}
       <p class=" fi say" style="--d:1.0s">Imagine looking back on this moment a year from now and realizing how much you've grown and how differently you're experiencing life.</p>
       <p class=" fi say" style="--d:1.8s">Every meaningful journey begins somewhere.</p>
       <p class="champ fi say" style="--d:2.5s">Yours begins today.</p>
-      <div class="bot"><button class="bnext" data-go="before">Begin My Journey <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i></i><i class="on"></i></div></div></div>
+      <div class="bot"><button class="bnext" data-go="before">Begin My Journey <svg class="ic"><use href="#i-arrow"/></svg></button><div class="bfoot"><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i></div></div></div>
     </section>
 
     <!-- BEFORE WE BEGIN -->
@@ -1088,7 +1152,7 @@ body.fsmode .banner{top:12px}
     <section class="scr" id="s-subscription">
       <button class="back" data-go="settings"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
       <h2 class="t">Your <em>membership.</em></h2>
-      <div class="hero" style="margin-top:18px"><div class="lab g">Free trial</div><h3 style="font-size:26px">7 days free</h3><p>Your trial ends on December 24. After that, Annual is $120 a year unless you cancel first.</p></div>
+      <div class="hero" style="margin-top:18px"><div class="lab g">Free trial</div><h3 style="font-size:26px">7 days free</h3><p>Your trial ends on December 24. After that, Annual is $149 a year unless you cancel first.</p></div>
       <div class="hd">Plan</div>
       <div class="seg three" style="grid-template-columns:repeat(2,1fr)" id="planSeg"><button class="sel">Annual</button><button>Monthly</button></div>
       <div class="grp" style="margin-top:14px"><button class="row2" data-demo="Illustrative: opens your Apple subscriptions."><span>Manage in iPhone Settings</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: purchases would be restored here."><span>Restore purchases</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Terms."><span>Terms of Service</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Privacy Policy."><span>Privacy Policy</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
@@ -1260,7 +1324,7 @@ body.fsmode .banner{top:12px}
         <div><svg><use href="#i-chk"/></svg>Coaching whenever you need it</div>
         <div><svg><use href="#i-chk"/></svg>A record of your progress and discoveries</div>
       </div>
-      <p class="note" style="margin-top:14px">Your membership continues automatically on December 24 at $120 a year unless you cancel in Settings.</p>
+      <p class="note" style="margin-top:14px">Your membership continues automatically on December 24 at $149 a year unless you cancel in Settings.</p>
       <div class="ctabar"><button class="btn" style="margin-top:16px" id="nextGo" data-go="today">Continue my journey</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="subscription">View membership details</button></div></div>
     </section>
 
@@ -1305,6 +1369,8 @@ body.fsmode .banner{top:12px}
 
 <script>
 (function(){
+if(document.documentElement.classList.contains("dual"))return;
+if(self===top&&/[?&]frame=/.test(location.search)){var ba=document.createElement("a");ba.id="backAll";ba.href=location.pathname.split("/").pop()||"./";ba.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>All screens';document.body.appendChild(ba)}
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 var TABS=['today','coach','imprints','mylife'];
 var phone=$('#phone');
@@ -1491,7 +1557,7 @@ $('#nameIn').addEventListener('keydown',function(e){if(e.key==='Enter'){setName(
 function pickEn(){var vs=[];try{vs=speechSynthesis.getVoices()||[]}catch(e){}var en=vs.filter(function(v){return /^en/i.test(v.lang)});var pr=['Daniel','Samantha','Alex','Karen'];for(var i=0;i<pr.length;i++){var m=en.filter(function(v){return v.name.indexOf(pr[i])>-1})[0];if(m)return m}return en[0]||null}
 function narrate(id){
   try{speechSynthesis.cancel()}catch(e){}
-  if(!listenOn||!(/^b[1-3]$/.test(id)||id==='courage'||id==='before'))return;
+  if(!listenOn||!(/^b[1-3]$/.test(id)||id==='courage'||id==='privacy'||id==='before'))return;
   var el=$('#s-'+id);if(!el)return;
   var t=$$('.say',el).map(function(n){return n.textContent}).join(' ');
   try{var u=new SpeechSynthesisUtterance(t);var v=pickEn();if(v)u.voice=v;u.rate=.9;u.pitch=.95;speechSynthesis.speak(u)}catch(e){}
@@ -1637,16 +1703,16 @@ var DISC=[];
 function fwDots(n){var h='<div class="fwdots">';for(var i=1;i<=7;i++)h+='<i class="'+(i<=n?'d':'')+'"></i>';return h+'</div>'}
 function impCard(){var f=/^d\d$/.test(TD);return '<button class="card mini" data-go="imprints"><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-play"/></svg></div><div><b>'+(f?'Imagine your life with greater freedom':'Becoming Unafraid')+'</b><span>'+(f?'Created for you \u00b7 6 min':'Your active Imprint \u00b7 8 min')+'</span></div></button>'}
 function nextCard(t,w){return '<div class="card nextc"><div class="lab">Your next session</div><b>'+t+'</b><span>'+w+'</span><button class="lnk" data-go="ritual">Reschedule</button></div>'}
-function fwHero(n,t,sub,btn){return '<div class="hero"><div class="lab g">Your first week \u00b7 Day '+n+' of 7</div>'+fwDots(n)+'<h3>'+t+'</h3><p>'+sub+'</p>'+(btn||'')+'</div>'}
+function fwHero(n,t,sub,btn){return '<div class="hero"><div class="lab g">Your first week \u00b7 Day '+n+' of 7'+((n===3||n===4)?' \u00b7 Weekend pace':'')+'</div>'+fwDots(n)+'<h3>'+t+'</h3><p>'+sub+'</p>'+(btn||'')+'</div>'}
 function foundHTML(d){
   var n=+d.slice(1),C=pick.v;
   var dates=['Thursday, December 17','Friday, December 18','Saturday, December 19','Sunday, December 20','Monday, December 21','Tuesday, December 22','Wednesday, December 23'];
   var r={lab:dates[n-1],hi:'Good morning, '};
   if(n===1)r.body=fwHero(1,'Building a deeper understanding of you.','We\'re beginning to explore the life you want to create.')+'<div class="card noteC"><b>A note from '+C+'</b><small>Your AI life coach</small><p>Something you shared in our first conversation has stayed with me. I\'d like you to spend a little time thinking about what freedom really means to you.</p><button class="btn" data-reflect="d1">Explore today\'s reflection</button></div>'+nextCard('Exploring your future','Tomorrow \u00b7 7:30 AM \u00b7 10\u201315 min')+'<div class="tiles2"><button class="card" data-go="mylife"><div class="lab">Life Score</div><b>'+lifeScore+' / 100</b><span>Your starting point</span></button><button class="card" data-go="mylife"><div class="lab">My Discoveries</div><b>'+DISC.length+'</b><span>Personal insight'+(DISC.length===1?'':'s')+'</span></button></div>';
   if(n===2)r.body=fwHero(2,'Envisioning your future.','A Discovery Session to put into words the life you truly want.','<button class="btn" data-session="discovery" data-topic="vision" data-after="vision">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+'<button class="card pcard" data-go="vision"><div><b>My Future Vision</b><span>Created with your coach. Refined by you.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>'+nextCard('Discovering what\'s in the way','Tomorrow \u00b7 7:30 AM \u00b7 3\u20135 min');
-  if(n===3)r.body=fwHero(3,'Discovering what\'s in the way.','A short guided reflection about what stands between you and the life you want.','<button class="btn" data-reflect="d3">Begin guided reflection <small style="opacity:.8;font-weight:500">3\u20135 min</small></button>')+'<button class="card pcard" data-go="growth"><div><b>My Growth Opportunities</b><span>What we\'re exploring together</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>';
+  if(n===3)r.body=fwHero(3,'Discovering what\'s in the way.','A short guided reflection about what stands between you and the life you want. Do it whenever the weekend allows.','<button class="btn" data-reflect="d3">Begin guided reflection <small style="opacity:.8;font-weight:500">3\u20135 min</small></button>')+'<button class="card pcard" data-go="growth"><div><b>My Growth Opportunities</b><span>What we\'re exploring together</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>';
   if(n===4)r.body=fwHero(4,'Developing self-awareness.','Today, notice the moments when you put something important to you aside because of another obligation. There\'s nothing you need to change yet. Simply notice what\'s happening and how you feel about it.')+impCard()+'<div class="card noteC" style="margin-top:12px"><div class="lab g">Your evening reflection</div><b style="font:500 19px/1.25 var(--serif);margin:8px 0 12px">What did you notice today?</b><button class="btn" data-reflect="d4">Share with my coach</button></div>';
-  if(n===5)r.body=fwHero(5,'Creating meaningful direction.','A second Discovery Session to turn what you\'ve discovered into a realistic plan.','<button class="btn" data-session="discovery" data-topic="plan" data-after="plan">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+'<button class="card pcard" data-go="subscription"><div><b>Your free trial ends in two days</b><span>Renews December 24 \u00b7 $120 a year. Review or change anytime.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>'+(ritualSet?'':RITC);
+  if(n===5)r.body=fwHero(5,'Creating meaningful direction.','A second Discovery Session to turn what you\'ve discovered into a realistic plan.','<button class="btn" data-session="discovery" data-topic="plan" data-after="plan">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+'<button class="card pcard" data-go="subscription"><div><b>Your free trial ends in two days</b><span>Renews December 24 \u00b7 $149 a year. Review or change anytime.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>'+(ritualSet?'':RITC);
   if(n===6)r.body=fwHero(6,'Putting change into motion.','Your commitment: set aside one uninterrupted hour this week for something personally meaningful.')+'<div class="card noteC" style="margin-top:12px" id="fuCard"><div class="lab g">A gentle check-in</div><b style="font:500 19px/1.25 var(--serif);margin:8px 0 10px">Were you able to follow through on the commitment we discussed?</b><div class="fuq" id="fuQ"><button>Yes, I followed through.</button><button>I made some progress.</button><button>Not yet, but I still intend to.</button><button>Something got in the way.</button></div></div>';
   if(n===7)r.body=fwHero(7,'Your First Chapter.','Look how far you\'ve begun to come. Let\'s reflect on what this week has meant.','<button class="btn" data-go="chapter">Review my first week</button>');
   return r;
@@ -1697,12 +1763,12 @@ function renderToday(){
 $('#daysw').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.day==='pp'){selDay('pp');go('paused');return}TD=b.dataset.day;selDay(TD);renderToday();notify(TD)});
 
 /* iPhone-style navigation: swipe back / forward, clickable dots, arrow keys */
-var BACK={name:'welcome',b1:'name',courage:'b1',b2:'courage',b3:'b2',before:'b3',pick:'before',assess:'pick',score:'assess',signup:'score',ready:'signup',trial:'jrny',login:'welcome',forgot:'login',ritual:'today',settings:'today',memory:'settings',subscription:'settings',lock:'ritual',month:'today',discovery:'coach',reflect:'today',vision:'today',growth:'today',plan:'today',chapter:'today',next:'chapter',paused:'today'};
-var FWD={b1:'courage',courage:'b2',b2:'b3',b3:'before'};
+var BACK={name:'welcome',b1:'name',privacy:'b1',courage:'privacy',b2:'courage',b3:'b2',before:'b3',pick:'before',assess:'pick',score:'assess',signup:'score',ready:'signup',trial:'jrny',login:'welcome',forgot:'login',ritual:'today',settings:'today',memory:'settings',subscription:'settings',lock:'ritual',month:'today',discovery:'coach',reflect:'today',vision:'today',growth:'today',plan:'today',chapter:'today',next:'chapter',paused:'today'};
+var FWD={b1:'privacy',privacy:'courage',courage:'b2',b2:'b3',b3:'before'};
 function curId(){var e=document.querySelector('.scr.on');return e?e.id.slice(2):''}
 function navBack(){var c=curId();if(c==='coach'&&$('#sess').classList.contains('on')){return}if(BACK[c])go(BACK[c])}
 function navFwd(){var c=curId();if(FWD[c])go(FWD[c])}
-$$('.dots').forEach(function(d){[].forEach.call(d.children,function(i,k){i.setAttribute('data-go',['b1','courage','b2','b3'][k]);i.setAttribute('role','button');i.setAttribute('aria-label','Go to step '+(k+1))})});
+$$('.dots').forEach(function(d){[].forEach.call(d.children,function(i,k){i.setAttribute('data-go',['b1','privacy','courage','b2','b3'][k]);i.setAttribute('role','button');i.setAttribute('aria-label','Go to step '+(k+1))})});
 var sx=0,sy=0,st=0,sOK=false;
 phone.addEventListener('pointerdown',function(e){
   if(e.target.closest('input,textarea,select,.range,.wave,.seg,button,[data-go]'))return;
@@ -1730,7 +1796,8 @@ function noOrphan(root){
 }
 noOrphan();
 var h=location.hash.replace('#','');
-if(h&&$('#s-'+h)){go(h)}
+if(/[?&]frame=today/.test(location.search)){setName('Alex');TD='d1';selDay('d1');go('today')}
+else if(h&&$('#s-'+h)){go(h)}
 else{go('splash');var spT=setTimeout(function(){if($('#s-splash').classList.contains('on'))go('welcome')},3300);
   $('#s-splash').addEventListener('click',function(){clearTimeout(spT);go('welcome')})}
 })();
