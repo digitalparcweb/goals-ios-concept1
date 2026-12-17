@@ -602,9 +602,42 @@ body.fsmode .banner{top:12px}
 .vtxt{font:italic 500 20px/1.45 var(--serif);color:var(--ink);margin:16px 0 0;outline:0}
 .vtxt[contenteditable=true]{background:#fff;border-radius:16px;padding:12px;font-style:normal}
 .gc{margin-top:10px;padding:16px 18px}.gc .lab{margin-bottom:6px}.gc b{display:block;font:500 19px/1.25 var(--serif);margin-bottom:4px}.gc span{font-size:13.5px;color:var(--ink66);line-height:1.45}
-.pcard{display:flex;gap:12px;align-items:center;margin-top:10px;padding:14px 16px;width:100%;text-align:left}
+.pcard{display:flex;gap:12px;align-items:center;margin-top:8px;padding:12px 16px;width:100%;text-align:left}
 .pcard b{display:block;font-size:15px}.pcard span{font-size:12.5px;color:var(--ink55)}
 .pcard .ch{margin-left:auto;color:var(--ink55)}
+
+/* mobile slider for the Life Score questions */
+.rate{margin-top:8px}
+.rv{text-align:center;height:104px}
+.rv b{display:block;font:500 64px/1 var(--serif);color:var(--forest);transition:color .6s ease}
+.rv.unset b{color:rgba(25,59,48,.25)}
+.rv span{display:block;margin-top:8px;font-size:15px;color:var(--ink66);min-height:22px}
+.rtrack{position:relative;height:56px;margin:6px 4px 0;touch-action:none;cursor:pointer;outline:0;-webkit-tap-highlight-color:transparent}
+.rtrack:before{content:"";position:absolute;left:0;right:0;top:24px;height:8px;border-radius:4px;background:rgba(25,59,48,.12)}
+.rfill{position:absolute;left:0;top:24px;height:8px;border-radius:4px;background:linear-gradient(90deg,#86B59A,#2f6a52);width:0;transition:width .6s cubic-bezier(.22,.61,.36,1)}
+.rticks{position:absolute;left:15px;right:15px;top:24px;height:8px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.rticks i{width:4px;height:4px;border-radius:50%;background:rgba(25,59,48,.28);transition:background .6s ease}
+.rthumb{position:absolute;top:12px;width:32px;height:32px;margin-left:-16px;border-radius:50%;background:#fff;box-shadow:0 6px 16px -4px rgba(25,59,48,.5),0 0 0 1px rgba(25,59,48,.12),inset 0 1px 0 #fff;left:50%;transition:left .6s cubic-bezier(.22,.61,.36,1),transform .5s ease,box-shadow .6s ease,opacity .4s}
+.rtrack.unset .rthumb{opacity:.55}
+.rtrack.drag .rthumb{transform:scale(1.18)}
+.rtrack:focus-visible .rthumb{box-shadow:0 0 0 3px rgba(134,181,154,.7)}
+.btn:disabled{opacity:.4;pointer-events:none}
+
+/* iOS permission alert */
+.perm{position:absolute;inset:0;z-index:95;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.38)}
+.perm.show{display:flex}
+.pbox{width:270px;border-radius:16px;background:rgba(246,246,246,.96);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);text-align:center;overflow:hidden;animation:pop .3s both}
+.pbox .ptx{padding:18px 16px 16px}.pbox .ptx b{display:block;font:600 16.5px/1.25 var(--sans);margin-bottom:5px;color:#111}.pbox .ptx span{font-size:13px;line-height:1.35;color:#333}
+.pbox .pbt{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(60,60,67,.29)}
+.pbox .pbt button{padding:13px 4px;font:17px var(--sans);color:#007AFF}.pbox .pbt button+button{border-left:1px solid rgba(60,60,67,.29);font-weight:600}
+/* slider polish */
+.rv b.pop{animation:rsoft .7s cubic-bezier(.22,.61,.36,1)}.rv span.pop{animation:rsoft .9s ease}@keyframes rsoft{from{opacity:.35;transform:translateY(4px);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+@keyframes rpop{0%{transform:scale(.8)}100%{transform:scale(1)}}
+.rticks{left:18px;right:18px}
+.rticks i.on{background:rgba(255,255,255,.9)}
+.rthumb{width:36px;height:36px;margin-left:-18px;top:10px;box-shadow:0 6px 16px -4px rgba(25,59,48,.5),0 0 0 6px rgba(134,181,154,.3),inset 0 1px 0 #fff}
+.rtrack.unset .rthumb{box-shadow:0 6px 16px -4px rgba(25,59,48,.35),0 0 0 6px rgba(25,59,48,.08)}
+.rtrack.drag .rthumb{box-shadow:0 8px 20px -4px rgba(25,59,48,.55),0 0 0 11px rgba(134,181,154,.35)}
 </style>
 </head>
 <body class="fsmode">
@@ -726,14 +759,18 @@ body.fsmode .banner{top:12px}
     </section>
 
     <!-- ASSESSMENT -->
-    <section class="scr" id="s-assess">
-      <button class="back" data-go="pick"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+    <section class="scr fl" id="s-assess">
+      <button class="back" id="aBack" data-go="pick"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
       <div class="prog" id="prog"></div>
       <div class="lab g" id="qdim">Health &amp; Fitness</div>
-      <h2 class="t" id="qtext" style="margin-top:10px;font-size:30px"></h2>
-      <div class="scale ten" id="scale"></div>
-      <div class="ends" style="margin-top:12px"><span>Not at all satisfied</span><span>Completely satisfied</span></div>
-      <p class="note" style="margin-top:30px">There is no right or wrong answer. This is simply a reflection of where you are today.</p>
+      <h2 class="t" id="qtext" style="margin-top:10px;font-size:30px;min-height:136px"></h2>
+      <div class="rate">
+        <div class="rv"><b id="rVal">&ndash;</b><span id="rWord">Slide or tap to answer</span></div>
+        <div class="rtrack" id="rTrack" role="slider" aria-valuemin="1" aria-valuemax="10" aria-label="Your satisfaction from 1 to 10" tabindex="0"><i class="rfill" id="rFill"></i><div class="rticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><i class="rthumb" id="rThumb"></i></div>
+        <div class="ends"><span>1 &middot; Not at all satisfied</span><span>Completely satisfied &middot; 10</span></div>
+      </div>
+      <p class="note" style="margin-top:22px">There is no right or wrong answer. This is simply a reflection of where you are today.</p>
+      <div class="ctabar"><button class="btn" id="aNext" style="margin-top:16px" disabled>Next <svg class="ic"><use href="#i-arrow"/></svg></button></div>
     </section>
 
     <!-- SCORE -->
@@ -741,8 +778,8 @@ body.fsmode .banner{top:12px}
       <div class="lab g" style="margin-top:6px;text-align:center">Your Goals Life Score</div>
       <div class="ring"><svg viewBox="0 0 176 176" width="176" height="176"><circle cx="88" cy="88" r="76" fill="none" stroke="#E6EFE9" stroke-width="12"/><circle id="arc" cx="88" cy="88" r="76" fill="none" stroke="#86B59A" stroke-width="12" stroke-linecap="round" stroke-dasharray="477.5" stroke-dashoffset="477.5" style="transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)"/></svg><div class="n"><b id="num">0</b><span>out of 100</span></div></div>
       <p style="text-align:center;font-size:13px;color:var(--ink55);margin-bottom:14px">Based on all 8 areas of your life</p>
+      <div class="quote" style="margin:0 0 14px" id="refl"></div>
       <div class="card" style="padding:8px 18px" id="dims"></div>
-      <div class="quote" style="margin-top:14px" id="refl"></div>
       <p class="note">Scores reflect your own satisfaction, not an objective or clinical assessment.</p>
       <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="signup">Continue my journey <svg class="ic"><use href="#i-arrow"/></svg></button>
     </div>
@@ -798,7 +835,7 @@ body.fsmode .banner{top:12px}
 
     <!-- TRIAL -->
     <section class="scr fl" id="s-trial">
-      <h2 class="t" style="margin-top:36px">Continue your journey, <em>7 days</em> free.</h2>
+      <h2 class="t" style="margin-top:6px">Continue your journey, <em>7 days</em> free.</h2>
       <p class="sub">You've begun something meaningful. Choose a plan to start your free week. Nothing is charged until it ends.</p>
       <div class="plans" id="plans">
         <button class="plan sel"><span class="save">Save about 50%</span><i class="rd"></i><div><b>Annual</b><span>7 days free, then $120 a year ($10 a month)</span></div><div class="pr">$120<small style="font-size:12px;font-weight:500">/yr</small></div></button>
@@ -845,7 +882,8 @@ body.fsmode .banner{top:12px}
         <div class="chat" id="chat"></div>
         <div class="mic" id="micRow"><button class="talk" id="talkBtn"><svg class="ic"><use href="#i-mic"/></svg><span id="talkTxt">Tap to speak</span></button><button class="kb" id="kbBtn" aria-label="Type instead"><svg class="ic"><use href="#i-kb"/></svg></button></div>
         <div class="mic" id="typeRow" style="display:none"><input id="typeIn" placeholder="Type your response" autocomplete="off" style="flex:1;padding:15px 16px;border-radius:18px;border:1px solid var(--bds);background:#fff;font:15px var(--sans);color:var(--ink);outline:0"><button class="kb" id="typeSend" aria-label="Send" style="background:var(--green);color:#fff;border:0"><svg class="ic"><use href="#i-arrow"/></svg></button></div>
-        <p class="note" style="text-align:center;margin-top:8px">Speak naturally or type your response.</p>
+        <div class="mic" id="doneRow" style="display:none"><button class="btn" id="doneBtn">Continue</button></div>
+        <p class="note" id="sessNote" style="text-align:center;margin-top:8px">Speak naturally or type your response.</p>
       </div>
     </section>
 
@@ -959,7 +997,7 @@ body.fsmode .banner{top:12px}
     <!-- READY FOR FIRST SESSION -->
     <section class="scr fl" id="s-ready">
       <button class="back" data-go="signup"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
-      <div class="orb" style="margin:22px auto 40px"></div>
+      <div class="orb" style="margin:18px auto 30px"></div>
       <div class="lab g" style="text-align:center">Your first session</div>
       <h2 class="t" style="text-align:center;margin-top:8px">Getting to <em>know you.</em></h2>
       <p class="sub" style="text-align:center">Thank you for sharing what's on your mind, <span class="nm">Alex</span>. This first conversation isn't about solving anything. It's about helping you feel heard.</p>
@@ -969,7 +1007,7 @@ body.fsmode .banner{top:12px}
         <div><svg><use href="#i-chk"/></svg> It takes about 10 minutes, and you can pause any time</div>
         <div><svg><use href="#i-chk"/></svg> This first session is complimentary</div>
       </div>
-      <p class="note" style="margin-top:14px;text-align:center">I'm your AI life coach. I'm not a therapist or a crisis service.</p>
+      <p class="note" style="margin-top:22px;text-align:center">I'm your AI life coach. I'm not a therapist or a crisis service.</p>
       <div class="ctabar"><button class="btn" data-onboard="1">I'm ready</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="today">Start later</button></div></div>
     </section>
 
@@ -1131,7 +1169,7 @@ body.fsmode .banner{top:12px}
       <h2 class="t" style="text-align:center">Let's make time <em>for you.</em></h2>
       <p class="sub" style="text-align:center">Would you like me to remind you when it's time for our next conversation, or when there's something meaningful for you to reflect on?</p>
       <p class="note" style="text-align:center;margin-top:12px">Reminders are discreet. Your private details never appear on the lock screen.</p>
-      <div class="ctabar"><button class="btn" data-go="jrny" data-toast="Reminders on. You can change this in Settings.">Allow reminders</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="jrny">Not now</button></div></div>
+      <div class="ctabar"><button class="btn" id="allowGo">Allow reminders</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="jrny">Not now</button></div></div>
     </section>
 
     <!-- YOUR JOURNEY -->
@@ -1236,8 +1274,7 @@ body.fsmode .banner{top:12px}
       <button class="card pcard" data-go="mylife"><div><b>My Discoveries</b><span>Reflect on what you've learned about yourself.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
       <button class="card pcard" data-go="mylife"><div><b>My Life Score</b><span>View your personal starting point.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
       <button class="card pcard" data-go="plan"><div><b>My Growth Plan</b><span>Review the direction you established.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
-      <div class="persp" style="margin-top:16px"><div class="lab g">Ready to continue?</div><p>Resume your personalized coaching experience from where you left off. A membership is needed to start new sessions.</p></div>
-      <p class="note" style="margin-top:10px">You can export or delete your personal information at any time in Settings.</p>
+      <div class="persp" style="margin-top:12px"><div class="lab g">Ready to continue?</div><p>Pick up where you left off. A membership is needed to start new sessions.</p></div>
       <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="trial">Resume my journey</button></div>
     </section>
 
@@ -1260,6 +1297,7 @@ body.fsmode .banner{top:12px}
     </div>
     <div class="edge-b"></div>
     <button class="banner" id="banner" aria-live="polite"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS</span><span>now</span></small><b id="bnT"></b><span id="bnX"></span></div></button>
+    <div class="perm" id="perm"><div class="pbox"><div class="ptx"><b>&ldquo;Goals&rdquo; Would Like to Send You Notifications</b><span>Notifications may include alerts and sounds. You can change this in Settings.</span></div><div class="pbt"><button id="permNo">Don&rsquo;t Allow</button><button id="permYes">Allow</button></div></div></div>
     <div class="toast" id="toast"></div>
     <div class="hind"></div>
   </div>
@@ -1298,20 +1336,39 @@ document.addEventListener('click',function(e){
 var DIMS=[['Health & Fitness',7],['Financial Wellbeing',5],['Career & Ambition',6],['Relationships',9],['Personal Growth',7],['Experiences & Adventure',4],['Mindset & Confidence',6],['Purpose & Fulfillment',6]];
 var DLOW=['health and fitness','financial wellbeing','career and ambition','relationships','personal growth','experiences and adventure','mindset and confidence','purpose and fulfillment'];
 var QS=['How satisfied are you with your physical health, energy and overall wellbeing?','How satisfied are you with your current financial situation and the direction you\'re heading?','How satisfied are you with your professional life and the progress you\'re making toward your ambitions?','How satisfied are you with the quality and depth of the important relationships in your life?','How satisfied are you with the ways you\'re learning, growing and developing as a person?','How satisfied are you with the experiences you\'re having and the way you\'re living your life?','How satisfied are you with your confidence, outlook and belief in yourself?','How satisfied are you with the sense of meaning, purpose and fulfillment in your life?'];
-var qi=0,ans=[],lifeScore=61;
+var qi=0,ans=[],lifeScore=61,rv=null;
+var WORDS=['Very dissatisfied','Very dissatisfied','Dissatisfied','Somewhat dissatisfied','Neutral','Fairly satisfied','Satisfied','Very satisfied','Very satisfied','Completely satisfied'];
+function setRate(v,quiet){
+  rv=v;var has=v!=null,tr=$('#rTrack');
+  $('.rv').classList.toggle('unset',!has);tr.classList.toggle('unset',!has);
+  $('#rVal').textContent=has?v:'\u2013';$('#rWord').textContent=has?WORDS[v-1]:'Slide or tap to answer';
+  var f=has?(v-1)/9:.5;
+  $('#rThumb').style.left='calc(18px + (100% - 36px) * '+f+')';
+  $('#rFill').style.width=has?'calc(18px + (100% - 36px) * '+f+')':'0';
+  $$('.rticks i').forEach(function(t,i){t.classList.toggle('on',has&&i<v)});
+  if(has&&!quiet){var vb=$('#rVal');vb.classList.remove('pop');void vb.offsetWidth;vb.classList.add('pop');var wd=$('#rWord');wd.classList.remove('pop');void wd.offsetWidth;wd.classList.add('pop')}
+  tr.setAttribute('aria-valuenow',has?v:'');$('#aNext').disabled=!has;
+  if(has&&!quiet&&navigator.vibrate){try{navigator.vibrate(5)}catch(e){}}
+}
 function resetAssess(){qi=0;ans=[];drawQ()}
 function drawQ(){
   $('#prog').innerHTML=DIMS.map(function(d,i){return'<i class="'+(i<qi?'d':'')+'"></i>'}).join('');
   $('#qdim').textContent=DIMS[qi][0]+' \u00b7 '+(qi+1)+' of 8';
   $('#qtext').textContent=QS[qi].replace(/\s+(\S+)$/,'\u00a0$1');
-  $('#scale').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(function(n){return'<button data-n="'+n+'">'+n+'</button>'}).join('');
+  setRate(ans[qi]||null,true);
+  $('#aNext').firstChild.textContent=qi===7?'See my score ':'Next ';
 }
-$('#scale').addEventListener('click',function(e){
-  var b=e.target.closest('button');if(!b)return;
-  $$('#scale button').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');
-  ans[qi]=+b.dataset.n;
-  setTimeout(function(){qi++;if(qi>=8){go('score')}else{drawQ()}},380);
-});
+(function(){
+  var tr=$('#rTrack'),drag=false;
+  function fromX(x){var r=tr.getBoundingClientRect();var f=(x-r.left-18)/(r.width-36);f=Math.max(0,Math.min(1,f));var v=Math.round(1+f*9);if(v!==rv)setRate(v)}
+  tr.addEventListener('pointerdown',function(e){drag=true;tr.classList.add('drag');try{tr.setPointerCapture(e.pointerId)}catch(x){}fromX(e.clientX);e.preventDefault()});
+  tr.addEventListener('pointermove',function(e){if(drag)fromX(e.clientX)});
+  function end(){drag=false;tr.classList.remove('drag')}
+  tr.addEventListener('pointerup',end);tr.addEventListener('pointercancel',end);
+  tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowUp'){setRate(Math.min(10,(rv||0)+1));e.preventDefault()}else if(e.key==='ArrowLeft'||e.key==='ArrowDown'){setRate(Math.max(1,(rv||2)-1));e.preventDefault()}});
+  $('#aNext').addEventListener('click',function(){if(rv==null)return;ans[qi]=rv;if(qi>=7){go('score')}else{qi++;drawQ()}});
+  $('#aBack').addEventListener('click',function(e){if(qi>0){e.stopPropagation();if(rv!=null)ans[qi]=rv;qi--;drawQ()}});
+})();
 
 /* score: equal-weight average of eight dimensions, times ten */
 var SCR=[];
@@ -1342,10 +1399,11 @@ function sel(group,sel2,cb){$(group).addEventListener('click',function(e){var b=
 var pick={v:'James',p:'Balanced',c:3};
 var CH=['Gentle and encouraging.','Mostly supportive, with a nudge.','Compassionate, and willing to push back.','Candid and action-oriented.','Very direct. No sugar-coating.'];
 var CN=['Gentle','Light','Balanced','Strong','Very direct'];
-function pickSum(){$('#pickSum').textContent=pick.v+' \u00b7 '+pick.p;$('#pickSub').textContent=CN[pick.c-1]+' challenge'}
+var A2C={Supportive:2,Balanced:3,Direct:4,Adaptive:3},ANAME={Supportive:'Gentle and supportive',Balanced:'Balanced and thoughtful',Direct:'Direct and challenging',Adaptive:'Adaptive to you'};
+function pickSum(){$('#pickSum').textContent=pick.v+' \u00b7 '+ANAME[pick.p];$('#pickSub').textContent=(pick.p==='Adaptive'&&!pick.m)?'Adjusts to how you feel':CN[pick.c-1]+' challenge'}
 sel('#voices','.voice',function(b){pick.v=$('b',b).textContent;pickSum()});
-sel('#appr','.voice',function(b){pick.p=b.dataset.a;pickSum()});
-$('#chal').addEventListener('input',function(){pick.c=+this.value;$('#chalhint').textContent=CH[pick.c-1];pickSum()});
+sel('#appr','.voice',function(b){pick.p=b.dataset.a;pick.m=false;pick.c=A2C[pick.p];$('#chal').value=pick.c;$('#chalhint').textContent=CH[pick.c-1];pickSum()});
+$('#chal').addEventListener('input',function(){pick.m=true;pick.c=+this.value;$('#chalhint').textContent=CH[pick.c-1];pickSum()});
 
 /* ritual */
 var DN=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],ri={d:6,t:'7:00 PM',r:'30 minutes before'},ritualSet=false;
@@ -1382,6 +1440,7 @@ function startSession(kind,topic){
   $('#sessLab').textContent=(typeof onboard!=='undefined'&&onboard)?'Getting to Know You':(kind==='discovery'&&topic&&TOP[topic]?'Discovery \u00b7 '+TOP[topic][0]:LAB[kind]);$('#chat').innerHTML='';step=0;busy=false;typing=false;$('#micRow').style.display='flex';$('#typeRow').style.display='none';$('#typeIn').placeholder='Type your response';
   $('#tabbar').classList.remove('show');
   $('#talkBtn').classList.remove('off');$('#talkTxt').textContent='Tap to speak';
+  $('#doneRow').style.display='none';$('#sessNote').style.display='';
   say('c',(typeof onboard!=='undefined'&&onboard)?ONB():(kind==='discovery'&&topic&&TOP[topic]?TOP[topic][1]:OPEN[kind]));
 }
 function ONB(){var a=($('#beganTxt').textContent||'').replace(/[\u201c\u201d]/g,'').trim();return a?NAME+', earlier you mentioned: '+a+' I\'d love to understand that a little better. When you imagine that, what does your life actually look like?':NAME+', I\'m glad you\'re here. What is one thing you\'d change about your life if you could? Take your time.'}
@@ -1392,7 +1451,9 @@ function closeSession(silent){
   if(!silent){ritSum();go('done');return}
   $('#tabbar').classList.add('show');
 }
-function addQR(){var q=document.createElement('div');q.className='qr';q.innerHTML='<button data-r="y">Yes, that would be great</button><button data-r="n">Not necessary</button>';q.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var y=b.dataset.r==='y';q.remove();say('u',b.textContent);setTimeout(function(){say('c',y?'Done. I\'ll check in with you on Friday, so we can talk through how it went.':'Of course. I\'m here whenever you want to talk it through.');if(y)toast('Follow-up set for Friday. You can change this anytime.');$('#talkTxt').textContent='Session complete'},700)});$('#chat').appendChild(q);$('#chat').scrollTop=1e5}
+function showDone(){setTimeout(function(){$('#micRow').style.display='none';$('#typeRow').style.display='none';$('#sessNote').style.display='none';$('#doneBtn').textContent=onboard?'See what we uncovered':'Finish session';$('#doneRow').style.display='flex';$('#chat').scrollTop=1e5},900)}
+$('#doneBtn').addEventListener('click',function(){closeSession(false)});
+function addQR(){var q=document.createElement('div');q.className='qr';q.innerHTML='<button data-r="y">Yes, that would be great</button><button data-r="n">Not necessary</button>';q.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var y=b.dataset.r==='y';q.remove();say('u',b.textContent);setTimeout(function(){say('c',y?'Done. I\'ll check in with you on Friday, so we can talk through how it went.':'Of course. I\'m here whenever you want to talk it through.');if(y)toast('Follow-up set for Friday. You can change this anytime.');$('#talkTxt').textContent='Session complete';showDone()},700)});$('#chat').appendChild(q);$('#chat').scrollTop=1e5}
 function say(who,t){var d=document.createElement('div');d.className='msg '+who;d.textContent=t;$('#chat').appendChild(d);$('#chat').scrollTop=1e5;return d}
 $('#talkBtn').addEventListener('click',function(){
   if(busy)return;
@@ -1403,7 +1464,7 @@ $('#talkBtn').addEventListener('click',function(){
     say('u',s.u);$('#talkTxt').textContent='Tap to speak';
     var ty=document.createElement('div');ty.className='msg c typing';ty.innerHTML='<i></i><i></i><i></i>';$('#chat').appendChild(ty);$('#chat').scrollTop=1e5;
     setTimeout(function(){ty.remove();say('c',s.c);step++;busy=false;if(s.qr)addQR();
-      if(step>=SC.length){$('#sorb').classList.remove('talk');$('#talkBtn').classList.add('off');$('#talkTxt').textContent=s.qr?'Choose a reply':'Session complete'}
+      if(step>=SC.length){$('#sorb').classList.remove('talk');$('#talkBtn').classList.add('off');$('#talkTxt').textContent=s.qr?'Choose a reply':'Session complete';if(!s.qr)showDone()}
     },1500);
   },1300);
 });
@@ -1513,7 +1574,7 @@ $('#kbBtn').addEventListener('click',function(){typing=!typing;$('#micRow').styl
 function typedTurn(){
   var v=$('#typeIn').value.trim();if(!v||busy||step>=SC.length)return;busy=true;var s2=SC[step];$('#typeIn').value='';
   say('u',v);var ty=document.createElement('div');ty.className='msg c typing';ty.innerHTML='<i></i><i></i><i></i>';$('#chat').appendChild(ty);$('#chat').scrollTop=1e5;
-  setTimeout(function(){ty.remove();say('c',s2.c);step++;busy=false;if(s2.qr)addQR();if(step>=SC.length){$('#typeIn').placeholder='Session complete'}},1400);
+  setTimeout(function(){ty.remove();say('c',s2.c);step++;busy=false;if(s2.qr)addQR();if(step>=SC.length){$('#typeIn').placeholder='Session complete';if(!s2.qr)showDone()}},1400);
 }
 $('#typeSend').addEventListener('click',typedTurn);
 $('#typeIn').addEventListener('keydown',function(e){if(e.key==='Enter')typedTurn()});
@@ -1550,6 +1611,11 @@ function setImprint(k){
   var sp=$$('.time span',pl);sp[1].textContent=f?'6:12':'8:42';TOTAL=f?372:522;
   var cn=$('#s-imprints .coachnote');cn.innerHTML=f?'<b>A guided reflection, created for you</b>This is built around the future you described in our conversations. Listen when you have a quiet moment. It is a guided reflection, not a treatment.':'<b>A recommendation from your coach</b>I\'d encourage you to revisit this Imprint throughout the week as you explore the relationship between uncertainty and opportunity.';
 }
+
+
+$('#allowGo').addEventListener('click',function(){$('#perm').classList.add('show')});
+$('#permYes').addEventListener('click',function(){$('#perm').classList.remove('show');toast('Reminders on. You can change this in Settings.');go('jrny')});
+$('#permNo').addEventListener('click',function(){$('#perm').classList.remove('show');toast('Reminders off. You can turn them on in Settings.');go('jrny')});
 
 /* personal insight */
 var insAns=null;
@@ -1603,8 +1669,8 @@ function addDisc(txt){
   c.lastChild.textContent=txt;$('#discList').appendChild(c);
 }
 $('#discYes').addEventListener('click',function(){addDisc($('#discTxt').textContent);$('#discAsk').style.display='none';$('#discThx').style.display='block'});
-$('#discRef').addEventListener('click',function(){$('#discTa').value=$('#discTxt').textContent;$('#discAsk').style.display='none';$('#discEdit').style.display='block'});
-$('#discSave').addEventListener('click',function(){var v=$('#discTa').value.trim();if(!v)return;$('#discTxt').textContent=v;$('#discEdit').style.display='none';addDisc(v);$('#discThx').style.display='block'});
+$('#discRef').addEventListener('click',function(){$('#discTa').value=$('#discTxt').textContent;$('#discTxt').style.display='none';$('#discAsk').style.display='none';$('#discEdit').style.display='block'});
+$('#discSave').addEventListener('click',function(){var v=$('#discTa').value.trim();if(!v)return;$('#discTxt').textContent=v;$('#discTxt').style.display='';$('#discEdit').style.display='none';addDisc(v);$('#discThx').style.display='block'});
 $('#startTrial').addEventListener('click',function(){TD='d1';selDay('d1')});
 $('#notNow').addEventListener('click',function(){TD='d1';selDay('d1')});
 $('#nextGo').addEventListener('click',function(){TD='sun';selDay('sun')});
