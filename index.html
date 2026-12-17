@@ -199,8 +199,8 @@ html.site #site{display:block}
 .sx-note .bb{margin-top:10px;border-radius:999px;background:linear-gradient(180deg,#2c5a48,#193B30);color:#fff;font:600 10.5px var(--sans);text-align:center;padding:10px}
 .sx-chip{z-index:3;position:absolute;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:13px 16px;box-shadow:0 22px 40px -22px rgba(25,59,48,.45);animation:sxf 9s ease-in-out infinite}
 .sx-chip b{display:block;font:600 13px var(--sans);color:var(--f)}.sx-chip span{font-size:11.5px;color:var(--i66)}
-.sx-chip.a{left:-62px;top:96px;display:flex;align-items:center;gap:12px}
-.sx-chip.b{right:-34px;bottom:120px;animation-delay:-4s}
+.sx-chip.a{left:-96px;top:230px;display:flex;align-items:center;gap:12px}
+.sx-chip.b{right:-48px;bottom:150px;animation-delay:-4s}
 .sx-ring{width:48px;height:48px;border-radius:50%;background:conic-gradient(var(--sd) 0 61%,#dfe9e3 0);display:flex;align-items:center;justify-content:center}.sx-ring i{font:500 17px var(--serif);font-style:normal;width:38px;height:38px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--f)}
 @keyframes sxf{50%{transform:translateY(-8px)}}
 /* statement */
@@ -279,6 +279,9 @@ html.site #site{display:block}
 .sx-toast.on{opacity:1;transform:translate(-50%,0)}
 
 .sx-stage{flex-direction:column;align-items:center}
+.sx-ph2{width:520px;height:700px;margin:-6px -40px 0;pointer-events:none}.sx-ph2 iframe{display:block;width:100%;height:100%;border:0;background:transparent}
+html.sc body.fsmode{background:transparent!important}
+html.sc{background:transparent}
 .sx-sl{position:absolute;inset:0;padding:46px 18px 0;opacity:0;transform:translateY(10px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.22,.61,.36,1);pointer-events:none}
 .sx-sl.on{opacity:1;transform:none}
 .sx-sl .d{margin-top:34px}
@@ -303,6 +306,8 @@ html.site #site{display:block}
 @media(max-width:1000px){.sx-hero .sx-w{grid-template-columns:1fr;padding-top:48px}.sx-hero h1{font-size:54px}.sx-steps,.sx-cg{grid-template-columns:1fr 1fr}.sx-days{grid-template-columns:1fr 1fr}.sx-fg{grid-template-columns:1fr 1fr}.sx-pb{grid-template-columns:1fr;padding:40px 28px}.sx-links{display:none}.sx-h2{font-size:38px}.sx-st2 h2{font-size:40px}.sx-fin h2{font-size:46px}}
 @media(max-width:640px){.sx-w{padding:0 22px}.sx-steps,.sx-cg,.sx-days,.sx-fg,.sx-pg{grid-template-columns:1fr}.sx-hero h1{font-size:44px}.sx-chip{display:none}}
 
+html.off *,html.off *:before,html.off *:after{animation-play-state:paused!important}
+html.lite *,html.lite *:before,html.lite *:after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 /* ===== side-by-side view ===== */
 #dual{display:none}
 html.dual body{overflow:auto;background:radial-gradient(70% 50% at 50% 0%,#f1f7f3,var(--paper))}
@@ -614,7 +619,7 @@ body.fsmode{background:radial-gradient(60% 60% at 50% 40%,#f1f7f3,var(--paper))}
 .ainote{font-size:12px!important;color:rgba(38,51,44,.55)!important;margin-top:12px!important}
 .fi{opacity:0}
 .scr.on .fi{animation:fi 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
-@keyframes fi{from{opacity:0;transform:translateY(12px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.fi{opacity:1;animation:none!important}}
 .bq{margin-top:20px}
 .bq textarea{width:100%;min-height:118px;padding:16px 18px;border-radius:22px;border:1px solid rgba(246,245,239,.32);background:rgba(255,255,255,.06);color:var(--ivory);font:16px/1.5 var(--sans);resize:none;outline:0;transition:border-color .25s,background .25s}
@@ -836,7 +841,7 @@ body.fsmode .banner{top:12px}
 .pbox .pbt{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(60,60,67,.29)}
 .pbox .pbt button{padding:13px 4px;font:17px var(--sans);color:#007AFF}.pbox .pbt button+button{border-left:1px solid rgba(60,60,67,.29);font-weight:600}
 /* slider polish */
-.rv b.pop{animation:rsoft .7s cubic-bezier(.22,.61,.36,1)}.rv span.pop{animation:rsoft .9s ease}@keyframes rsoft{from{opacity:.35;transform:translateY(4px);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+.rv b.pop{animation:rsoft .7s cubic-bezier(.22,.61,.36,1)}.rv span.pop{animation:rsoft .9s ease}@keyframes rsoft{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
 @keyframes rpop{0%{transform:scale(.8)}100%{transform:scale(1)}}
 .rticks{left:18px;right:18px}
 .rticks i.on{background:rgba(255,255,255,.9)}
@@ -844,7 +849,7 @@ body.fsmode .banner{top:12px}
 .rtrack.unset .rthumb{box-shadow:0 6px 16px -4px rgba(25,59,48,.35),0 0 0 6px rgba(25,59,48,.08)}
 .rtrack.drag .rthumb{box-shadow:0 8px 20px -4px rgba(25,59,48,.55),0 0 0 11px rgba(134,181,154,.35)}
 </style>
-<script>(function(){var h=document.documentElement,q=location.search;if(/[?&]frame=site/.test(q))h.className="site";else if(self===top&&!/[?&](frame|solo)=/.test(q))h.className="dual"})()</script>
+<script>(function(){var h=document.documentElement,q=location.search;if(/[?&]frame=site/.test(q))h.className="site";else if(/[?&]frame=showcase/.test(q))h.className="sc";else if(self===top&&!/[?&](frame|solo)=/.test(q))h.className="dual";if(self!==top)h.classList.add("lite");addEventListener("message",function(e){if(e.data&&typeof e.data.vis==="boolean"){h.classList.toggle("off",!e.data.vis);try{dispatchEvent(new CustomEvent("sxvis",{detail:e.data.vis}))}catch(er){}}})})()</script>
 </head>
 <body class="fsmode">
 <div id="dual">
@@ -877,37 +882,8 @@ body.fsmode .banner{top:12px}
  </div>
  <div class="sx-stage sx-r">
   <div class="sx-chip a"><div class="sx-ring"><i>61</i></div><div><b>Your Life Score</b><span>Your starting point</span></div></div>
-  <div class="sx-ph" id="sxPh" data-s="0"><div class="sx-st">9:41</div>
-   <div class="sx-sl on">
-    <div class="sx-av">A</div><div class="d">Thursday, December 17</div><div class="g">Good morning, <em>Alex.</em></div>
-    <div class="sx-card"><div class="l">Your first week &middot; Day 1 of 7</div><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h4>Building a deeper understanding of you.</h4><p>We&rsquo;re beginning to explore the life you want to create.</p></div>
-    <div class="sx-note"><b>A note from James</b><small>Your AI life coach</small><p>Something you shared in our first conversation has stayed with me. I&rsquo;d like you to spend a little time thinking about what freedom really means to you.</p><div class="bb">Explore today&rsquo;s reflection</div></div>
-   </div>
-   <div class="sx-sl">
-    <div class="d" style="margin-top:30px">Getting to know you</div>
-    <div class="sx-or"></div>
-    <div class="sx-b c">What would you do with more time?</div>
-    <div class="sx-b u">I&rsquo;d have more time with my family, travel a little, and not feel consumed by work.</div>
-    <div class="sx-b c">It sounds like this may be about more than simply having more time. What do you feel you&rsquo;re missing out on most right now?</div>
-    <div class="sx-mic"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg>Tap to speak</div>
-   </div>
-   <div class="sx-sl">
-    <div class="d" style="margin-top:34px">Imprints</div><div class="g" style="font-size:23px">Created <em>exclusively</em> for you.</div>
-    <div class="sx-card"><div class="l">Your active Imprint</div><h4 style="margin-top:8px">Becoming Unafraid</h4><p>Created following your Sunday session &middot; Confidence &amp; courage</p>
-     <div class="sx-pl2"><i class="pp"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></i><div class="bar"><b></b></div></div><div class="tm"><span>0:00</span><span>8:42</span></div></div>
-    <div class="sx-chs"><span class="on">Ambient piano</span><span>Ocean</span><span>Nature</span><span>Voice only</span></div>
-    <div class="sx-note" style="margin-top:12px"><small style="margin:0 0 4px">A recommendation from your coach</small><p>Revisit this Imprint throughout the week as you explore the relationship between uncertainty and opportunity.</p></div>
-   </div>
-   <div class="sx-sl">
-    <div class="d" style="margin-top:34px">My Life</div><div class="g" style="font-size:23px">The person you&rsquo;re <em>becoming.</em></div>
-    <div class="sx-card" style="display:flex;align-items:center;gap:14px"><div class="sx-ring" style="width:60px;height:60px"><i style="width:48px;height:48px;font-size:21px">61</i></div><div><div class="l">Life Score</div><p style="margin-top:3px">Your starting point. Next check-in in 30 days.</p></div></div>
-    <div class="sx-note" style="margin-top:12px"><small style="margin:0 0 7px;font-weight:600;letter-spacing:.1em;text-transform:uppercase">My focus</small>
-     <div class="sx-fo"><i>1</i><span>Create greater professional independence</span></div><div class="sx-fo"><i>2</i><span>Prioritize my physical wellbeing</span></div><div class="sx-fo"><i>3</i><span>Be more present with my family</span></div></div>
-    <div class="sx-note" style="margin-top:11px;display:flex;align-items:center;gap:10px"><div style="width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 36% 30%,#f3faf5,#9fcdb4 48%,#4f8f74);flex:none"></div><div><b style="font-size:11px">Your bird: Learning to fly</b><p style="font-size:9px">It grows as your Life Score and consistency do.</p></div></div>
-   </div>
-   <div class="sx-tab"><span class="on"><svg viewBox="0 0 24 24"><use href="#i-sun"/></svg>Today</span><span><svg viewBox="0 0 24 24"><use href="#i-chat"/></svg>Coach</span><span><svg viewBox="0 0 24 24"><use href="#i-head"/></svg>Imprints</span><span><svg viewBox="0 0 24 24"><use href="#i-user"/></svg>My Life</span></div>
-  </div>
-  <div class="sx-sd" id="sxSd"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="sx-ph2"><iframe id="sxShow" title="The Goals.com app" tabindex="-1"></iframe></div>
+  <div class="sx-sd" id="sxSd"><i class="on"></i><i></i><i></i><i></i><i></i></div>
   <div class="sx-chip b"><b>A new Imprint is ready</b><span>Made only for you &middot; 8 min</span></div>
  </div>
 </div></section>
@@ -1018,7 +994,8 @@ body.fsmode .banner{top:12px}
 function u(m){return location.pathname.split('/').pop()+'?frame='+m+ex}
 var a=document.getElementById('fA'),b=document.getElementById('fB'),c=document.getElementById('fC');
 function load(f,m){f.src=u(m)}
-load(a,'flow');load(b,'today');load(c,'site');
+function lazy(f,m,dl){if(!('IntersectionObserver' in window)){load(f,m);return}var o=new IntersectionObserver(function(es){es.forEach(function(en){if(!f.getAttribute('src')&&en.isIntersecting&&!f._w){f._w=1;setTimeout(function(){load(f,m)},dl||0)}try{f.contentWindow.postMessage({vis:en.isIntersecting},'*')}catch(er){}})},{rootMargin:'120px'});o.observe(f)}
+lazy(b,'today',0);lazy(c,'site',700);lazy(a,'flow',1400);
 document.getElementById('opC').href=u('site');document.getElementById('rsC').onclick=function(){load(c,'site')};document.getElementById('opA').href=u('flow');document.getElementById('opB').href=u('today');
 document.getElementById('rsA').onclick=function(){load(a,'flow')};
 document.getElementById('rsB').onclick=function(){load(b,'today')};
@@ -1712,10 +1689,10 @@ if('IntersectionObserver' in window){io=new IntersectionObserver(function(es){es
 setTimeout(function(){[].forEach.call(document.querySelectorAll('.sx-r'),function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in')})},60);
 setTimeout(function(){[].forEach.call(document.querySelectorAll('.sx-r'),function(el){el.classList.add('in')})},6000);
 
-(function(){var ph=document.getElementById('sxPh');if(!ph)return;var sl=ph.querySelectorAll('.sx-sl'),dt=document.querySelectorAll('#sxSd i'),tb=ph.querySelectorAll('.sx-tab span'),i=0,tm;var TAB=[0,-1,2,3];
-function show(n){i=n;[].forEach.call(sl,function(x,k){x.classList.toggle('on',k===n)});[].forEach.call(dt,function(x,k){x.classList.toggle('on',k===n)});ph.dataset.s=n;[].forEach.call(tb,function(x,k){x.classList.toggle('on',k===TAB[n])})}
-function run(){clearInterval(tm);tm=setInterval(function(){show((i+1)%sl.length)},5200)}
-[].forEach.call(dt,function(x,k){x.addEventListener('click',function(){show(k);run()})});run()})();
+(function(){var fr=document.getElementById('sxShow');if(!fr)return;setTimeout(function(){fr.src=(location.pathname.split('/').pop()||'./')+'?frame=showcase'},1200);var dt=document.querySelectorAll('#sxSd i');
+function mark(n){[].forEach.call(dt,function(x,k){x.classList.toggle('on',k===n)})}
+addEventListener('message',function(e){if(e.data&&typeof e.data.scShow==='number')mark(e.data.scShow)});addEventListener('sxvis',function(e){try{fr.contentWindow.postMessage({vis:e.detail},'*')}catch(er){}});if('IntersectionObserver' in window){new IntersectionObserver(function(es){try{fr.contentWindow.postMessage({vis:es[0].isIntersecting},'*')}catch(er){}}).observe(fr)}
+[].forEach.call(dt,function(x,k){x.addEventListener('click',function(){try{fr.contentWindow.postMessage({scGo:k},'*')}catch(er){}mark(k)})})})();
 var au=null,cur=null;
 document.addEventListener('click',function(e){
  var p=e.target.closest('.sx-play');
@@ -2161,7 +2138,11 @@ function noOrphan(root){
 }
 noOrphan();
 var h=location.hash.replace('#','');
-if(/[?&]frame=today/.test(location.search)){setName('Alex');TD='d1';selDay('d1');go('today')}
+if(/[?&]frame=(today|showcase)/.test(location.search)){setName('Alex');TD='d1';selDay('d1');go('today');
+  if(/[?&]frame=showcase/.test(location.search)){var SCQ=['today','coach','post','imprints','mylife'],sci=0,sct;
+    function scShow(n){sci=n;go(SCQ[n]);try{parent.postMessage({scShow:n},'*')}catch(er){}}
+    function scRun(){clearInterval(sct);sct=setInterval(function(){scShow((sci+1)%SCQ.length)},5200)}
+    addEventListener('message',function(e){if(e.data&&typeof e.data.scGo==='number'){scShow(e.data.scGo);scRun()}});addEventListener('sxvis',function(e){if(e.detail)scRun();else clearInterval(sct)});scRun()}}
 else if(h&&$('#s-'+h)){go(h)}
 else{go('splash');var spT=setTimeout(function(){if($('#s-splash').classList.contains('on'))go('welcome')},3300);
   $('#s-splash').addEventListener('click',function(){clearTimeout(spT);go('welcome')})}
