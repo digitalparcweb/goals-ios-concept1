@@ -578,6 +578,27 @@ button.row2:active{background:rgba(227,243,236,.7)}
 .mem .acts button{padding:7px 13px;border-radius:999px;border:1px solid var(--bds);background:rgba(255,255,255,.8);font-size:12.5px;font-weight:600;transition:.25s}
 .mem .acts button.ok{background:var(--mint1);border-color:var(--green);color:var(--greent)}
 .safe{font-size:12px;color:var(--ink55);line-height:1.55;text-align:center;margin-top:22px}
+
+/* ===== upgrade via web ===== */
+.webnote{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding:13px 14px;border-radius:16px;background:rgba(134,181,154,.16);font-size:12.5px;line-height:1.5;color:var(--forest)}.webnote svg{margin-top:2px;stroke:var(--sd,#4f8f74);fill:none;stroke-width:2}
+.freechip{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 12px;padding:9px 14px;border-radius:999px;background:rgba(134,181,154,.18);font-size:12.5px;font-weight:600;color:var(--forest);width:100%}.freechip span{font-weight:500;color:var(--ink66)}.freechip b{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.nudge{margin-top:12px;padding:16px;border-radius:22px;background:linear-gradient(160deg,#1f4a3b,#163429);color:#F6F5EF}.nudge .lab{color:#E5D8AB}.nudge b{display:block;font:500 21px/1.2 var(--serif);margin:8px 0 6px}.nudge p{font-size:13px;opacity:.8;line-height:1.5}.nudge button{margin-top:12px;padding:12px 18px;border-radius:999px;background:#F6F5EF;color:var(--forest);font:600 14px var(--sans)}
+.wbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:50px 14px 10px;background:#f7f7f8;border-bottom:1px solid rgba(60,60,67,.18)}
+.wdone{font:600 16px var(--sans);color:#007AFF;padding:6px 4px}.wsp{width:44px}
+.wurl{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 12px;border-radius:12px;background:rgba(118,118,128,.12);font:500 14px var(--sans);color:#111}.wurl svg{stroke:#444;fill:none;stroke-width:2;width:13px!important;height:13px!important}
+.wpg{padding:20px 22px 40px;background:#fff;height:calc(100% - 94px);overflow-y:auto;scrollbar-width:none;color:#1a1a1a;font-family:var(--sans)}.wpg::-webkit-scrollbar{display:none}
+.wlogo{width:58px;height:36px;color:#193B30;display:block;margin:0 auto 10px}
+.wh{font:600 22px/1.2 var(--sans);text-align:center;margin:0}.wp{font-size:13.5px;color:#666;text-align:center;margin:6px 0 16px}
+.wseg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.wseg button{text-align:left;padding:12px 14px;border:1.5px solid #dcdcdc;border-radius:12px;background:#fff;transition:.2s}.wseg button b{display:block;font:600 14px var(--sans)}.wseg button span{font-size:12.5px;color:#666}.wseg button.sel{border-color:#193B30;background:#f1f6f3}
+.wl{display:block;font:600 12.5px var(--sans);color:#444;margin:16px 0 6px}
+.wf input,.wf select{width:100%;padding:12px 13px;border:1px solid #d6d6d6;font:15px var(--sans);background:#fff;color:#111;outline:0;border-radius:0}.wf input:first-child{border-radius:10px 10px 0 0}.wf>input:only-child,.wf>select{border-radius:10px}
+.wrow{display:grid;grid-template-columns:1fr 1fr}.wrow input:first-child{border-radius:0 0 0 10px;border-top:0}.wrow input:last-child{border-radius:0 0 10px 0;border-top:0;border-left:0}
+.wf input:focus,.wf select:focus{border-color:#193B30;box-shadow:0 0 0 3px rgba(134,181,154,.35);position:relative;z-index:1}
+.wsum{margin-top:18px;padding:14px;border-radius:12px;background:#f6f6f6;font-size:13.5px;display:grid;gap:8px}.wsum>div{display:flex;justify-content:space-between;color:#555}.wsum b{color:#111}.wsum .tot{border-top:1px solid #ddd;padding-top:9px;font-weight:600;color:#111}
+.wpay{display:block;width:100%;margin-top:16px;padding:15px;border-radius:12px;background:#193B30;color:#fff;font:600 16px var(--sans)}.wpay[disabled]{opacity:.55}.wpay.ready{animation:wpulse 1.6s ease-in-out infinite}@keyframes wpulse{50%{box-shadow:0 0 0 6px rgba(134,181,154,.4)}}.wf input.filled{background:#f4f9f6}
+.wfine{font-size:11.5px;color:#777;text-align:center;line-height:1.5;margin-top:12px}
+.wdonep{text-align:center;padding-top:60px}.wtick,.upok{width:68px;height:68px;border-radius:50%;background:linear-gradient(145deg,#86B59A,#2f6a52);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;box-shadow:0 16px 28px -12px rgba(25,59,48,.6)}.wtick svg,.upok svg{width:32px;height:32px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.upok{margin-top:30px}
 .fsbtn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;background:linear-gradient(180deg,#2c5a48,#193B30);color:#fff;font-weight:600;font-size:14px;box-shadow:0 12px 24px -14px rgba(25,59,48,.85),inset 0 1px 0 rgba(255,255,255,.5);margin:0 0 22px;transition:transform .3s var(--spring)}
 .fsbtn:active{transform:scale(.97)}
 .fsbtn svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -1063,7 +1084,9 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
       <button data-go="post">Session summary</button>
       <button data-go="allow">Reminders</button>
       <button data-go="jrny">Your journey</button>
-      <button data-go="trial">Free trial</button>
+      <button data-go="upgrade">Upgrade</button>
+      <button data-go="web">Web sign-up</button>
+      <button data-go="upgraded">Upgraded</button>
     </div>
     <h4>Account</h4>
     <div class="list">
@@ -1203,24 +1226,63 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
       <p class="note" style="text-align:center;margin-top:10px">You can always reschedule or change your preferences.</p></div>
     </section>
 
-    <!-- TRIAL -->
-    <section class="scr fl" id="s-trial">
-      <h2 class="t" style="margin-top:6px">Continue your journey, <em>7 days</em> free.</h2>
-      <p class="sub">You've begun something meaningful. Choose a plan to start your free week. Nothing is charged until it ends.</p>
+    <!-- UPGRADE -->
+    <section class="scr fl" id="s-upgrade">
+      <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
+      <h2 class="t" style="margin-top:14px" id="upH">Continue your <em>journey.</em></h2>
+      <p class="sub" id="upSub">Choose a plan to keep going.</p>
       <div class="plans" id="plans">
-        <button class="plan sel"><span class="save">Save 38%</span><i class="rd"></i><div><b>Annual</b><span>7 days free, then $149 a year (about $12.42 a month)</span></div><div class="pr">$149<small style="font-size:12px;font-weight:500">/yr</small></div></button>
-        <button class="plan"><i class="rd"></i><div><b>Monthly</b><span>7 days free, then $19.99 a month</span></div><div class="pr">$19.99<small style="font-size:12px;font-weight:500">/mo</small></div></button>
+        <button class="plan sel"><span class="save">Save 38%</span><i class="rd"></i><div><b>Annual</b><span>$149 a year (about $12.42 a month)</span></div><div class="pr">$149<small style="font-size:12px;font-weight:500">/yr</small></div></button>
+        <button class="plan"><i class="rd"></i><div><b>Monthly</b><span>$19.99 a month, cancel any time</span></div><div class="pr">$19.99<small style="font-size:12px;font-weight:500">/mo</small></div></button>
       </div>
       <div class="incl">
-        <div><svg><use href="#i-chk"/></svg>A guided 7-day Foundation Week built around you</div>
-        <div><svg><use href="#i-chk"/></svg>Weekly sessions, Discovery sessions and Talk now</div>
-        <div><svg><use href="#i-chk"/></svg>Personal Imprints made from your own conversations</div>
-        <div><svg><use href="#i-chk"/></svg>You control what your coach remembers</div>
+        <div><svg><use href="#i-chk"/></svg> Weekly sessions, Discovery sessions and Talk now</div>
+        <div><svg><use href="#i-chk"/></svg> Your guided Foundation Week, start to finish</div>
+        <div><svg><use href="#i-chk"/></svg> Personal Imprints made from your own conversations</div>
+        <div><svg><use href="#i-chk"/></svg> You control what your coach remembers</div>
       </div>
-      <p class="note" style="text-align:center">Free until December 24, then your plan renews unless you cancel in Settings. We'll remind you two days before. Pricing is a test hypothesis.</p>
-      <div class="ctabar"><button class="btn" id="startTrial" style="margin-top:20px" data-go="today">Start my free trial</button>
-      <div style="text-align:center"><button class="lnk" id="notNow" style="margin-top:12px;font-weight:500" data-go="today">Not now</button></div>
-    </div>
+      <div class="webnote"><svg viewBox="0 0 24 24" class="ic" style="width:15px;height:15px;flex:none"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>You will finish signing up securely on goals.com, then come straight back here. Your progress is saved.</span></div>
+      <div class="ctabar"><button class="btn" id="upGo" style="margin-top:16px">Continue on goals.com <svg viewBox="0 0 24 24" class="ic" style="width:17px;height:17px"><path d="M7 17L17 7M9 7h8v8"/></svg></button>
+      <div style="text-align:center"><button class="lnk" id="upLater" style="margin-top:12px;font-weight:500">Not now</button></div></div>
+    </section>
+
+    <!-- <svg viewBox="0 0 24 24" class="ic" style="width:17px;height:17px"><path d="M7 17L17 7M9 7h8v8"/></svg>ERNAL SIGN-UP (simulated browser) -->
+    <section class="scr" id="s-web" style="padding:0">
+      <div class="wbar"><button class="wdone" id="wDone">Done</button><div class="wurl"><svg viewBox="0 0 24 24" class="ic" style="width:15px;height:15px;flex:none"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>goals.com</span></div><span class="wsp"></span></div>
+      <div class="wpg" id="wForm">
+        <svg class="wlogo" viewBox="0 0 115.245 72.029"><use href="#gl"/></svg>
+        <h3 class="wh">Upgrade your plan</h3>
+        <p class="wp">Signed in as <b>alex@email.com</b></p>
+        <div class="wseg" id="wPlan"><button class="sel" data-p="annual"><b>Annual</b><span>$149 / year</span></button><button data-p="monthly"><b>Monthly</b><span>$19.99 / month</span></button></div>
+        <label class="wl">Card information</label>
+        <div class="wf"><input placeholder="1234 1234 1234 1234" inputmode="numeric" autocomplete="off"><div class="wrow"><input placeholder="MM / YY" autocomplete="off"><input placeholder="CVC" autocomplete="off"></div></div>
+        <label class="wl">Name on card</label><div class="wf"><input placeholder="Full name" autocomplete="off"></div>
+        <label class="wl">Country or region</label><div class="wf"><select><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>India</option><option>Germany</option><option>Singapore</option><option>Other</option></select></div>
+        <div class="wsum"><div><span id="wSumName">Annual plan</span><b id="wSumAmt">$149.00</b></div><div><span>Billed</span><span id="wSumBill">every year</span></div><div class="tot"><span>Total due today</span><b id="wTot">$149.00</b></div></div>
+        <button class="wpay" id="wPay">Subscribe</button>
+        <p class="wfine">Prototype page. Details are filled in automatically and no payment is taken.</p>
+      </div>
+      <div class="wpg wdonep" id="wPaid" style="display:none">
+        <div class="wtick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3 class="wh">Payment received</h3>
+        <p class="wp" id="wPaidTxt">Your plan is now active.</p>
+        <button class="wpay" id="wBack">Open the Goals.com app</button>
+        <p class="wfine">Returning you to the Goals.com app...</p>
+      </div>
+    </section>
+
+    <!-- UPGRADED -->
+    <section class="scr fl" id="s-upgraded">
+      <div class="upok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="lab g" style="margin-top:22px;text-align:center">Plan upgraded</div>
+      <h2 class="t" style="text-align:center;margin-top:8px">You're all in, <em><span class="nm">Alex</span>.</em></h2>
+      <p class="sub" style="text-align:center" id="upOkSub">Your plan is active and everything is unlocked.</p>
+      <div class="card" style="margin-top:20px"><div class="lab g">Your plan</div><div class="serif" style="font-size:24px;margin-top:6px" id="upOkPlan">Annual</div><p class="note" style="margin-top:6px" id="upOkBill">Billed yearly through goals.com. Manage or cancel any time from your account on the web.</p></div>
+      <div class="incl" style="margin-top:14px">
+        <div><svg><use href="#i-chk"/></svg> Sessions and Talk now are unlocked</div>
+        <div><svg><use href="#i-chk"/></svg> Your progress and discoveries are exactly as you left them</div>
+      </div>
+      <div class="ctabar"><button class="btn" id="upOkGo" style="margin-top:16px">Continue to Today</button></div>
     </section>
 
     <!-- TODAY -->
@@ -1229,8 +1291,9 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
         <path d="M23.7469 5.1311C23.9948 3.4409 23.9888 2.05568 23.327 2.03134C21.2165 1.95701 17.8982 9.7314 19.9741 9.54901C22.2617 9.3474 23.7469 5.13152 23.7469 5.13152L23.7369 7.60039C23.7369 7.60039 21.9568 11.2836 18.7937 11.2268C14.3663 11.1474 16.9977 0.843034 22.6624 0.462879C25.2107 0.292023 25.186 2.45677 24.7264 4.2734C24.4589 5.33185 23.6844 5.55909 23.7469 5.1311Z" fill="#193B30"/>
         <path d="M38.3001 13.952C33.9325 13.3967 28.7556 13.3796 24.1151 13.503C26.1517 7.30951 26.8834 1.50039 28.6507 1.03054C28.2239 0.351385 26.7953 -0.064222 25.604 0.676012C24.0626 1.63195 23.4588 7.54272 21.4998 13.609C10.4683 14.207 0.156585 17.0295 0.00185471 23.4644C-0.146942 29.7143 8.69047 30.2709 14.5474 27.1314C18.4389 25.0457 21.0534 21.3701 22.6691 17.3341C22.938 16.663 23.3227 15.6981 23.3227 15.6981L22.1424 15.3816C22.6048 15.3474 23.4706 15.3427 23.4711 15.3389C24.4597 15.3104 25.4654 15.2962 26.4881 15.2962H26.4908C30.5567 15.3017 36.7149 15.7442 40.0012 16.2718C40.0012 16.2748 40.5526 14.2377 38.3001 13.952ZM10.4911 26.7316C4.37036 28.1698 1.34331 25.9119 1.66783 23.1748C2.25206 18.2456 10.7855 16.0531 20.8608 15.4534C18.9369 20.6316 15.924 25.4561 10.4911 26.7316Z" fill="#193B30"/>
       </svg><div class="sp"></div><button class="av" data-go="settings" aria-label="Settings">A</button></div>
-      <div id="daysw"><div class="seg" id="dsA"><button class="sel" data-day="d1">D1</button><button data-day="d2">D2</button><button data-day="d3">D3</button><button data-day="d4">D4</button><button data-day="d5">D5</button><button data-day="d6">D6</button><button data-day="d7">D7</button></div><div class="seg nosel" id="dsB"><button data-day="sun">Sun</button><button data-day="mon">Mon</button><button data-day="thu">Thu</button><button data-day="fri">Fri</button><button data-day="sat">Sat</button><button data-day="mo">30d</button><button data-day="pp">Paused</button></div></div>
+      <div id="daysw"><div class="seg" id="dsA"><button class="sel" data-day="d1">D1</button><button data-day="d2">D2</button><button data-day="d3">D3</button><button data-day="d4">D4</button><button data-day="d5">D5</button><button data-day="d6">D6</button><button data-day="d7">D7</button></div><div class="seg" id="dsC" style="margin-bottom:8px"><button class="sel" data-plan="free">Free plan</button><button data-plan="pro">Upgraded</button></div><div class="seg nosel" id="dsB"><button data-day="sun">Sun</button><button data-day="mon">Mon</button><button data-day="thu">Thu</button><button data-day="fri">Fri</button><button data-day="sat">Sat</button><button data-day="mo">30d</button><button data-day="pp">Paused</button></div></div>
       <div class="greet"><div class="lab" id="tdLab">Sunday evening</div><h2 class="t" style="margin-top:8px" id="tdHi">Good evening, <em><span class="nm">Alex</span>.</em></h2></div>
+      <div id="tdChip"></div>
       <div id="todayBody"></div>
     </section>
 
@@ -1438,7 +1501,7 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
       <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
       <h2 class="t" style="font-size:32px">Settings</h2>
       <div class="grp" style="margin-top:18px"><div class="row2" style="padding:16px"><div class="av lg">A</div><div><b style="font-size:17px">Alex Morgan</b><small>alex@email.com</small></div></div>
-        <button class="row2" data-go="subscription"><span>Goals.com membership<small>7-day free trial &middot; 5 days left</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
+        <button class="row2" data-go="subscription"><span>Goals.com membership<small id="memSub">Free access &middot; 3 days left</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
       <div class="hd">Your coach</div>
       <div class="grp"><button class="row2" data-demo="Illustrative: choose a different coach voice here."><span>Voice</span><span class="v">James</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: change your coaching style here."><span>Personality</span><span class="v">Balanced</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: change how much your coach pushes back."><span>Challenge level</span><span class="v">Balanced</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-go="ritual"><span>Weekly session</span><span class="v">Sundays, evening</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
       <div class="hd">Notifications</div>
@@ -1468,12 +1531,11 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
     <section class="scr" id="s-subscription">
       <button class="back" data-go="settings"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
       <h2 class="t">Your <em>membership.</em></h2>
-      <div class="hero" style="margin-top:18px"><div class="lab g">Free trial</div><h3 style="font-size:26px">7 days free</h3><p>Your trial ends on December 24. After that, Annual is $149 a year unless you cancel first.</p></div>
-      <div class="hd">Plan</div>
-      <div class="seg three" style="grid-template-columns:repeat(2,1fr)" id="planSeg"><button class="sel">Annual</button><button>Monthly</button></div>
-      <div class="grp" style="margin-top:14px"><button class="row2" data-demo="Illustrative: opens your Apple subscriptions."><span>Manage in iPhone Settings</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: purchases would be restored here."><span>Restore purchases</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Terms."><span>Terms of Service</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Privacy Policy."><span>Privacy Policy</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
-      <div class="grp" style="margin-top:14px"><button class="row2" data-go="paused"><span>Pause my membership<small>Keep your journey, read-only</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
-      <p class="safe">Pricing shown is a test hypothesis. You can cancel any time before the trial ends.</p>
+      <div class="hero" style="margin-top:18px" id="subHero"></div>
+      <button class="btn" id="subUp" style="margin-top:14px;width:100%">Upgrade on goals.com</button>
+      <div class="grp" style="margin-top:14px"><button class="row2" data-demo="Illustrative: opens goals.com/account in your browser."><span>Manage on goals.com<small>Change plan, update card or cancel</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" id="subRefresh"><span>Refresh my plan<small>Already upgraded on the web? Check again</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Terms."><span>Terms of Service</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button><button class="row2" data-demo="Illustrative: opens the Privacy Policy."><span>Privacy Policy</span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
+      <div class="grp" style="margin-top:14px" id="subPause"><button class="row2" data-go="paused"><span>Pause my membership<small>Keep your journey, read-only</small></span><svg class="chev" viewBox="0 0 24 24"><use href="#i-chev"/></svg></button></div>
+      <p class="safe">Plans are managed on goals.com. You can cancel any time from your account there.</p>
     </section>
 
     <!-- LOCK -->
@@ -1556,10 +1618,10 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
     <section class="scr fl" id="s-jrny">
       <div class="lab g" style="margin-top:8px">Your personal coaching journey</div>
       <h2 class="t" style="margin-top:8px">Let's explore what's possible for you, <em><span class="nm">Alex</span>.</em></h2>
-      <p class="sub">Over the next seven days, we'll begin building a clearer understanding of the life you want and how to move toward it.</p>
+      <p class="sub">Over the next seven days, we'll begin building a clearer understanding of the life you want and how to move toward it. Your first three days are free.</p>
       <div class="nl"><div><i>01</i><p>Understand what freedom means to you.</p></div><div><i>02</i><p>Explore what may be keeping you from experiencing it.</p></div><div><i>03</i><p>Create a clearer vision for your future.</p></div><div><i>04</i><p>Identify changes you can begin making today.</p></div></div>
       <p class="note" style="margin-top:18px;font-style:italic">You don't have to figure it all out today. We'll work through it together.</p>
-      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="trial">Begin my 7-day free trial <svg class="ic"><use href="#i-arrow"/></svg></button><p class="note" style="text-align:center;margin-top:10px">Choose your membership plan on the next screen.</p></div>
+      <div class="ctabar"><button class="btn" id="startTrial" style="margin-top:16px" data-go="today">Start my 3 free days <svg class="ic"><use href="#i-arrow"/></svg></button><p class="note" style="text-align:center;margin-top:10px">No card needed. Upgrade any time to keep going.</p></div>
     </section>
 
     <!-- REFLECTION -->
@@ -1640,8 +1702,8 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
         <div><svg><use href="#i-chk"/></svg>Coaching whenever you need it</div>
         <div><svg><use href="#i-chk"/></svg>A record of your progress and discoveries</div>
       </div>
-      <p class="note" style="margin-top:14px">Your membership continues automatically on December 24 at $149 a year unless you cancel in Settings.</p>
-      <div class="ctabar"><button class="btn" style="margin-top:16px" id="nextGo" data-go="today">Continue my journey</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="subscription">View membership details</button></div></div>
+      <p class="note" style="margin-top:14px">Your plan is managed on goals.com. You can change or cancel it any time from your account there.</p>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" id="nextGo">Continue my journey</button><div style="text-align:center"><button class="lnk" style="margin-top:12px;font-weight:500" data-go="subscription">View membership details</button></div></div>
     </section>
 
     <!-- PAUSED JOURNEY -->
@@ -1655,7 +1717,7 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
       <button class="card pcard" data-go="mylife"><div><b>My Life Score</b><span>View your personal starting point.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
       <button class="card pcard" data-go="plan"><div><b>My Growth Plan</b><span>Review the direction you established.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>
       <div class="persp" style="margin-top:12px"><div class="lab g">Ready to continue?</div><p>Pick up where you left off. A membership is needed to start new sessions.</p></div>
-      <div class="ctabar"><button class="btn" style="margin-top:16px" data-go="trial">Resume my journey</button></div>
+      <div class="ctabar"><button class="btn" style="margin-top:16px" id="resumeBtn">Resume my journey</button></div>
     </section>
 
     <section class="scr lock" id="s-lock">
@@ -1733,6 +1795,7 @@ function go(id,opts){
   if(id==='welcome'){var wb=$('#wbird');wb.style.animation='none';void wb.offsetWidth;wb.style.animation=''}
   if(id!=='pick'&&typeof stopVoice==='function')stopVoice();
   if(id==='score')animScore();
+  if(id==='web'&&typeof autoFill==='function')autoFill();
   if(id==='today'&&typeof renderToday==='function')renderToday();
   if(id==='imprints'&&typeof setImprint==='function')setImprint(/^d\d$/.test(TD)?'freedom':'unafraid');
   if(id==='chapter'){$('#chBegan').textContent=$('#beganTxt').textContent}
@@ -1743,7 +1806,7 @@ function go(id,opts){
 document.addEventListener('click',function(e){
   var g=e.target.closest('[data-go]');
   if(g){go(g.dataset.go);if(g.dataset.start)setTimeout(function(){startSession('weekly')},350)}
-  var s=e.target.closest('[data-session]');if(s){after=s.dataset.after||null;startSession(s.dataset.session,s.dataset.topic)}
+  var s=e.target.closest('[data-session]');if(s){if(isLockedKey(TD)){go('upgrade');return}after=s.dataset.after||null;startSession(s.dataset.session,s.dataset.topic)}
 });
 
 /* assessment: all eight dimensions, 1 to 10 */
@@ -1946,7 +2009,6 @@ document.addEventListener('click',function(e){
   var cf=e.target.closest('.mem .conf');if(cf){var m2=cf.closest('.mem');var tg=m2.querySelector('.tg');tg.textContent='Confirmed by you';tg.classList.remove('t');cf.remove();toast('Thanks. Your coach will treat this as true.');return}
   if(e.target.closest('#sendReset')){toast('If an account exists, a reset link is on its way.');setTimeout(function(){go('login')},900)}
 });
-sel('#planSeg','button');
 /* full screen and fit */
 function fit(){
   var ph=$('#phone'),fs=document.body.classList.contains('fsmode');
@@ -2060,7 +2122,7 @@ function foundHTML(d){
   if(n===2)r.body=fwHero(2,'Envisioning your future.','A Discovery Session to put into words the life you truly want.','<button class="btn" data-session="discovery" data-topic="vision" data-after="vision">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+'<button class="card pcard" data-go="vision"><div><b>My Future Vision</b><span>Created with your coach. Refined by you.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>'+nextCard('Discovering what\'s in the way','Tomorrow \u00b7 7:30 AM \u00b7 3\u20135 min');
   if(n===3)r.body=fwHero(3,'Discovering what\'s in the way.','A short guided reflection about what stands between you and the life you want. Do it whenever the weekend allows.','<button class="btn" data-reflect="d3">Begin guided reflection <small style="opacity:.8;font-weight:500">3\u20135 min</small></button>')+'<button class="card pcard" data-go="growth"><div><b>My Growth Opportunities</b><span>What we\'re exploring together</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>';
   if(n===4)r.body=fwHero(4,'Developing self-awareness.','Today, notice the moments when you put something important to you aside because of another obligation. There\'s nothing you need to change yet. Simply notice what\'s happening and how you feel about it.')+impCard()+'<div class="card noteC" style="margin-top:12px"><div class="lab g">Your evening reflection</div><b style="font:500 19px/1.25 var(--serif);margin:8px 0 12px">What did you notice today?</b><button class="btn" data-reflect="d4">Share with my coach</button></div>';
-  if(n===5)r.body=fwHero(5,'Creating meaningful direction.','A second Discovery Session to turn what you\'ve discovered into a realistic plan.','<button class="btn" data-session="discovery" data-topic="plan" data-after="plan">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+'<button class="card pcard" data-go="subscription"><div><b>Your free trial ends in two days</b><span>Renews December 24 \u00b7 $149 a year. Review or change anytime.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>'+(ritualSet?'':RITC);
+  if(n===5)r.body=fwHero(5,'Creating meaningful direction.','A second Discovery Session to turn what you\'ve discovered into a realistic plan.','<button class="btn" data-session="discovery" data-topic="plan" data-after="plan">Begin Discovery Session <small style="opacity:.8;font-weight:500">10\u201315 min</small></button>')+(ritualSet?'':RITC);
   if(n===6)r.body=fwHero(6,'Putting change into motion.','Your commitment: set aside one uninterrupted hour this week for something personally meaningful.')+'<div class="card noteC" style="margin-top:12px" id="fuCard"><div class="lab g">A gentle check-in</div><b style="font:500 19px/1.25 var(--serif);margin:8px 0 10px">Were you able to follow through on the commitment we discussed?</b><div class="fuq" id="fuQ"><button>Yes, I followed through.</button><button>I made some progress.</button><button>Not yet, but I still intend to.</button><button>Something got in the way.</button></div></div>';
   if(n===7)r.body=fwHero(7,'Your First Chapter.','Look how far you\'ve begun to come. Let\'s reflect on what this week has meant.','<button class="btn" data-go="chapter">Review my first week</button>');
   return r;
@@ -2086,16 +2148,38 @@ $('#discYes').addEventListener('click',function(){addDisc($('#discTxt').textCont
 $('#discRef').addEventListener('click',function(){$('#discTa').value=$('#discTxt').textContent;$('#discTxt').style.display='none';$('#discAsk').style.display='none';$('#discEdit').style.display='block'});
 $('#discSave').addEventListener('click',function(){var v=$('#discTa').value.trim();if(!v)return;$('#discTxt').textContent=v;$('#discTxt').style.display='';$('#discEdit').style.display='none';addDisc(v);$('#discThx').style.display='block'});
 $('#startTrial').addEventListener('click',function(){TD='d1';selDay('d1')});
-$('#notNow').addEventListener('click',function(){TD='d1';selDay('d1')});
-$('#nextGo').addEventListener('click',function(){TD='sun';selDay('sun')});
+$('#nextGo').addEventListener('click',function(){if(!PLAN){go('upgrade');return}TD='sun';selDay('sun');go('today')});
+$('#resumeBtn').addEventListener('click',function(){go(PLAN?'today':'upgrade')});
 function selDay(d){$$('#daysw button').forEach(function(b){b.classList.toggle('sel',b.dataset.day===d)});$$('#daysw .seg').forEach(segSync)}
 
 /* dynamic Today: one primary item, at most two or three secondary */
 var TD='d1';
+/* ===== plans: free days, upgrade on the web ===== */
+var PLAN=null,UPSEL='annual',FREE_DAYS=3;
+function dayNum(){return /^d\d$/.test(TD)?+TD.slice(1):99}
+function isLockedKey(k){return !PLAN&&!(/^d[1-3]$/.test(k))}
+function freeLeft(){var n=dayNum();return n<=FREE_DAYS?FREE_DAYS-n+1:0}
+function lockedHTML(d){
+  var dates={d4:'Sunday, December 20',d5:'Monday, December 21',d6:'Tuesday, December 22',d7:'Wednesday, December 23'};
+  var rows='<button class="card pcard" data-go="vision"><div><b>My Future Vision</b><span>Revisit your vision for the life you want.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button><button class="card pcard" data-go="mylife"><div><b>My Discoveries</b><span>Reflect on what you\'ve learned about yourself.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button><button class="card pcard" data-go="mylife"><div><b>My Life Score</b><span>View your personal starting point.</span></div><svg class="ic ch"><use href="#i-arrow"/></svg></button>';
+  return {lab:dates[d]||'Your journey',hi:'Good morning, ',body:'<div class="hero"><div class="lab g">Your 3 free days are complete</div><h3>Ready to keep going?</h3><p>Everything you have shared is saved. Upgrade on goals.com and pick up exactly where you left off.</p><button class="btn" data-go="upgrade">Upgrade to continue</button></div>'+rows};
+}
+function syncPlan(){
+  var pro=!!PLAN,pn=PLAN==='monthly'?'Monthly':'Annual',pa=PLAN==='monthly'?'$19.99 a month':'$149 a year';
+  var left=freeLeft();
+  var ms=$('#memSub');if(ms)ms.textContent=pro?pn+' plan \u00b7 Active':(left?'Free access \u00b7 '+left+(left===1?' day left':' days left'):'Free access ended');
+  var hero=$('#subHero');
+  if(hero)hero.innerHTML=pro?'<div class="lab g">Your plan</div><h3 style="font-size:26px">'+pn+'</h3><p>'+pa+', billed through goals.com. Manage or cancel any time from your account on the web.</p>':'<div class="lab g">Free access</div><h3 style="font-size:26px">'+(left?left+(left===1?' day left':' days left'):'Your free days are complete')+'</h3><p>Upgrade any time to keep going. You will finish signing up on goals.com and come straight back.</p>';
+  var su=$('#subUp');if(su)su.style.display=pro?'none':'';var sp=$('#subPause');if(sp)sp.style.display=pro?'':'none';
+  $$('#dsC button').forEach(function(b){b.classList.toggle('sel',(b.dataset.plan==='pro')===pro)});$$('#daysw .seg').forEach(segSync);
+  var uh=$('#upSub');if(uh)uh.textContent=left?'You have '+left+(left===1?' free day':' free days')+' left. Upgrade now to keep going without a break.':'Your 3 free days are complete. Choose a plan to keep going. Everything you have shared is saved.';
+}
+
 var IMP='<button class="card mini" data-go="imprints"><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-play"/></svg></div><div><b>Becoming Unafraid</b><span>Your active Imprint &middot; 8 min</span></div></button>';
 var FOC='<div class="card curfocus"><div class="lab g">Your current focus</div><b>Moving forward with greater confidence.</b><span>An intention from our recent work together.</span></div>';
 var RITC='<button class="card bhint" data-go="ritual" style="margin-top:12px;width:100%"><div class="bi"><svg viewBox="0 0 24 24" class="ic" style="stroke:#193B30"><use href="#i-cal"/></svg></div><div><b>Set your weekly time</b><span>Choose when we meet and how I remind you</span></div></button>';
 function todayHTML(d){
+  if(isLockedKey(d))return lockedHTML(d);
   if(/^d\d$/.test(d))return foundHTML(d);
   if(d==='fri')return {lab:'Friday morning',hi:'Good morning, ',body:'<div class="hero"><div class="lab g">A follow-up you asked for</div><h3>How did it go?</h3><p>You asked me to reconnect with you today. Let\'s talk about how things went.</p><button class="btn" data-session="followup">Talk now</button></div>'+IMP+FOC};
   if(d==='mo')return {lab:'One month in',hi:'Good morning, ',body:'<div class="hero"><div class="lab g">A moment to reflect</div><h3>It\'s been a month.</h3><p>Take a few minutes to look back on how things have evolved since you began.</p><button class="btn" data-go="month">See my first 30 days</button></div>'+FOC};
@@ -2106,12 +2190,15 @@ function todayHTML(d){
 }
 function renderToday(){
   var t=todayHTML(TD);$('#tdLab').textContent=t.lab;$('#tdHi').innerHTML=t.hi+'<em><span class="nm">'+NAME+'</span>.</em>';
-  $('#todayBody').innerHTML=t.body;noOrphan($('#todayBody'));
+  var chip='',extra='';
+  if(!PLAN&&/^d[1-3]$/.test(TD)){var l=freeLeft();chip='<button class="freechip" data-go="upgrade"><span>Free access \u00b7 '+l+(l===1?' day left':' days left')+'</span><b>Upgrade</b></button>';
+    if(TD==='d3')extra='<div class="nudge"><div class="lab">Your last free day</div><b>Keep your momentum.</b><p>Upgrade on goals.com to continue with sessions, Imprints and your growth plan. It takes about a minute.</p><button data-go="upgrade">See plans</button></div>'}
+  $('#tdChip').innerHTML=chip;$('#todayBody').innerHTML=t.body+extra;noOrphan($('#todayBody'));syncPlan();
 }
-$('#daysw').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.day==='pp'){selDay('pp');go('paused');return}TD=b.dataset.day;selDay(TD);renderToday();notify(TD)});
+$('#daysw').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.plan){PLAN=b.dataset.plan==='pro'?'annual':null;renderToday();return}if(b.dataset.day==='pp'){selDay('pp');go('paused');return}TD=b.dataset.day;selDay(TD);renderToday();notify(TD)});
 
 /* iPhone-style navigation: swipe back / forward, clickable dots, arrow keys */
-var BACK={name:'welcome',b1:'name',privacy:'b1',courage:'privacy',b2:'courage',b3:'b2',before:'b3',pick:'before',assess:'pick',score:'assess',signup:'score',ready:'signup',trial:'jrny',login:'welcome',forgot:'login',ritual:'today',settings:'today',memory:'settings',subscription:'settings',lock:'ritual',month:'today',discovery:'coach',reflect:'today',vision:'today',growth:'today',plan:'today',chapter:'today',next:'chapter',paused:'today'};
+var BACK={name:'welcome',b1:'name',privacy:'b1',courage:'privacy',b2:'courage',b3:'b2',before:'b3',pick:'before',assess:'pick',score:'assess',signup:'score',ready:'signup',upgrade:'today',web:'upgrade',upgraded:'today',login:'welcome',forgot:'login',ritual:'today',settings:'today',memory:'settings',subscription:'settings',lock:'ritual',month:'today',discovery:'coach',reflect:'today',vision:'today',growth:'today',plan:'today',chapter:'today',next:'chapter',paused:'today'};
 var FWD={b1:'privacy',privacy:'courage',courage:'b2',b2:'b3',b3:'before'};
 function curId(){var e=document.querySelector('.scr.on');return e?e.id.slice(2):''}
 function navBack(){var c=curId();if(c==='coach'&&$('#sess').classList.contains('on')){return}if(BACK[c])go(BACK[c])}
@@ -2142,6 +2229,34 @@ function noOrphan(root){
     el.textContent=t.replace(/\s+(\S+)\s*$/,'\u00a0$1');
   });
 }
+
+/* upgrade flow */
+function planInfo(k){return k==='monthly'?{n:'Monthly plan',amt:'$19.99',bill:'every month',tag:'$19.99/mo'}:{n:'Annual plan',amt:'$149.00',bill:'every year',tag:'$149/yr'}}
+function setWebPlan(k){UPSEL=k;var i=planInfo(k);$('#wSumName').textContent=i.n;$('#wSumAmt').textContent=i.amt;$('#wTot').textContent=i.amt;$('#wSumBill').textContent=i.bill;$('#wPay').textContent='Subscribe \u00b7 '+i.amt;$$('#wPlan button').forEach(function(b){b.classList.toggle('sel',b.dataset.p===k)})}
+$('#upGo').addEventListener('click',function(){var i=$$('#plans .plan').findIndex(function(x){return x.classList.contains('sel')});setWebPlan(i===1?'monthly':'annual');$('#wForm').style.display='';$('#wPaid').style.display='none';go('web');autoFill()});
+$('#upLater').addEventListener('click',function(){go('today')});
+$('#wPlan').addEventListener('click',function(e){var b=e.target.closest('button');if(b)setWebPlan(b.dataset.p)});
+$('#wDone').addEventListener('click',function(){go('upgrade')});
+$('#wPay').addEventListener('click',function(){var b=this;b.disabled=true;b.textContent='Processing...';setTimeout(function(){$('#wForm').style.display='none';$('#wPaid').style.display='';$('#wPaidTxt').textContent='Your '+planInfo(UPSEL).n.toLowerCase()+' is now active.';$('#s-web').scrollTop=0;setTimeout(returnToApp,1600)},1300)});
+function returnToApp(){if(!$('#s-web').classList.contains('on'))return;PLAN=UPSEL;var i=planInfo(PLAN);$('#upOkPlan').textContent=PLAN==='monthly'?'Monthly':'Annual';$('#upOkBill').textContent=i.tag+', billed through goals.com. Manage or cancel any time from your account on the web.';syncPlan();go('upgraded')}
+$('#wBack').addEventListener('click',returnToApp);
+var afT=[];
+function autoFill(){
+  afT.forEach(clearTimeout);afT=[];
+  var ins=$$('#wForm input'),vals=['4242 4242 4242 4242','12 / 28','123','Alex Morgan'],pay=$('#wPay');
+  ins.forEach(function(x){x.value='';x.classList.remove('filled')});pay.disabled=true;pay.classList.remove('ready');
+  var t=700;
+  vals.forEach(function(v,k){
+    for(var c=1;c<=v.length;c++)(function(c){afT.push(setTimeout(function(){ins[k].value=v.slice(0,c)},t+c*42))})(c);
+    t+=v.length*42+260;
+    afT.push(setTimeout(function(){ins[k].classList.add('filled')},t-200));
+  });
+  afT.push(setTimeout(function(){pay.disabled=false;pay.classList.add('ready')},t+100));
+}
+$('#upOkGo').addEventListener('click',function(){if(!/^d\d$/.test(TD)&&TD!=='sun')TD=TD;selDay(TD);go('today')});
+$('#subUp').addEventListener('click',function(){go('upgrade')});
+$('#subRefresh').addEventListener('click',function(){toast(PLAN?'Your plan is up to date.':'No upgrade found yet. If you just paid, try again in a moment.')});
+syncPlan();
 noOrphan();
 var h=location.hash.replace('#','');
 if(/[?&]frame=(today|showcase)/.test(location.search)){setName('Alex');TD='d1';selDay('d1');go('today');
