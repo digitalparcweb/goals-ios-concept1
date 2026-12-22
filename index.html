@@ -337,9 +337,10 @@ html.dual{scroll-behavior:smooth}
 #dual .jmp a:hover{background:var(--mint1)}
 #dual .col{scroll-margin-top:20px}
 #dual .cols{display:flex;flex-direction:column;gap:56px;max-width:1500px;margin:0 auto;align-items:center}
-#dual .stk{display:flex;flex-direction:row;justify-content:center;align-items:flex-start;gap:28px;width:100%}
-#dual .stk .col{flex:1 1 0;min-width:0;max-width:480px}
-@media(max-width:1280px){#dual .col.lap{order:-1}#dual .stk{flex-direction:column;align-items:center;gap:44px}#dual .stk .col{flex:none;width:min(500px,100%)}}
+#dual .stk{display:grid;grid-template-columns:repeat(2,minmax(0,480px));justify-content:center;align-items:start;gap:44px 32px;width:100%}
+#dual .stk .col{min-width:0;width:100%}
+@media(min-width:1760px){#dual .stk{grid-template-columns:repeat(4,minmax(0,420px))}}
+@media(max-width:1060px){#dual .col.lap{order:-1}#dual .stk{grid-template-columns:minmax(0,500px)}}
 #dual .col{width:min(500px,100%)}
 #dual .ch{display:flex;align-items:center;gap:12px;padding:0 12px 4px;max-width:470px;margin:0 auto}
 #dual .ch .k{flex:none;width:34px;height:34px;border-radius:50%;background:var(--forest);color:#fff;font:600 15px var(--sans);display:flex;align-items:center;justify-content:center}
@@ -586,6 +587,10 @@ button.row2:active{background:rgba(227,243,236,.7)}
 /* ===== upgrade via web ===== */
 .webnote{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding:13px 14px;border-radius:16px;background:rgba(134,181,154,.16);font-size:12.5px;line-height:1.5;color:var(--forest)}.webnote svg{margin-top:2px;stroke:var(--sd,#4f8f74);fill:none;stroke-width:2}
 .freechip{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 12px;padding:9px 14px;border-radius:999px;background:rgba(134,181,154,.18);font-size:12.5px;font-weight:600;color:var(--forest);width:100%}.freechip span{font-weight:500;color:var(--ink66)}.freechip b{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.why #impTxt p,#impTxt p{margin:9px 0}#impTxt .pz{font-style:italic;opacity:.55;font-size:12px}
+.nfp{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}.nfp button{padding:7px 11px;border-radius:999px;font:600 11.5px var(--sans);color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25)}.nfp button.sel{background:#fff;color:var(--forest)}
+.nfcap{margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.12);color:#fff;font-size:12.5px;line-height:1.5}.nfcap b{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-bottom:3px}.nfcap b+span{display:block;margin-bottom:8px}.nt.click{cursor:pointer}.nt.click:active{transform:scale(.98)}
+.nfback{position:absolute;left:50%;transform:translateX(-50%);bottom:104px;z-index:70;padding:8px 14px;border-radius:999px;background:rgba(20,35,29,.82);color:#fff;font:600 12px var(--sans)}
 .uptag{font:500 19px/1.35 var(--serif);color:var(--forest);text-align:center;margin:22px 0 4px}.upb{font:600 16px/1.35 var(--sans);color:var(--forest);margin-top:20px}
 .why{margin-top:14px;border-radius:16px;background:rgba(134,181,154,.14);padding:13px 15px;font-size:13px;line-height:1.5;color:var(--ink66)}.why summary{cursor:pointer;font-weight:600;color:var(--forest);list-style:none;display:flex;justify-content:space-between;align-items:center}.why summary::-webkit-details-marker{display:none}.why summary:after{content:"+";font-size:19px;line-height:1}.why[open] summary:after{content:"\2212"}.why p{margin-top:8px}
 .sgn{margin-top:16px;padding:4px 18px}.sgn>div{padding:13px 0;border-top:1px solid rgba(25,59,48,.1)}.sgn>div:first-child{border-top:0}.sgn .lab{margin-bottom:4px}.sgn b{display:block;font:500 18px/1.3 var(--serif);color:var(--forest)}.sgn span{display:block;font-size:13px;color:var(--ink66);margin-top:3px;line-height:1.45}
@@ -897,7 +902,7 @@ body.fsmode .banner{top:12px}
 </head>
 <body class="fsmode">
 <div id="dual">
-  <div class="dh"><div class="lab">Interactive concept</div><h1>Goals.com for iPhone</h1><p>Three ways to explore Goals.com: the new-user flow, the returning-user home, and the upgrade flow. All are fully interactive.</p><div class="jmp"><a href="#colN">A &middot; New user</a><a href="#colR">B &middot; Returning</a><a href="#colU">C &middot; Upgrade</a></div></div>
+  <div class="dh"><div class="lab">Interactive concept</div><h1>Goals.com for iPhone</h1><p>Four ways to explore Goals.com: the new-user flow, the returning-user home, the upgrade flow and notifications. All are fully interactive.</p><div class="jmp"><a href="#colN">A &middot; New user</a><a href="#colR">B &middot; Returning</a><a href="#colU">C &middot; Upgrade</a><a href="#colD">D &middot; Notifications</a></div></div>
   <div class="cols"><div class="stk">
     <div class="col" id="colN"><div class="ch"><div class="k">A</div><div><b>New user: the full first-time flow</b><span>Download to day one, including the kickoff session.</span></div></div>
       <div class="ct"><button id="rsA">Restart the flow</button><a id="opA">Open on its own</a></div>
@@ -909,8 +914,12 @@ body.fsmode .banner{top:12px}
 
     <div class="col" id="colU"><div class="ch"><div class="k">C</div><div><b>Upgrade flow</b><span>From the membership invitation to the first member Today.</span></div></div>
       <div class="ct"><button id="rsU">Restart the upgrade</button><a id="opU">Open on its own</a></div>
-      <div class="fw"><iframe id="fU" title="Upgrade flow"></iframe></div></div></div>
-    <div class="col lap" id="colW"><div class="ch"><div class="k">D</div><div><b>Website: the homepage</b><span>The one-page marketing site on a laptop. Scroll the page to explore it.</span></div></div>
+      <div class="fw"><iframe id="fU" title="Upgrade flow"></iframe></div></div>
+
+    <div class="col" id="colD"><div class="ch"><div class="k">D</div><div><b>Notifications</b><span>When they arrive, and where each one opens.</span></div></div>
+      <div class="ct"><button id="rsN">Restart</button><a id="opN">Open on its own</a></div>
+      <div class="fw"><iframe id="fN" title="Notifications"></iframe></div></div></div>
+    <div class="col lap" id="colW"><div class="ch"><div class="k">E</div><div><b>Website: the homepage</b><span>The one-page marketing site on a laptop. Scroll the page to explore it.</span></div></div>
       <div class="ct"><button id="rsC">Reload the website</button><a id="opC">Open full screen</a></div>
       <div class="lapt"><div class="lscr" id="lscr"><iframe id="fC" title="Website homepage"></iframe></div><div class="lbase"></div></div></div>
   </div>
@@ -1027,12 +1036,12 @@ body.fsmode .banner{top:12px}
 <script>
 (function(){var ex=(/[?&]days/.test(location.search)?'&days':'')+(/[?&]details/.test(location.search)?'&details':'');
 function u(m){return location.pathname.split('/').pop()+'?frame='+m+ex}
-var a=document.getElementById('fA'),b=document.getElementById('fB'),c=document.getElementById('fC'),uu=document.getElementById('fU');
+var a=document.getElementById('fA'),b=document.getElementById('fB'),c=document.getElementById('fC'),uu=document.getElementById('fU'),nn=document.getElementById('fN');
 function load(f,m){f.src=u(m)}
 function lazy(f,m,dl){if(!('IntersectionObserver' in window)){load(f,m);return}var o=new IntersectionObserver(function(es){es.forEach(function(en){if(!f.getAttribute('src')&&en.isIntersecting&&!f._w){f._w=1;setTimeout(function(){load(f,m)},dl||0)}try{f.contentWindow.postMessage({vis:en.isIntersecting},'*')}catch(er){}})},{rootMargin:'120px'});o.observe(f)}
-lazy(a,'flow',0);lazy(b,'today',500);lazy(uu,'upgrade',1000);if(c)lazy(c,'site',1500);
+lazy(a,'flow',0);lazy(b,'today',500);lazy(uu,'upgrade',1000);lazy(nn,'notify',1500);if(c)lazy(c,'site',1500);
 document.getElementById('opC').href=u('site');document.getElementById('rsC').onclick=function(){load(c,'site')};document.getElementById('opA').href=u('flow');document.getElementById('opB').href=u('today');
-document.getElementById('rsA').onclick=function(){load(a,'flow')};document.getElementById('rsU').onclick=function(){load(uu,'upgrade')};document.getElementById('opU').href=u('upgrade');
+document.getElementById('rsA').onclick=function(){load(a,'flow')};document.getElementById('rsU').onclick=function(){load(uu,'upgrade')};document.getElementById('opU').href=u('upgrade');document.getElementById('rsN').onclick=function(){load(nn,'notify')};document.getElementById('opN').href=u('notify');
 document.getElementById('rsB').onclick=function(){load(b,'today')};
 var ls=document.getElementById('lscr');function fitL(){var w=ls.clientWidth;if(!w)return;var k=w/1280;c.style.transform='scale('+k+')';ls.style.height=Math.round(800*k)+'px'}
 function fitF(){var H=Math.min(900,Math.max(640,innerHeight-250));[].forEach.call(document.querySelectorAll('#dual .fw'),function(w){var k=Math.min(1,w.clientWidth/500);if(!w.clientWidth)return;var f=w.firstElementChild;f.style.height=H+'px';f.style.transform='scale('+k+')';w.style.height=Math.round(H*k)+'px'})}
@@ -1125,6 +1134,7 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
       <button data-go="coach">Coach</button>
       <button data-go="imprints">Imprints</button>
       <button data-go="mylife">My Life</button>
+      <button data-go="notif">Notification behavior</button>
       <button data-go="lock">Notifications</button>
     </div>
     <p class="fine">Illustrative concept only. Scores reflect self-reported perceptions, not a clinical or objective measure. Coaching, audio and pricing are placeholders for design review; pricing is a test hypothesis.</p>
@@ -1375,6 +1385,7 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
         <div class="ctrl"><button class="sk" id="skb" aria-label="Back 15"><svg class="ic" style="width:26px;height:26px"><use href="#i-skipb"/></svg></button><button class="pb" id="pb" aria-label="Play"><svg viewBox="0 0 24 24"><use href="#i-play" id="pbi"/></svg></button><button class="sk" id="skf" aria-label="Forward 15"><svg class="ic" style="width:26px;height:26px"><use href="#i-skipf"/></svg></button></div>
         <div class="snd" id="snd"><button class="sel">Ambient piano</button><button>Ocean</button><button>Nature</button><button>Voice only</button></div>
       </div>
+      <details class="why" id="impRead" style="display:none"><summary>Read along</summary><div id="impTxt"></div></details>
       <div class="coachnote"><b>A recommendation from your coach</b>I'd encourage you to revisit this Imprint throughout the week as you explore the relationship between uncertainty and opportunity.</div>
       <div class="card fbc" id="fbc"><div class="lab g">How has this Imprint resonated with you?</div>
         <button class="fbo"><i></i>It's been deeply meaningful.</button><button class="fbo"><i></i>Some parts have resonated with me.</button><button class="fbo"><i></i>It hasn't really connected with me.</button>
@@ -1715,7 +1726,7 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
       <button class="back" data-go="today"><svg class="ic" style="width:16px;height:16px"><use href="#i-back"/></svg>Back</button>
       <div class="lab g" style="margin-top:6px">Your first chapter</div>
       <h2 class="t" style="margin-top:8px">Look how far you've <em>begun to come.</em></h2>
-      <p class="sub">Seven days ago, you made time to explore what you wanted from life.</p>
+      <p class="sub">A week ago, you made time to explore what you wanted from life.</p>
       <div class="card take"><div class="lab g">Where you began</div><p style="font-family:var(--serif);font-size:19px;font-style:italic" id="chBegan">&ldquo;I want more freedom in how I spend my time.&rdquo;</p><p class="sub" style="font-size:12.5px;margin-top:6px">Your first reflection &middot; Day 1</p></div>
       <div class="card take"><div class="lab g">What you've discovered</div><p>Freedom means more to you than financial success. It's about having greater control over your time and being present for the people and experiences you value.</p></div>
       <div class="tiles" style="grid-template-columns:repeat(3,1fr)"><div class="card"><b>3</b><span>Coaching sessions</span></div><div class="card"><b>4</b><span>Personal discoveries</span></div><div class="card"><b>1</b><span>Commitment completed</span></div></div>
@@ -1758,7 +1769,7 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
     </section>
 
     <section class="scr lock" id="s-lock">
-      <div class="clock"><small>Sunday, March 21</small><b>6:30</b></div>
+      <div class="clock"><small>Sunday, January 10</small><b>6:30</b></div>
       <div class="notifs five">
         <div class="nt" style="animation-delay:.05s"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS</span><span>now</span></small><b>Your weekly session is coming up.</b><span>Set aside a little time for yourself. Your coach is ready whenever you are.</span></div></div>
         <div class="nt" style="animation-delay:.15s"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS</span><span>now</span></small><b>Something created just for you.</b><span>Your new personal Imprint is ready. Find a quiet moment to listen whenever it suits you.</span></div></div>
@@ -1766,6 +1777,15 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
       </div>
       <button class="btn ghost" data-go="today">Back to Today</button>
       <p class="lockcap">Two to three meaningful notifications a week, at most. No private details on the lock screen, no streaks, no guilt.</p>
+    </section>
+
+    <!-- NOTIFICATIONS (how they behave) -->
+    <section class="scr lock" id="s-notif">
+      <div class="clock"><small id="nfDate">Friday, January 8</small><b id="nfTime">9:41</b></div>
+      <div class="nfp" id="nfSeg"><button data-n="signup">Sign-up</button><button data-n="h24" class="sel">24 hours</button><button data-n="h48">48 hours</button><button data-n="h72">72 hours</button><button data-n="imp2">2nd Imprint</button><button data-n="week">Weekly</button><button data-n="paused">Paused</button></div>
+      <div class="notifs five" id="nfList"></div>
+      <div class="nfcap" id="nfCap"></div>
+      <p class="lockcap">Tap the notification to see where it opens. No private details on the lock screen, no streaks, no guilt.</p>
     </section>
 
     <div class="tabbar" id="tabbar"><i class="tbind"></i>
@@ -1778,6 +1798,7 @@ addEventListener('message',function(e){if(e.data&&e.data.sx==='try'){var col=doc
     <button class="banner" id="banner" aria-live="polite"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS</span><span>now</span></small><b id="bnT"></b><span id="bnX"></span></div></button>
     <div class="perm" id="perm"><div class="pbox"><div class="ptx"><b>&ldquo;Goals&rdquo; Would Like to Send You Notifications</b><span>Notifications may include alerts and sounds. You can change this in Settings.</span></div><div class="pbt"><button id="permNo">Don&rsquo;t Allow</button><button id="permYes">Allow</button></div></div></div>
     <div class="toast" id="toast"></div>
+    <button class="nfback" id="nfBack" style="display:none">Back to lock screen</button>
     <div class="hind"></div>
   </div>
 </div>
@@ -1828,7 +1849,7 @@ function go(id,opts){
   $$('.tb').forEach(function(t){t.classList.toggle('on',t.dataset.go===id)});
   $('#tabbar').classList.toggle('show',TABS.indexOf(id)>-1);if(TABS.indexOf(id)>-1)$('#tabbar').style.setProperty('--i',TABS.indexOf(id));
   var sc=$('#s-'+id);if(sc)sc.scrollTop=0;
-  $('#status').classList.toggle('light',id==='lock'||id==='b3'||id==='before');narrate(id);
+  $('#status').classList.toggle('light',id==='lock'||id==='notif'||id==='b3'||id==='before');narrate(id);
   if(id==='welcome'){var wb=$('#wbird');wb.style.animation='none';void wb.offsetWidth;wb.style.animation=''}
   if(id!=='pick'&&typeof stopVoice==='function')stopVoice();
   if(id==='score')animScore();
@@ -1836,6 +1857,8 @@ function go(id,opts){
   if(id==='today'&&typeof renderToday==='function')renderToday();
   if(id==='imprints'&&typeof setImprint==='function')setImprint(IMPK||(/^d[12]$/.test(TD)?'begin':(/^(d\d|m1)$/.test(TD)?'intent':'unafraid')));
   if(id==='upgrade'&&typeof paintUp==='function')paintUp();
+  if(id==='notif'&&typeof nfRender==='function')nfRender(NFK);
+  if(typeof NFRAME!=='undefined'&&NFRAME){$('#nfBack').style.display=id==='notif'?'none':'block'}
   if(id==='ritual'&&typeof ritMode==='function')ritMode();
   if(id==='fchap'&&typeof fcMode==='function')fcMode();
   if(id==='chapter'){$('#chBegan').textContent=$('#beganTxt').textContent}
@@ -2139,6 +2162,7 @@ var bnT=null,bnA=null;
 function notify(k){var n=NOTES[k];if(!n)return;$('#bnT').textContent=n[0];$('#bnX').textContent=n[1];bnA=n[2];var b=$('#banner');b.classList.remove('show');void b.offsetWidth;b.classList.add('show');clearTimeout(bnT);bnT=setTimeout(function(){b.classList.remove('show')},5200)}
 $('#banner').addEventListener('click',function(){this.classList.remove('show');clearTimeout(bnT);if(bnA)bnA()});
 
+var IMPS={"begin": ["Find a comfortable position, somewhere you can give yourself a few uninterrupted moments.", "If you're comfortable doing so, allow your eyes to close.", "Take a slow, comfortable breath. And as you exhale, allow yourself to settle into this moment.", "~", "Alex, today you did something meaningful. You gave yourself the opportunity to think about your life. Not simply about what needs to get done tomorrow, or what other people need from you, but about what you genuinely want for yourself.", "You took the time to acknowledge where you are, where you'd like to go and the person you'd like to become. That matters.", "~", "Life can become so filled with responsibilities that we sometimes lose sight of the possibilities beyond our routines. But your life is still unfolding. There are experiences you have yet to enjoy, and qualities within yourself that you can continue to develop.", "You don't need to have all the answers today. You simply need to give yourself permission to begin.", "~", "You spoke about wanting greater freedom in your life. More control over your time. More confidence in the decisions you make. More meaningful moments with the people you love.", "Allow yourself to imagine what it might feel like to begin moving in that direction.", "~", "You don't have to become that person all at once. Personal growth can happen through small decisions, through moments of awareness, through the courage to take a step even when the entire path isn't clear.", "For now, allow yourself to consider these possibilities.", "I can become more intentional about how I live. I can make room for the things that matter to me. I can develop the qualities I admire. I can move forward, one meaningful step at a time.", "~", "Today was not about having everything figured out. It was about acknowledging that there are things you want for yourself, and recognizing that you're willing to begin exploring them.", "This is your life. Your journey. And today, you've given yourself a meaningful place to begin.", "~", "When you're ready, take another comfortable breath. Allow yourself to return your attention to your surroundings, and carry this sense of possibility into the rest of your day."], "intent": ["Alex, during our recent conversation, you began to recognize something important.", "The life you want to create isn't shaped only by the major decisions you make. It's also shaped by the smaller choices you make every day. The moments when you decide how to spend your time, what deserves your attention, and what genuinely matters to you.", "~", "Imagine moving through an ordinary day with a greater sense of intention. Before automatically agreeing to something, you give yourself a moment to consider your priorities. You approach these moments with thoughtfulness rather than pressure.", "~", "You can care deeply about the people around you while also creating space for your own aspirations. You can be responsible while continuing to grow. You can honor your commitments while becoming more intentional about the commitments you make.", "~", "Imagine the quiet confidence that can develop as your everyday decisions become more aligned with your values. You don't need to change everything at once. One meaningful decision is a place to begin. One intentional choice is an opportunity to practice.", "~", "As you move through the coming days, notice these opportunities. Not with judgment. Not with pressure. But with curiosity, confidence and the willingness to grow.", "The future you described begins with the choices available to you today."]};
 var IMPK=null;
 function setImprint(k){
   var pl=$('#s-imprints .player');
@@ -2152,6 +2176,7 @@ function setImprint(k){
   $('.lab',pl).textContent=M[0];$('h3',pl).textContent=M[1];$('.tag',pl).innerHTML=M[2];
   var sp=$$('.time span',pl);sp[1].textContent=M[3];TOTAL=M[4];pos=0;paint();
   $('#s-imprints .coachnote').innerHTML=M[5];
+  var rd=$('#impRead'),sc=IMPS[k];rd.style.display=sc?'':'none';rd.open=false;$('#impTxt').innerHTML=sc?sc.map(function(t){return t==='~'?'<p class="pz">Pause</p>':'<p>'+t.replace(/&/g,'&amp;')+'</p>'}).join(''):'';
 }
 document.addEventListener('click',function(e){var i=e.target.closest('[data-imp]');if(i)IMPK=i.dataset.imp;else if(e.target.closest('.tb[data-go="imprints"]'))IMPK=null},true);
 
@@ -2180,17 +2205,17 @@ var DISC=[];
 function fwDots(n){var h='<div class="fwdots">';for(var i=1;i<=7;i++)h+='<i class="'+(i<=n?'d':'')+'"></i>';return h+'</div>'}
 function impCard(){var f=/^d\d$/.test(TD);return '<button class="card mini" data-go="imprints" data-imp="'+(f?'intent':'unafraid')+'"><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-play"/></svg></div><div><b>'+(f?'The Power of Intentional Choices':'Becoming Unafraid')+'</b><span>'+(f?'Your second Imprint \u00b7 7 min':'Your active Imprint \u00b7 8 min')+'</span></div></button>'}
 function nextCard(t,w){return '<div class="card nextc"><div class="lab">Your next session</div><b>'+t+'</b><span>'+w+'</span><button class="lnk" data-go="ritual">Reschedule</button></div>'}
-function fwHero(n,t,sub,btn){return '<div class="hero"><div class="lab g">Your first week \u00b7 Day '+n+' of 7'+((n===3||n===4)?' \u00b7 Weekend pace':'')+'</div>'+fwDots(n)+'<h3>'+t+'</h3><p>'+sub+'</p>'+(btn||'')+'</div>'}
+function fwHero(n,t,sub,btn){return '<div class="hero"><div class="lab g">Week one \u00b7 Day '+n+' of 7'+((n===3||n===4)?' \u00b7 Weekend pace':'')+'</div>'+fwDots(n)+'<h3>'+t+'</h3><p>'+sub+'</p>'+(btn||'')+'</div>'}
 function foundHTML(d){
   var n=+d.slice(1),C=pick.v;
-  var dates=['Thursday, December 17','Friday, December 18','Saturday, December 19','Sunday, December 20','Monday, December 21','Tuesday, December 22','Wednesday, December 23'];
+  var dates=['Thursday, January 7','Friday, January 8','Saturday, January 9','Sunday, January 10','Monday, January 11','Tuesday, January 12','Wednesday, January 13'];
   var r={lab:dates[n-1],hi:'Good morning, '};
   var MI=function(k,t,sub){return '<button class="card mini" data-go="imprints" data-imp="'+k+'"><div class="pl"><svg class="ic" style="stroke:#fff"><use href="#i-play"/></svg></div><div><b>'+t+'</b><span>'+sub+'</span></div></button>'};
   if(n===1){r.hi='Welcome, ';r.body='<div class="hero"><div class="lab g">A message from your coach</div><h3>Today marks the beginning of a new chapter.</h3><p>I\'ve been reflecting on what you shared in our first conversation. I think we have a meaningful opportunity to help you create more freedom in your life and become more intentional about how you spend your time.</p></div>'
     +'<div class="card noteC"><div class="lab g">Your first personalized Imprint</div><b style="font:500 21px/1.25 var(--serif);margin:8px 0 6px">A New Beginning</b><p style="font-size:14px;line-height:1.5;color:var(--ink66);margin-bottom:12px">A guided experience created from our first conversation, designed to help you embrace the possibilities ahead.</p><button class="btn" data-go="imprints" data-imp="begin">Listen to my Imprint <small style="opacity:.8;font-weight:500">6 min</small></button></div>'
     +'<div class="card curfocus"><div class="lab g">Our current focus</div><b>Creating more freedom in your life.</b><span>We\'ll begin by exploring your priorities, your time and the decisions that shape your everyday life.</span></div>'
     +'<div class="card noteC" style="margin-top:12px"><div class="lab g">Something to think about today</div><b style="font:500 19px/1.3 var(--serif);margin:8px 0 6px">When do you feel most in control of your time? When do you feel least?</b><p style="font-size:13.5px;color:var(--ink66);margin-bottom:12px">Simply notice what comes up. We\'ll explore it together.</p><button class="btn" data-reflect="d1">Capture a reflection</button></div>'
-    +'<div class="card nextc"><div class="lab">Your next coaching session</div><b>Recommended for tomorrow</b><span>15 to 20 min &middot; Builds on our first conversation</span><button class="lnk" data-go="ritual">Choose a time</button><button class="lnk" style="margin-left:16px" data-session="weekly" data-topic="first" data-after="fchap">Begin early</button></div>'}
+    +'<div class="card nextc"><div class="lab">Your next coaching session</div><b>Ready 24 hours after your first conversation</b><span>15 to 20 min &middot; Builds on what you shared today</span><button class="lnk" data-go="ritual">Choose a time</button><button class="lnk" style="margin-left:16px" data-session="weekly" data-topic="first" data-after="fchap">Begin early</button></div>'}
   if(n===2){r.body='<div class="hero"><div class="lab g">From your coach</div><h3>Something you shared stood out to me.</h3><p>It was your wish for more control over your time. As you move through today, notice when you\'re deciding based on what matters to you, and when you\'re deciding based on what others expect. There\'s nothing to change yet. Simply notice.</p></div>'
     +'<div class="card noteC"><div class="lab g">Your next coaching session is ready</div><b style="font:500 21px/1.25 var(--serif);margin:8px 0 6px">Let\'s build on our first conversation.</b><p style="font-size:14px;line-height:1.5;color:var(--ink66);margin-bottom:12px">About 15 to 20 minutes. Your coach remembers what you\'ve shared, so there\'s nothing to repeat.</p><button class="btn" data-session="weekly" data-topic="first" data-after="fchap">Begin my first Weekly Session</button></div>'
     +MI('begin','A New Beginning','Your first Imprint \u00b7 6 min')
@@ -2325,6 +2350,30 @@ function noOrphan(root){
   });
 }
 
+
+/* notification behaviour demo */
+var NFK='h24',NFRAME=/[?&]frame=notify/.test(location.search);
+var NF={
+ signup:{d:'Thursday, January 7',t:'6:12',n:['Your first Imprint is ready.','A New Beginning was created for you. Listen whenever you have a quiet moment.'],w:'Right after sign-up',r:'Only sent if the Imprint finished after the user entered the app. No reminder at 12 hours unless the user asks for one.',a:function(){TD='d1';FDONE=false;go('imprints');}, imp:'begin'},
+ h24:{d:'Friday, January 8',t:'9:41',n:['Your next coaching session is ready.','Alex, let\u2019s build on our first conversation and start turning your vision into a direction.'],w:'24 hours after the kickoff',r:'The first Weekly Session unlocks. The lock screen stays generic, and the personal detail lives inside the app. Users can begin earlier from Today.',a:function(){TD='d2';FDONE=false;go('today')}},
+ h48:{d:'Saturday, January 9',t:'10:05',n:['A gentle reminder.','Your coaching session is ready whenever you are. A few quiet minutes is enough to begin.'],w:'48 hours, if not yet started',r:'Sent once. Skipped if the user has already started the session.',a:function(){TD='d2';FDONE=false;go('today')}},
+ h72:{d:'Sunday, January 10',t:'10:05',n:['Would another time suit you better?','Pick a time that fits your week and we will have your session ready.'],w:'72 hours, if still not started',r:'Offers to schedule or reschedule. After this, reminders become less frequent and respect the user\u2019s availability.',a:function(){go('ritual')}},
+ imp2:{d:'Sunday, January 10',t:'7:48',n:['Your second Imprint is ready.','Created from today\u2019s session. Listen whenever you have a quiet moment.'],w:'After the first Weekly Session',r:'Included for everyone, member or not. Opens the Imprint.',a:function(){TD='d3';FDONE=true;go('imprints')},imp:'intent'},
+ week:{d:'Sunday, January 17',t:'6:30',n:['Your weekly session is coming up.','Set aside a little time for yourself. Your coach is ready whenever you are.'],w:'Members, at their chosen time',r:'Two to three notifications a week at most, within quiet hours. Only when there is a real reason, never to raise app opens.',a:function(){PLAN=PLAN||'annual';FDONE=true;TD='m1';selDay('m1');go('today')}},
+ paused:{d:'Sunday, January 17',t:'6:30',n:null,w:'While coaching is paused',r:'No coaching reminders are sent. Nothing nags, and the user can resume any time from Today.',a:null}
+};
+function nfRender(k){
+  NFK=k;var o=NF[k];$('#nfDate').textContent=o.d;$('#nfTime').textContent=o.t;
+  $$('#nfSeg button').forEach(function(b){b.classList.toggle('sel',b.dataset.n===k)});
+  var L=$('#nfList');
+  if(o.n){L.innerHTML='<div class="nt click" id="nfOne"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS</span><span>now</span></small><b></b><span class="nb"></span></div></div>';$('b',L).textContent=o.n[0];$('.nb',L).textContent=o.n[1]}
+  else L.innerHTML='<div class="nt"><div class="ap"><svg viewBox="0 0 41 29" fill="#fff"><use href="#glogo"/></svg></div><div><small><span>GOALS</span><span></span></small><b>No new notifications</b><span>Coaching is paused. Your Imprints and growth plan are always here.</span></div></div>';
+  $('#nfCap').innerHTML='<b>When</b><span></span><b>How it behaves</b><span></span>';var sp=$$('#nfCap span');sp[0].textContent=o.w;sp[1].textContent=o.r;
+}
+$('#nfSeg').addEventListener('click',function(e){var b=e.target.closest('button');if(b)nfRender(b.dataset.n)});
+$('#nfList').addEventListener('click',function(e){if(!e.target.closest('#nfOne'))return;var o=NF[NFK];if(o.imp)IMPK=o.imp;o.a();toast('Opened from the notification.')});
+$('#nfBack').addEventListener('click',function(){go('notif')});
+
 /* upgrade flow */
 function planInfo(k){return k==='monthly'?{n:'Monthly plan',amt:'$19.99',bill:'every month',tag:'$19.99/mo'}:{n:'Annual plan',amt:'$149.00',bill:'every year',tag:'$149/yr'}}
 function setWebPlan(k){UPSEL=k;var i=planInfo(k);$('#wSumName').textContent=i.n;$('#wSumAmt').textContent=i.amt;$('#wTot').textContent=i.amt;$('#wSumBill').textContent=i.bill;$('#wPay').textContent='Subscribe \u00b7 '+i.amt;$$('#wPlan button').forEach(function(b){b.classList.toggle('sel',b.dataset.p===k)})}
@@ -2355,7 +2404,8 @@ $('#subRefresh').addEventListener('click',function(){toast(PLAN?'Your plan is up
 syncPlan();
 noOrphan();
 var h=location.hash.replace('#','');
-if(/[?&]frame=upgrade/.test(location.search)){setName('Alex');TD='d3';FDONE=true;selDay('d3');UPCTX='done';go('upgrade')}
+if(/[?&]frame=notify/.test(location.search)){setName('Alex');TD='d2';FDONE=false;selDay('d2');go('notif')}
+else if(/[?&]frame=upgrade/.test(location.search)){setName('Alex');TD='d3';FDONE=true;selDay('d3');UPCTX='done';go('upgrade')}
 else if(/[?&]frame=(today|showcase)/.test(location.search)){setName('Alex');TD='d1';selDay('d1');go('today');
   if(/[?&]frame=showcase/.test(location.search)){var SCQ=['today','coach','post','imprints','mylife'],sci=0,sct;
     function scShow(n){sci=n;go(SCQ[n]);try{parent.postMessage({scShow:n},'*')}catch(er){}}
